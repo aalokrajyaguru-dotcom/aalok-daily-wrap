@@ -4,354 +4,354 @@ const dailyWrapData = {
     edition: "Market Close — India",
     tagline: "The day on Dalal Street, in one scroll"
   },
-  updatedLabel: "Updated: Wednesday, 18 November 2026, 5:30 PM IST — Market Close",
-  asOfLabel: "Closing levels as of the 18 November 2026 close (3:30 PM IST), the third session of the week; every day move is measured from the 17 November 2026 close and every weekly move from the 13 November 2026 close, the last close of the previous week",
-  returnsBasis: "1Y returns are absolute; 3Y and 5Y are annualised (CAGR), point-to-point from the closes nearest 6 November 2025, 6 November 2023 and 5 November 2021, measured to the 6 November 2026 close and carried forward unchanged from Saturday's edition — they are not recomputed for a single session's close. USD/INR returns are the dollar's return against the rupee — a positive number means the rupee weakened.",
+  updatedLabel: "Updated: Saturday, 28 November 2026, 5:30 PM IST — Weekly Wrap (markets closed for the weekend)",
+  asOfLabel: "Closing levels as of the 27 November 2026 close (3:30 PM IST), the fourth and last session of the week; every day move is measured from the 26 November 2026 close and every weekly move from the 20 November 2026 close, the last close of the previous week. Tuesday 24 November was a market holiday for Prakash Gurpurb Sri Guru Nanak Dev, so the week had four sessions, not five",
+  returnsBasis: "1Y returns are absolute; 3Y and 5Y are annualised (CAGR), point-to-point from the closes nearest 6 November 2025, 6 November 2023 and 5 November 2021, measured to the 6 November 2026 close and carried forward unchanged from the last Saturday edition — they are not recomputed for a single session's close. USD/INR returns are the dollar's return against the rupee — a positive number means the rupee weakened.",
 
   indices: [
     {
       name: "Nifty 50",
-      close: 25227.95,
-      dayChange: -159.45,
-      dayChangePct: -0.63,
-      weekChangePct: 0.33, // measured from the 13 Nov close of 25,144.30, three sessions in
-      spark: [25299.35, 25144.3, 25291.1, 25387.4, 25227.95], // the last five sessions: 12, 13, 16, 17 and 18 Nov — 10 Nov was the Diwali-Balipratipada holiday
+      close: 25607.2,
+      dayChange: -277.3,
+      dayChangePct: -1.07,
+      weekChangePct: -0.75, // measured from the 20 Nov close of 25,800.60, four sessions in
+      spark: [25800.6, 25349.65, 25819.25, 25884.5, 25607.2], // the last five sessions: 20, 23, 25, 26 and 27 Nov — 24 Nov was the Guru Nanak Jayanti holiday
       returns:     { oneY: -1.88, threeY: 8.84, fiveY: 6.92 }, // 1Y absolute; 3Y and 5Y annualised, measured to the 6 Nov 2026 close
-      note: "25,227.95, down 159.45 points or 0.63% — the first fall in three sessions, and it was made early. The index opened at 25,323.15, 64 points below Tuesday's close, ran to 25,390.80 inside the first hour, then slid to 25,141.80 before the closing auction lifted it 86 points off the low. The close is 163 points below the high, so the afternoon was a grind rather than a flush. Breadth was the part that hurt: 1,098 NSE stocks rose against 2,485 that fell, 126 hit lower circuits against 80 upper circuits, and 91 stocks printed one-year lows against 67 at 52-week highs. India VIX closed at 15.57, up 0.29%, which is a rise but not a fear reading. (NSE's own ind_close_all file for 18 November for the open, high, low, close and points change; Upstox's 16:02 IST wrap, Business Standard and Capital Market's 16:38 IST close report all print 25,227.95 and -0.63% on the same 25,387.40 previous close.)"
+      note: "25,607.20, down 277.30 points or 1.07% on Friday and 193.40 points or 0.75% for the week — the first weekly fall after four weeks of gains that had added about 14-15%. The shape of the week was two bad ends and a strong middle. Monday took 1.75% off to 25,349.65; Wednesday added 1.85% to 25,819.25 and Thursday 0.25% to 25,884.50, the week's high close; Friday opened at 25,839.25, touched 25,909.15 and slid to 25,565.90 before the closing auction left it 277 points lower. Tuesday 24 November was closed for Guru Nanak Jayanti, so this was a four-session week. The selling was concentrated: Nifty Bank fell 2.47% for the week, PSU Bank 3.94%, Financial Services 1.85% and Auto 2.04%, while IT rose 4.58% and Realty 2.14%. India VIX closed at 16.55, down 1.72% on the day and 4.45% on the week from 17.32. (NSE's ind_close_all files for 20, 23, 25, 26 and 27 November for every level and points change; Upstox's weekly wrap, Capital Market's 16:55 IST week-in-review, The Hindu BusinessLine and Reuters all print 25,607.20 and a 0.75% weekly fall.)"
     },
     {
       name: "Nifty Next 50",
-      close: 71714.7,
-      dayChange: -978.3,
-      dayChangePct: -1.35,
-      weekChangePct: -1.59, // measured from the 13 Nov close of 72,874.69
-      spark: [73481.25, 72874.69, 72490.25, 72693, 71714.7], // the last five sessions: 12, 13, 16, 17 and 18 Nov
+      close: 72656.95,
+      dayChange: -100.0,
+      dayChangePct: -0.14,
+      weekChangePct: -0.75, // measured from the 20 Nov close of 73,207.25
+      spark: [73207.25, 72245.4, 72788.05, 72756.95, 72656.95], // the last five sessions: 20, 23, 25, 26 and 27 Nov
       returns:     { oneY: 3.4, threeY: 16.58, fiveY: 10.7 }, // 1Y absolute; 3Y and 5Y annualised, measured to the 6 Nov 2026 close
-      note: "71,714.70, down 978.30 points or 1.35%, and the gap to the Nifty is the story: 72 basis points on a day when the benchmark fell 63. It opened at 72,500.05 — already 193 points below Tuesday — made a high of 72,580.25 and a low of 71,546.80, closing 866 points under the high and 168 above the low. This is the bucket that carries the consumer-durables and auto weightings, and those two sectors fell 3.13% and 1.35%, so a 1.35% index fall is roughly what the composition implies rather than a separate event. Two sessions of gains are now gone and more: the index sits 1.59% below Friday's 72,874.69. (NSE's ind_close_all file for 18 November; ET's index watch and researchandinvest's 16:08 IST table both print 71,714.70 and -1.35% on a 72,693.00 previous close.)"
+      note: "72,656.95, down 100.00 points or 0.14% on Friday and 550.30 points or 0.75% for the week — the same weekly percentage as the Nifty to two decimals, which hides a very different path. Monday fell 1.31% to 72,245.40, harder than the benchmark's 1.75% only in the sense that it never recovered: Wednesday added 0.75% to 72,788.05, Thursday gave back 0.04% and Friday 0.14%. Friday's range was 72,543.60 to 73,203.65 and the close sat 547 points under the high. This is the bucket that carries the large non-Nifty names in financials, capital goods and consumer, so it took the PSU-bank and NBFC profit-booking without the IT weight that rescued the Nifty. (NSE's ind_close_all files for 20 and 27 November for the close, open, high, low and points change; MarketCue's week-48 table and OI Charts print 72,656.95 and -0.75% on the week.)"
     },
     {
       name: "Nifty Midcap 150",
-      close: 22389.75,
-      dayChange: -258.95,
-      dayChangePct: -1.14,
-      weekChangePct: -1.29, // measured from the 13 Nov close of 22,681.25
-      spark: [22760.75, 22681.25, 22588.35, 22648.7, 22389.75], // the last five sessions: 12, 13, 16, 17 and 18 Nov
+      close: 22652.7,
+      dayChange: 2.7,
+      dayChangePct: 0.01,
+      weekChangePct: -0.43, // measured from the 20 Nov close of 22,750.80
+      spark: [22750.8, 22542.45, 22591.4, 22650.0, 22652.7], // the last five sessions: 20, 23, 25, 26 and 27 Nov
       returns:     { oneY: 1.59, threeY: 14.2, fiveY: 13.62 }, // 1Y absolute; 3Y and 5Y annualised, measured to the 6 Nov 2026 close
-      note: "22,389.75, down 258.95 points or 1.14%, and the ordering inside the mid-cap bucket was uniform for once: the 150 fell 1.14%, the Midcap 100 1.22%, the Midcap 50 1.33% and the Midcap Select 1.36%, so the narrower the index the worse it did — the reverse of Tuesday, when the 50 and the 100 both beat the 150. The range was 22,365.05 to 22,620.50 and the close sat 231 points under the high; advance-decline inside the 150 was 21 up and 128 down. The names that hurt were the cables and capital-goods line: Apar Industries -4.45%, KEI Industries -4.20%, Ashok Leyland -4.17%, APL Apollo -2.74%. (ET's closing print of 22,389.75, -258.96, -1.14%; Capital Market's 16:38 IST close report and ET's index watch both give -1.14%. ET's point change of -258.96 is a paise larger than the exact difference from the 22,648.70 previous close, a rounding artefact in the feed; -258.95 is used here so the close and the change reconcile.)"
+      note: "22,652.70, up 2.70 points or 0.01% on Friday and down 98.10 points or 0.43% for the week — so the mid-cap 150 lost about a third of the benchmark's weekly fall and then outran it by 108 basis points on the last day. Monday fell 0.92% to 22,542.45, Wednesday added 0.22%, Thursday 0.26% to 22,650.00 and Friday 0.01%. Friday's range was 22,617.75 to 22,834.15, a 216-point band on an index that ended 2.70 points up, which is what a tape with a bid under the second line and an offer in the first looks like. The names doing the work were the defence and capital-goods mid-caps: BEML +14.31% for the week, Action Construction Equipment +13.27%, Lloyds Metals -9.69% and APL Apollo -28.85% the two that hurt. (NSE's ind_close_all files for 20, 23, 25, 26 and 27 November; Upstox's Nifty Midcap 150 history page and Moneycontrol's 23 November print for the 22,750.80 and 22,542.45 closes; MarketCue's week-48 table for the -0.43%.)"
     },
     {
       name: "Nifty Smallcap 250",
-      close: 17668.0,
-      dayChange: -86.85,
-      dayChangePct: -0.49,
-      weekChangePct: -1.52, // measured from the 13 Nov close of 17,940.54
-      spark: [17994.5, 17940.54, 17771.25, 17754.85, 17668], // the last five sessions: 12, 13, 16, 17 and 18 Nov
+      close: 17829.9,
+      dayChange: 94.6,
+      dayChangePct: 0.53,
+      weekChangePct: 0.25, // measured from the 20 Nov close of 17,785.50
+      spark: [17785.5, 17662.6, 17630.6, 17735.3, 17829.9], // the last five sessions: 20, 23, 25, 26 and 27 Nov
       returns:     { oneY: 1.9, threeY: 11.97, fiveY: 12.42 }, // 1Y absolute; 3Y and 5Y annualised, measured to the 6 Nov 2026 close
-      note: "17,668.00, down 86.85 points or 0.49% — the smallest fall of the four equity cards, and the only one where the tape improved through the afternoon. Moneycontrol's 13:09 IST snapshot had the index at 17,633.85, down 0.68%, inside a 17,619.35 to 17,780.35 range; the close of 17,668.00 is 34 points above that intraday print, so the last two hours were net buying in the smallest names while the Nifty was still drifting lower. That reverses the pattern of the previous two sessions, when the small-caps fell while the large-caps rose. (ET's index watch and closing list print 17,668 and -0.49%; Capital Market's 16:38 IST report gives -0.49%. The level is carried at the rupee because no second source published this index to two decimals at the close — the percentage is double-confirmed, the paise are not.)"
+      note: "17,829.90, up 94.60 points or 0.53% on Friday and 44.40 points or 0.25% for the week — the only one of the four NSE cards that finished the week green, and the one that did best on the day the Nifty lost 1.07%. Monday fell 0.69% to 17,662.60, Wednesday slipped to 17,630.60, and then Thursday added 0.59% to 17,735.30 and Friday 0.53%. The close is 32 points under Friday's 17,896.55 high and 89 above the 17,740.80 low, so the buying came early and held. 35 Nifty 500 stocks set a 52-week closing high during the week against 15 that set a low, and most of those highs were here: BEML, Action Construction Equipment, MCX and Glenmark among them. (NSE's ind_close_all file for 27 November and OI Charts' 23 November close of 17,662.60 for the start of the week; MarketCue's week-48 table for +0.25% and the 52-week-high count.)"
     },
     {
       name: "BSE SME Index",
-      close: 113874.59,
-      dayChange: -759.1,
-      dayChangePct: -0.66,
-      weekChangePct: -2.88, // measured from the 13 Nov close of 1,17,247.82
-      spark: [117808.56, 117247.82, 115359.64, 114633.69, 113874.59], // the last five sessions: 12, 13, 16, 17 and 18 Nov — every point printed
+      close: 113313.68,
+      dayChange: 386.03,
+      dayChangePct: 0.34,
+      weekChangePct: -0.18, // measured from the 20 Nov close of 1,13,514.50
+      spark: [113514.5, 112438.91, 112130.99, 112927.65, 113313.68], // the last five sessions: 20, 23, 25, 26 and 27 Nov — every point printed
       returns:     { oneY: 9.81, threeY: 40.48, fiveY: 70.41 }, // 1Y absolute; 3Y and 5Y annualised, measured to the 6 Nov 2026 close
-      note: "1,13,874.59, down 759.10 points or 0.66% — the fourth consecutive fall, which has taken the platform 3.34% below its 12 November close of 1,17,808.56. It opened at 1,14,523.34, made a 1,14,820.30 high and a 1,13,706 low, closing 946 points under the high and 169 above the low. The comparison that matters is with the small-cap tape: the Nifty Smallcap 250 fell 0.49% today against the SME platform's 0.66%, a gap of 17 basis points after Tuesday's 54, so the de-rating of the smallest listed companies continues but is slowing. (Goodreturns' BSE index table for 18 November for the close, open, high, low and the 1,14,633.69 previous close; the 0.66% fall reconciles with that previous close to the paisa.)"
+      note: "1,13,313.68, up 386.03 points or 0.34% on Friday and down 200.82 points or 0.18% for the week — the smallest weekly move on the board, and a change of character. The platform fell 3.18% the previous week and 2.88% the week before that; this week it fell 0.95% on Monday to 1,12,438.91, drifted to 1,12,130.99 on Wednesday, then rose 0.71% on Thursday and 0.34% on Friday. Friday's range was 1,12,945.88 to 1,13,798.50 from a 1,13,042.15 open. The index sits 8.14% below its 52-week high of 1,23,353.65 and 53.4% above its low of 73,866.86, so the de-rating that began in November has stopped rather than reversed. (BSE Indices' own index page for the 20, 23 and 25 November values; LiveMint and Goodreturns' BSE sector table for the 27 November close, open, high, low and the 1,12,927.65 previous close; ANAND Rathi's index page for the same 1,13,331.27 intraday print and the 52-week range.)"
     }
   ],
 
-  dailyWrap: {
-    label: "The Day That Was",
-    kicker: "Daily Wrap",
-    headline: "Nifty ends at 25,227.95 and the Sensex at 82,031.81, down 0.63% and 0.61%, as consumer durables lost 3.13% and metal 2.46%, PSU banks and pharma held, and 2,485 stocks fell against 1,098 that rose",
-    summary: "Two sessions of gains, gone in one. The Nifty opened at 25,323.15, ran to 25,390.80 and then spent the rest of the day sliding to a 25,141.80 low before closing at 25,227.95, down 159.45 points or 0.63%; the Sensex traded between 81,780.47 and 82,578.87 and settled at 82,031.81, down 500.38 points or 0.61%, after falling 751.72 points at its worst. The selling was concentrated and specific. Nifty Consumer Durables fell 3.13% with Titan down 5.30% to Rs 4,648.10 and Kalyan Jewellers down 4.80%, Nifty Metal fell 2.46% as global commodity prices eased and the dollar firmed to 103.76, and Nifty IT fell 1.24% with TCS down 2.13% — on the morning after Nvidia beat estimates. Only three sector indices closed green: PSU Bank 0.59% on SBI's 2.38%, Media 0.46% on Sun TV's 5.56%, Pharma 0.15% on Cipla's 2.09%. The broader market did worse than the benchmarks — the Nifty 500 fell 0.81% with 376 decliners against 122 advancers, and across the NSE 2,485 stocks fell against 1,098 that rose, with 126 lower circuits and 91 one-year lows. India VIX closed at 15.57, up 0.29%, and market capitalisation of NSE-listed firms slipped to Rs 501.55 lakh crore. The reason given in every close report is profit-booking after the two-session run, with a second worry about whether November's record foreign inflow holds: FPIs bought another Rs 4,195 crore on Tuesday, taking the five-session total to Rs 35,190 crore, but the rupee at 93.44 against the dollar and a US 10-year at 5.095% are the counterweights.",
+  dailyWrap: null,
+
+  weeklyWrap: {
+    label: "The Week That Was",
+    kicker: "Weekly Wrap",
+    headline: "Nifty ends the week at 25,607.20 and the Sensex at 83,339.26, down 0.75% and 0.69% in four sessions, as IT gained 4.58% and PSU banks lost 3.94%, and APL Apollo fell 28.85% on the Tata Steel transaction",
+    summary: "Four weeks of gains ended in four sessions. The Nifty 50 fell 193.40 points or 0.75% to 25,607.20 and the Sensex 580.45 points or 0.69% to 83,339.26, and the shape of the week mattered more than the size: Monday took 1.75% off the Nifty, Wednesday and Thursday put back 2.10%, and Friday's 1.07% fall in the last session of the week returned most of it. Tuesday 24 November was closed for Guru Nanak Jayanti, so there were four sessions, not five. The rotation was clean. IT was the week's best sector at +4.58% — TCS +8.26%, HCLTech +5.93%, Infosys +4.85%, Tech Mahindra +3.88% — after two weeks of losses and on a bounce in global technology; realty added 2.14% and pharma 2.07%. Financials were the funding source: Bank -2.47%, PSU Bank -3.94%, Financial Services -1.85%, with Shriram Finance -4.99%, Axis Bank -4.56% and SBI -3.54%, profit-booking in the group that had risen 18% in the four weeks to 20 November. Metal lost 3.20% and media 4.62%. Underneath the benchmarks the week was flat rather than weak — Midcap 150 -0.43%, Smallcap 250 +0.25%, Nifty 500 -0.58% — and 221 of the 497 Nifty 500 stocks ended higher, with the median one down 0.4%. The single largest event was corporate: Tata Steel agreed to buy APL Apollo's downstream tubes and colour-coated steel businesses for Rs 28,000 crore, take a 26.38% stake in APL Apollo for Rs 15,510.61 crore and make an open offer of up to Rs 16,755.66 crore, a package of up to Rs 60,266.27 crore; APL Apollo fell 28.85% for the week and Tata Steel 7.90%. Crude did the macro damage: Brent rose about 5% to $95.44 on attacks on Saudi energy infrastructure and on tankers near the Strait of Hormuz, the rupee weakened about 0.5% to 92.98, and a Reuters poll of economists has the RBI raising rates 25 basis points at its December meeting. Foreign buying did not stop — NSDL's provisional count puts FIIs at a net Rs 1,53,705 crore for November — but it slowed, and the Nifty is still up 12.5% for the month.",
     stats: [
-      "Nifty -0.63%",
-      "Sensex -0.61%"
+      "Nifty -0.75%",
+      "Sensex -0.69%"
     ],
-    statsLabel: "Day"
+    statsLabel: "Four sessions"
   },
 
-  weeklyWrap: null,
-
   dayByDay: [
-{
-      date: "2026-11-12",
-      label: "Thu 12 Nov",
-      niftyClose: 25299.35,
-      niftyChangePct: 0.18,
-      sensexChangePct: 0.04,
-      note: "The week's high-water mark, and nobody noticed at the time: 44.30 points or 0.18% to 25,299.35, the highest close of the week, after trading between 25,142.95 and 25,384.80, with the Sensex up just 31.61 points or 0.04% at 81,911.01. Three sessions into the week the Nifty had added 1.21% and the Sensex 1.25%. The rotation inside the day ran the other way from Wednesday's: the Nifty Next 50 gave back 0.01% to 73,481.25 and IT stayed weak, while the broader market carried on — Midcap 150 closed at 22,760.75 and Smallcap 250 at 17,994.50, both the week's highs. The day's news was not Indian. Nvidia's chief executive resigned and global bond yields rose, which is what set Friday up: a market that had spent four sessions climbing a wall of domestic worry met a global one at the top. (Capital Market's week-in-review for 25,299.35, 81,911.01, +44.30, +31.61 and the three-session cumulative +1.21% and +1.25%; exa.ai's daily record for the 25,213.50 open and the 25,142.95 to 25,384.80 range; the Midcap 150 and Smallcap 250 closes are arithmetic on Friday's printed close and day change — 22,681.25 + 79.50 and 17,940.54 + 53.96 — not separate prints.)"
-    },
-{
-      date: "2026-11-13",
-      label: "Fri 13 Nov",
-      niftyClose: 25144.3,
-      niftyChangePct: -0.61,
-      sensexChangePct: -0.39,
-      note: "The first fall of November, and it was made in the afternoon rather than at the open. The Nifty started near 25,139, sank to 25,054.40, recovered to a 25,246 high and closed at 25,144.30, down 155.05 points or 0.61%; the Sensex closed at 81,592.45, down 318.56 points or 0.39%. Breadth was the month's weakest: 1,446 NSE stocks rose and 2,179 fell, and 38 of the 50 constituents closed lower. The trigger was entirely macro — October CPI at 6.09% against September's 5.54%, food inflation at 8.94% from 7.74% — and the tape immediately began pricing a December repo hike. The 10-year benchmark yield rose to 7.302% from 7.249%, a five-basis-point repricing in a single session, and the rupee closed at 94.24 to the dollar on Moneycontrol's weekly count, 33 paise weaker than the prior Friday's 93.91, though some Friday wraps printed 94.20. Every NSE sector except energy (+0.03%) and FMCG (-0.01%) fell, led by realty -1.39%, auto -1.07% and metal -0.98%, while the wider market lost less than the benchmark for a fourth session: Midcap 150 -0.35%, Smallcap 250 -0.30%, Nifty 500 -0.55%. Brent settled at $95.28 for December delivery. What the day did not do is break the week. (This page's Friday edition for the session's own detail, built on NSE's closing file and researchandinvest's 16:08 IST tables; Moneycontrol's weekly wrap for the 94.24 close against 93.91 and the 93.61-94.94 weekly range; Capital Market and Upstox for the two closes and point changes; ET's indices board for the sector percentages.)"
-    },
-{
-      date: "2026-11-16",
-      label: "Mon 16 Nov",
-      niftyClose: 25291.1,
-      niftyChangePct: 0.58,
-      sensexChangePct: 0.63,
-      note: "A large-cap day that the rest of the market did not attend. The Nifty opened at 25,206.15, dipped to 25,172.10, ran to 25,337.60 and closed at 25,291.10, up 146.80 points or 0.58%; the Sensex ran from 81,810.98 to a 82,311.65 high and a 81,762.82 low before settling at 82,104.79, up 512.34 points or 0.63%. Underneath that, breadth was the worst of the month: of 3,774 NSE stocks traded, 1,175 advanced, 2,515 declined and 84 were unchanged. Nifty FMCG was the best sector at +1.87% to 47,708.10, closing on its high; Nifty Bank made a record close at 61,575.90, up 541.80 points or 0.89% and 189 points short of its 3 February intraday record of 61,764, with 13 of its 14 constituents higher and Bank of Baroda the only faller at -1.33%. Against that, Nifty Pharma -1.53%, Nifty Metal -1.50%, Nifty Realty -1.34% and Nifty Auto -1.29%. India VIX closed at 15.68, up 1.16%, on a day the index rose — the options market did not read Monday as a de-risking. NSE-listed market capitalisation ended at Rs 504.63 lakh crore. The single biggest stock event was Tata Motors PV, down 8.70% to Rs 262.40 after a September-quarter loss of Rs 5,531 crore and a cut to JLR's FY27 guidance, which put it 1.3% above its 52-week low."
-    },
-{
-      date: "2026-11-17",
-      label: "Tue 17 Nov",
-      niftyClose: 25387.4,
-      niftyChangePct: 0.38,
-      sensexChangePct: 0.52,
-      note: "A second gain that the afternoon trimmed. The Nifty opened at 25,277.30, fell to 25,267.30, ran to 25,501.35 — its first print above 25,500 since February 2026 — and closed at 25,387.40, up 96.30 points or 0.38%; the Sensex traded between 82,091.90 and 82,897.49 before settling at 82,532.19, up 427.40 points or 0.52%. Breadth was negative on the NSE at 2,012 advancing against 2,148 declining, and near-even on the BSE at 1,817 up and 1,813 down, so the index rose while the median stock fell. Nifty PSU Bank was the best sector at +1.95% to 9,486.60, with Bank of Maharashtra +4.34%, Bank of India +4.12% and PNB +3.74%; Nifty Realty added 1.94% to 926.50 on pre-sales data that showed Q2 FY27 bookings up 92% year on year across the listed developers; and Nifty Bank closed at a record 62,273.25, up 697.35 points or 1.13%, after an all-time intraday high of 62,442.20. Nifty IT was the worst at -0.90% to 31,654.10 on a global selloff in AI and semiconductor shares ahead of Nvidia's results, with HCLTech -2.09% and Tech Mahindra -1.43%. India VIX fell 1.02% to 15.52. The rupee appreciated 46 paise to 93.47, Brent eased to about $92.68, and foreign portfolio inflows into Indian equities reached a record $9.53 billion for November. Brainbees Solutions (FirstCry) was the 500's biggest gainer on a Q2 loss that narrowed 75% to Rs 12.6 crore."
+    {
+      date: "2026-11-23",
+      label: "Mon 23 Nov",
+      niftyClose: 25349.65,
+      niftyChangePct: -1.75,
+      sensexChangePct: -1.77,
+      note: "The week opened with its worst session. The Nifty fell 450.95 points or 1.75% to 25,349.65, having opened at 25,929.15, touched 25,992.60 and then slid to 25,343.85 — a 649-point range that closed two points off the low. The Sensex lost 1,483.72 points or 1.77% to 82,435.99. The fall was almost entirely financial: Nifty Bank -3.17% to 62,585.35, PSU Bank -3.25% to 9,559.65, Financial Services -2.49% and Commodities -2.72%, with Metal -3.68% to 11,819.25 alongside. IT was the only big sector bid, up 1.69% to 31,850.80. The second line held better than the first — Next 50 -1.31%, Midcap 150 -0.92% to 22,542.45, Smallcap 250 -0.69% to 17,662.60, Nifty 500 -1.41% — and India VIX rose 2.18% to 17.70, its high for the week. (NSE's ind_close_all file for 23 November for every index level and percentage; Capital Market's week-in-review for the Nifty 25,349.65 and Sensex 82,435.99 closes and both point changes; Moneycontrol's 16:10 IST print for the 22,875.20 high and 22,540.35 low of the Midcap 150.)"
     },
     {
-      date: "2026-11-18",
-      label: "Wed 18 Nov",
-      niftyClose: 25227.95,
-      niftyChangePct: -0.63,
-      sensexChangePct: -0.61,
-      note: "A fall the close reports called profit-booking and the tape called something narrower. The Nifty opened 64 points lower at 25,323.15, made a 25,390.80 high inside the first hour, then slid to 25,141.80 — 246 points below Tuesday's close — before the closing auction took it to 25,227.95, down 159.45 points or 0.63%. The Sensex fell 751.72 points to a 81,780.47 low and closed at 82,031.81, down 500.38 points or 0.61%. The damage was in consumer durables (-3.13%, Titan -5.30%) and metal (-2.46%), not in banks: Nifty Bank fell 0.38% and PSU Bank rose 0.59% on SBI +2.38%. Breadth was the real signal — 1,098 advances against 2,485 declines on the NSE, 126 lower circuits, 91 stocks at one-year lows — while India VIX rose only 0.29% to 15.57. FPIs had bought Rs 4,195.38 crore on Tuesday; the 18 November flow print was not available at the close. (NSE ind_close_all for 18 November; Upstox 16:02 IST, Capital Market 16:38 IST, Business Standard and India Today for the same closes and the breadth numbers.)"
+      date: "2026-11-24",
+      label: "Tue 24 Nov",
+      niftyClose: null, // market holiday — Prakash Gurpurb Sri Guru Nanak Dev
+      niftyChangePct: null,
+      sensexChangePct: null,
+      note: "Markets were closed all day for Prakash Gurpurb Sri Guru Nanak Dev (Guru Nanak Jayanti). There was no NSE or BSE session, so no close, no change and no breadth — the week ran Monday, Wednesday, Thursday and Friday. (Upstox's weekly wrap and Capital Market's week-in-review both record the 24 November holiday.)"
+    },
+    {
+      date: "2026-11-25",
+      label: "Wed 25 Nov",
+      niftyClose: 25819.25,
+      niftyChangePct: 1.85,
+      sensexChangePct: 1.82,
+      note: "The week's biggest gain, and it came back through the level Monday had broken. The Nifty rose 469.60 points or 1.85% to 25,819.25, from a 25,658.35 open, a 25,619.00 low and a 25,951.65 high; the Sensex added 1,502.29 points or 1.82% to 83,938.28. The leadership was the mirror image of Monday's: FMCG +3.79% to 50,143.50, its best session in months, Pharma +2.38%, Financial Services +2.17% and Bank +1.79% to 63,703.25, with IT +1.12%. Media fell 4.44% and Metal 2.04% on the same day. The broader market lagged the benchmark for once — Nifty 500 +1.17%, Next 50 +0.75%, Midcap 150 +0.22% to 22,591.40 — and India VIX was flat at 17.67. The trigger reported across the close reports was sustained foreign inflow plus a firm Asian session. (NSE's ind_close_all file for 25 November for all levels and percentages; Capital Market's week-in-review for the two benchmark closes and point changes.)"
+    },
+    {
+      date: "2026-11-26",
+      label: "Thu 26 Nov",
+      niftyClose: 25884.5,
+      niftyChangePct: 0.25,
+      sensexChangePct: 0.46,
+      note: "A narrow gain that was really an IT day. The Nifty added 65.25 points or 0.25% to 25,884.50 — the week's high close — inside a 25,733.50 to 25,974.95 range, and the Sensex rose 390.31 points or 0.46% to 84,328.59, its high for the week. Nifty IT jumped 3.66% to 33,386.95, its best session since the sector began falling in early November, with Realty +3.27%, Metal +1.17% and Pharma +0.45% behind it. FMCG gave back 0.94% of Wednesday's 3.79%, Bank slipped 0.26% and PSU Bank 0.68%. Breadth was thin: Nifty 500 +0.25%, Next 50 -0.04%, Midcap 150 +0.26% to 22,650.00, Smallcap 250 +0.59% to 17,735.30. India VIX fell 4.73% to 16.84, the week's biggest one-day drop in volatility. (NSE's ind_close_all file for 26 November for all levels and percentages; Capital Market's week-in-review for the two benchmark closes and point changes.)"
+    },
+    {
+      date: "2026-11-27",
+      label: "Fri 27 Nov",
+      niftyClose: 25607.2,
+      niftyChangePct: -1.07,
+      sensexChangePct: -1.17,
+      note: "The week's second bad end, and the one that set the sign for it. The Nifty lost 277.30 points or 1.07% to 25,607.20, opening at 25,839.25, reaching 25,909.15 and falling to 25,565.90; the Sensex lost 989.33 points or 1.17% to 83,339.26, and Bank Nifty 494.40 points or 0.78% to 63,040.90. IT gave back 1.88% of Thursday's 3.66%, Auto fell 1.48%, Realty 1.43% and Financial Services 1.33%, while Metal rose 1.40% and Media 0.53%. Shriram Finance -3.96%, Bajaj Auto and HCL Technologies led the Nifty 50 losses. The reason given everywhere was the same: Brent near $97-98 on attacks on Saudi energy infrastructure and tankers in the Strait of Hormuz, a rupee at about 92.98, and a Reuters poll putting a 25 basis-point RBI hike at next week's policy. The broader market held: Midcap 150 +0.01%, Smallcap 250 +0.53%, Nifty 500 -0.57%, BSE SME +0.34%, and India VIX closed at 16.55, down 1.72%. (NSE's ind_close_all file for 27 November for every level and percentage; Business Standard's close report, The Hindu BusinessLine and Reuters for the crude, rupee and RBI context; Capital Market for the 16:55 IST wrap.)"
     }
   ],
 
   sectors: [
     {
-      name: "Nifty PSU Bank",
-      changePct: 0.59,
-      note: "9,542.80 against 9,486.60, up 56.20 points or 0.59% — the day's leader, and the only sector bought from the open: it started at 9,480.15, dipped to 9,415.90, ran to 9,561.85 and closed 19 points under the high. SBI did the work, up 2.38% and the best stock in the Nifty 50; Bank of Maharashtra printed Rs 96.00, a 52-week high by a paisa, and PNB slipped 0.29% to Rs 149.57 after Tuesday's 3.74%. This is the mirror image of Tuesday, when private banks beat PSU banks by 106 basis points; today the gap is 97 points the other way, and nothing in the quarter's numbers changed between the two sessions. (NSE's ind_close_all file for the open, high, low, close and previous close; Upstox and India Today for the constituent moves; researchandinvest's 52-week-high table for Bank of Maharashtra.)"
-    },
-    {
-      name: "Nifty Media",
-      changePct: 0.46,
-      note: "1,782.80 against 1,774.65, up 8.15 points or 0.46%, from a 1,773.00 open to a 1,793.05 high and a 1,765.65 low — a 27-point range on an index this size is wide. Sun TV Network did it, up 5.56% to Rs 696.35 at a 52-week high, with PVR INOX up 2.21% to Rs 1,714.40, also a 52-week high. Nothing in the sector's earnings changed today; two cash-generative broadcasters were bought as defensives in a tape that fell 0.63%. (NSE's ind_close_all file for the levels; researchandinvest's Nifty 500 tables for the two 52-week highs; ET's index watch for the 0.46%.)"
-    },
-    {
-      name: "Nifty Pharma",
-      changePct: 0.15,
-      note: "28,200.50 against 28,157.10, up 43.40 points or 0.15%, after a 28,436.65 high and a 28,132.20 low. Cipla was the engine at +2.09%, the second-best Nifty 50 stock; Laurus Labs rose 5.32%, Ipca Labs 2.36% and Glenmark 1.68%. Against that, Caplin Point fell 7.20% to Rs 2,085.30, the worst stock in the Nifty 500. A 0.15% index gain covering a 7.2% single-stock fall is what a defensive rotation inside a falling market looks like — the money leaving metals and durables has to land somewhere, and healthcare is the usual parking spot. (NSE's ind_close_all file for the levels; Upstox and India Today for Cipla; researchandinvest's Nifty 500 tables for Caplin Point and Laurus.)"
-    },
-    {
-      name: "Nifty FMCG",
-      changePct: -0.09,
-      note: "47,569.10 against 47,611.60, down 42.50 points or 0.09% — flat, and flat is the achievement on a day like this. It opened at 47,343.15, fell to 47,079.10 and recovered to close 490 points above the low, with ITC +1.13%, Tata Consumer Products +1.66% and Honasa Consumer +1.29% to Rs 524.50 doing the lifting. The sector has been the market's least volatile for a week — -0.20% on Tuesday, -0.09% today, against the Nifty's -0.63%. (NSE's ind_close_all file for the levels; Upstox and Kotak Neo for the constituent moves; researchandinvest for Honasa's 52-week high.)"
-    },
-    {
-      name: "Nifty Bank",
-      changePct: -0.38,
-      note: "62,038.65 against 62,273.25, down 234.60 points or 0.38% — the smallest fall among the big sector indices, one session after closing at an all-time high. The range was 61,765.45 to 62,363.75 and the close sits 325 points under the high. HDFC Bank fell 0.83%, Bajaj Finance 2.43% and Jio Financial 2.44%, but SBI's 2.38% and the PSU complex held the index up. Private Bank fell 0.62% against PSU Bank's +0.59%, the widest one-day gap between the two since Monday, in the other direction. (NSE's ind_close_all file for the Bank levels; ET's index watch for Private Bank's -0.62%; Capital Market for the three Nifty drags.)"
-    },
-    {
-      name: "Nifty Financial Services",
-      changePct: -0.72,
-      note: "27,992.25 against 28,195.00, down 202.75 points or 0.72%, from a 28,119.30 open to a 27,886.65 low, closing 105 points above it. This is the index carrying the most weight in the Nifty and it fell more than the Nifty, which is the arithmetic behind the benchmark's 0.63%: HDFC Bank -0.83%, Bajaj Finance -2.43%, Jio Financial -2.44% and HDFC Life -3.29% against SBI's +2.38% and IIFL Finance's +4.01% to Rs 661.95 on the Fairfax block-deal news. (NSE's ind_close_all file for the levels; Upstox and India Today for the constituents; Capital Market for the IIFL block deal.)"
+      name: "Nifty IT",
+      changePct: 4.58,
+      note: "32,758.10 against 31,322.65, up 1,435.45 points or 4.58% — the week's best sector by more than two percentage points, and a reversal after two losing weeks. The path was Monday +1.69%, Wednesday +1.12%, Thursday +3.66% and Friday -1.88%, so three quarters of the gain was made on Thursday alone. TCS led with +8.26% to Rs 2,572.50, HCLTech +5.93% to Rs 1,424.10, Infosys +4.85% to Rs 1,151.30 and Tech Mahindra +3.88% to Rs 1,813.90. The read given across the week was a bounce in global technology and Asian tech after the November de-rating of AI trades, plus the sector's own oversold position — TCS is still 22.6% below its 52-week high and Infosys 31.9%. Friday's give-back is the honest caveat: the same global recovery that lifted the sector also made it a funding source again. (NSE's ind_close_all files for 20 and 27 November for both index levels and the four daily moves; Upstox's weekly wrap and MarketCue's week-48 table both print +4.6% for the sector; the constituent percentages are from oquilia's Nifty 50 weekly table, built on NSE's bhavcopy.)"
     },
     {
       name: "Nifty Realty",
-      changePct: -0.85,
-      note: "918.65 against 926.50, down 7.85 points or 0.85%, after a 924.15 open, a 931.05 high and a 917.75 low. Tuesday's 1.94% — the second-best sector of that session, earned on pre-sales data — is being returned a piece at a time, and the mechanism has not changed: the rate-sensitive trade runs on the ten-year, which was flat at 7.251% today, while the dollar index firmed 0.19% to 103.76 and the same Fed-hike expectations that hit metals also hit property. The sector is still up on the week, so this is a pause rather than a reversal. (NSE's ind_close_all file for the levels; Capital Market for the bond yield and the dollar index.)"
+      changePct: 2.14,
+      note: "958.95 against 938.90, up 20.05 points or 2.14%. Thursday did the work with a 3.27% jump to 972.85, the sector's best session of the week, after a flat Monday (+0.31%), a flat Wednesday (+0.02%) and a Friday give-back of 1.43%. Prestige Estates rose 6.95% for the week and Brigade Enterprises 6.83% after reporting Rs 1,600 crore of sales in the launch weekend of its Floris project at Brigade Autograph; both are in the Nifty Midcap 150, which is why the sector's gain showed up there and not in the benchmark. Realty is the one rate-sensitive sector that gained while banks fell, which is the tell that this week's move was stock-level bookings rather than a rate trade. (NSE's ind_close_all files for 20, 23, 25, 26 and 27 November for the levels and daily percentages; Upstox's weekly wrap for the +2.1% sector call; Capital Market's week-in-review for the Brigade sales figure; oquilia's weekly tables for the two stock returns.)"
     },
     {
-      name: "Nifty IT",
-      changePct: -1.24,
-      note: "31,262.30 against 31,654.10, down 391.80 points or 1.24%, and the second consecutive session in the red — Tuesday took 0.90% off, today 1.24%, for 2.12% in two sessions. It opened at 31,435.00, made a 31,605.35 high and a 31,247.05 low, closing 15 points off the low, so there was no afternoon defence. TCS fell 2.13% and Infosys about 1%, which puts the fall in the large caps rather than in a corner. The timing is the point: Nvidia beat estimates after Tuesday's US close with revenue up 103%, and Indian IT still fell 1.24% — the rupee's move to 93.44 from 93.5125 is a headwind for dollar earners and is now the more powerful variable. (NSE's ind_close_all file for the levels; Upstox and India Today for TCS and Infosys; Capital Market for the rupee.)"
+      name: "Nifty Pharma",
+      changePct: 2.07,
+      note: "28,973.55 against 28,386.90, up 586.65 points or 2.07%. Wednesday was the big day at +2.38%, with Thursday +0.45% and Friday -0.40%. The gainers were the mid-caps: Laurus Labs +9.14% to Rs 2,504.40, Torrent Pharmaceuticals +7.35% to Rs 5,034.00, Glenmark +7.06% to Rs 2,834.90 at a 52-week closing high and Rubicon Research +8.76%. Pharma has now outperformed in three of the last four weeks, which is what a defensive rotation looks like when the benchmark is falling: the money leaving financials and metals has to land somewhere, and healthcare is the usual parking spot. (NSE's ind_close_all files for 20 and 27 November for both levels; Upstox's weekly wrap for the +2.1% call; oquilia's Nifty 500 weekly gainers table for the four stock returns.)"
+    },
+    {
+      name: "Nifty FMCG",
+      changePct: 1.39,
+      note: "49,212.45 against 48,535.70, up 676.75 points or 1.39% — and almost all of it was one session: Wednesday's 3.79% to 50,143.50, the biggest single-day sector gain of the week, followed by Thursday -0.94% and Friday -0.93%. Hindustan Unilever rose 3.15% for the week to Rs 2,117.20 and ITC 1.87% to Rs 304.70, both still well below their 52-week highs. The sector has become the market's balance wheel: it gained 1.39% in a week the Nifty lost 0.75%, and it did it without any earnings news. (NSE's ind_close_all files for 20, 23, 25, 26 and 27 November for every level and daily percentage; Upstox's weekly wrap for the +1.4% sector call; oquilia's Nifty 50 weekly table for the two stock returns.)"
+    },
+    {
+      name: "Nifty Energy",
+      changePct: -1.04,
+      note: "36,935.00 against 37,321.25, down 386.25 points or 1.04%. This is the sector that should have gained: Brent rose about 5% on the week to $95.44 and touched $98, which is a margin event for upstream producers. It fell instead, because Monday's 1.78% loss and Wednesday's flat close outweighed Thursday's 0.58% and Friday's 0.15%. The divergence is the point — crude rising on a supply-risk premium out of West Asia is a cost, not a demand signal, and the market priced the import bill rather than the producer. (NSE's ind_close_all files for 20, 23, 25, 26 and 27 November for the levels and daily percentages; Upstox's weekly wrap and Reuters for Brent's 5% weekly gain to $95.44.)"
+    },
+    {
+      name: "Nifty Financial Services",
+      changePct: -1.85,
+      note: "28,337.15 against 28,871.20, down 534.05 points or 1.85%. The heaviest index in the Nifty and the reason the benchmark fell: Monday -2.49%, Wednesday +2.17%, Thursday -0.16% and Friday -1.33% to 28,337.15. Reuters put the broad financials loss at 1.9% for the week and attributed it to profit-booking after an 18% surge in the four weeks to 20 November. Bajaj Finance -3.74%, Axis Bank -4.56%, Shriram Finance -4.99% and SBI -3.54% were the drags, with the private insurers mixed. (NSE's ind_close_all files for 20 and 27 November for both levels; Reuters' weekly wrap for the 1.9% financials figure and the 18% four-week rally; oquilia's Nifty 50 weekly losers table for the four stock returns.)"
     },
     {
       name: "Nifty Auto",
-      changePct: -1.35,
-      note: "27,394.95 against 27,769.15, down 374.20 points or 1.35%, from a 27,708.40 open to a 27,310.45 low, closing 84 points above it. Tata Motors Passenger Vehicles fell 2.57% to Rs 252.55 at a 52-week low, Ashok Leyland 4.17% and Escorts Kubota 0.03% at its own one-year low, while the two-wheeler names were mixed with Hero MotoCorp 0.57% lower. Auto has now fallen in three of the last four sessions and the passenger-vehicle line is the weakest part of it. (NSE's ind_close_all file for the levels; researchandinvest's Nifty 500 tables for the 52-week lows and the constituent moves.)"
+      changePct: -2.04,
+      note: "28,199.90 against 28,787.65, down 587.75 points or 2.04%. The pattern was Monday -1.03%, Wednesday +1.16%, Thursday -0.69% and Friday -1.48%, and the Friday fall was the worst of the four. Bajaj Auto lost 2.60% for the week to Rs 10,485.00 and was named among the Nifty's biggest losers on Friday by Business Standard and The Hindu BusinessLine; Ashok Leyland -7.30% and Tata Motors Passenger Vehicles -3.13% were the mid-cap casualties. Auto is the sector with the most to lose from a weaker rupee and costlier crude, and it lost on the two days the rupee and Brent were the story. (NSE's ind_close_all files for 20, 23, 25, 26 and 27 November for the levels and daily percentages; Business Standard and The Hindu BusinessLine for the Friday losers; oquilia's weekly tables for the stock returns.)"
+    },
+    {
+      name: "Nifty Bank",
+      changePct: -2.47,
+      note: "63,040.90 against 64,635.20, down 1,594.30 points or 2.47% — the week's second-worst big sector, and the arithmetic behind the Nifty's fall. Almost half of it came on Monday alone, when the index dropped 3.17% to 62,585.35 from a 64,635.20 close; Wednesday recovered 1.79% to 63,703.25, and Thursday and Friday took 0.26% and 0.78% back off. Friday's fall of 494.40 points took it to 63,040.90, with Shriram Finance -3.99% and Axis Bank -1.98% the visible drags. The group had risen 18% in the four weeks to 20 November, so this is a valuation week, not a credit week. (NSE's ind_close_all files for 20, 23, 25, 26 and 27 November for every level and daily percentage; ETBFSI's weekly BFSI update for the 2.47% weekly fall; BusinessLine for the 63,040.90 Friday close and the 494.40-point fall.)"
     },
     {
       name: "Nifty Metal",
-      changePct: -2.46,
-      note: "12,222.30 against 12,530.30, down 308.00 points or 2.46% — the second-worst sector of the day and the biggest one-day fall in the index since late October. It opened at 12,441.85, made a 12,448.05 high and a 12,208.75 low, closing 13 points off the bottom, which means there was no afternoon bid at all. Hindalco fell 2.99% and Vedanta Aluminium 5.67%. The cause given across the close reports is the same everywhere: global commodity prices lower, the dollar firmer at 103.76 and rising expectations of a US rate hike at the December FOMC. (NSE's ind_close_all file for the levels; Upstox, Business Standard and India Today for the sector and the two stocks; Capital Market for the dollar index and the Fed context.)"
+      changePct: -3.2,
+      note: "11,878.00 against 12,271.10, down 393.10 points or 3.20%, and the losses were front-loaded: Monday -3.68% to 11,819.25, Wednesday -2.04%, then Thursday +1.17% and Friday +1.40% as the sector bounced off the low. Reuters called metals among the biggest percentage losers for a second straight week, on weaker commodity prices and worries about slowing data-centre investment. Tata Steel fell 7.90% to Rs 163.94 and Lloyds Metals 9.69% to Rs 1,556.80, with the Tata Steel move tied to the APL Apollo transaction rather than to the metal price. (NSE's ind_close_all files for 20, 23, 25, 26 and 27 November for every level and daily percentage; Reuters and Upstox's weekly wrap for the -3.2% sector call; oquilia's weekly tables for the two stock returns.)"
     },
     {
-      name: "Nifty Consumer Durables",
-      changePct: -3.13,
-      note: "The worst sector of the day by a distance: -3.13% on Upstox's close table, with India Today printing -3.08% and the BSE Consumer Durables index -3.14% to 60,677.75 from 62,644.58. Titan Company was the trigger — down 5.30% to Rs 4,648.10, the worst stock in the Nifty 50 — with Kalyan Jewellers -4.80% to Rs 650.00 and Amber Enterprises -7.68% behind it. Jewellery is the specific problem: two of the three worst names here are jewellers, in a week when gold on MCX fell 2.32% to Rs 1,31,106 per 10 grams, so the trade is a de-rating of the festive-demand story rather than a miss in it. (Upstox's 16:02 IST sector table; India Today's wrap for -3.08%; Goodreturns' BSE table for the BSE Consumer Durables close and previous close; researchandinvest's Nifty 500 tables for Kalyan and Amber; Kotak Neo for the MCX gold print.)"
+      name: "Nifty PSU Bank",
+      changePct: -3.94,
+      note: "9,491.80 against 9,881.05, down 389.25 points or 3.94% — the worst of the large sectors after media, and the sharpest one-day move of the week was here: Monday's 3.25% fall to 9,559.65. It then went nowhere: Wednesday +0.37%, Thursday -0.68%, Friday -0.40%. State Bank of India lost 3.54% for the week to Rs 1,123.90, and the pattern is the mirror of early November, when the PSU banks were the market's leadership. Zee Business names PSU banks as the week's principal drag. (NSE's ind_close_all files for 20, 23, 25, 26 and 27 November for every level and daily percentage; Upstox's weekly wrap for the -3.9% sector call; oquilia's Nifty 50 weekly losers table for the SBI return.)"
+    },
+    {
+      name: "Nifty Media",
+      changePct: -4.62,
+      note: "1,674.55 against 1,755.75, down 81.20 points or 4.62% — the week's worst sector, and the loss was made in a single session: Wednesday fell 4.44% to 1,671.50 while the Nifty rose 1.85%. Thursday -0.34% and Friday +0.53% followed. Sun TV Network, which had been the sector's defensive leader through November, lost 7.70% for the week to Rs 640.75, and Zee Business prints the sector at -4.6% with the 81.20-point fall. A 4.6% weekly fall in a defensive sector, on a week when defensives like FMCG and pharma rose, says the selling was stock-specific rather than a sector call. (NSE's ind_close_all files for 20, 23, 25, 26 and 27 November for every level and daily percentage; Upstox's weekly wrap, MarketCue's week-48 table and Zee Business' weekly table for the -4.6% call; oquilia's weekly losers table for Sun TV's -7.70%.)"
     }
   ],
 
   movers: {
     universe: "Nifty 500",
-    scope: "day",
-    source: "NIFTY 500 price returns for the single session of Wednesday 18 November 2026, measured from the 17 November 2026 close, taken from researchandinvest.com's Nifty 500 top-gainers and top-losers tables read at their 16:08 IST final snapshot, which are built from NSE's daily bhavcopy, its corporate-action file and the Nifty 500 constituent list. The Nifty 50 names are cross-read against Upstox's 16:02 IST wrap, India Today's close report, Angel One's gainers-and-losers page and Kotak Neo's closing bell, which agree on Titan -5.30% at Rs 4,648.10, SBI +2.38%, Cipla +2.09%, HDFC Life -3.29% and Hindalco -2.99%. The universe is the full 500 — Nifty 50, Nifty Next 50, Nifty Midcap 150 and Nifty Smallcap 250 together — so a name outside the headline sub-indices still ranks, and all ten names below are outside the Nifty 50 except Titan. Three basis notes, stated because they matter. First, cap tags follow NSE's size buckets where a name's index membership is unambiguous (Nifty 50 = Largecap, Nifty Midcap 150 = Midcap, Nifty Smallcap 250 = Smallcap); where membership was not checked against the constituent list today the tag is an approximation from market capitalisation and is not a claim of index membership. Second, Vedanta Aluminium is a demerged listing with a short price history; the source's Nifty 500 table ranks it, and its 52-week range is not used here for that reason. Third, the percentages are price returns from the previous close and include no adjustment for any corporate action dated today, which is the same basis the index cards use.",
+    scope: "week",
+    source: "NIFTY 500 price returns for the four sessions of the week ended Friday 27 November 2026, measured from the 20 November 2026 close to the 27 November 2026 close, taken from oquilia.com's Nifty 500 weekly gainers and losers tables, which are built from NSE's daily bhavcopy, its corporate-action file and the Nifty 500 member list, and chained across the four sessions (23, 25, 26 and 27 November — 24 November was the Guru Nanak Jayanti holiday). The universe is the full 500 — Nifty 50, Nifty Next 50, Nifty Midcap 150 and Nifty Smallcap 250 together — so a name outside the headline sub-indices still ranks; six of the ten names below are outside the Nifty 50. Cross-reads: the Nifty 50 names agree with Zee Business' weekly gainers-and-losers list (TCS, HCLTech, Infosys, BSE, Tech Mahindra and HUL up 3.2-8.3%; Tata Steel, Shriram Finance, Axis Bank, Bharti Airtel, Bajaj Finance and SBI down 3.5-7.9%), with Business Standard's and BusinessLine's Friday reports, and with Capital Market's week-in-review for APL Apollo and Tata Steel. Three basis notes, stated because they matter. First, cap tags follow NSE's size buckets by market capitalisation (Nifty 50 = Largecap, the next 150 = Midcap, the rest of the 500 = Smallcap); where a name's index membership was not re-checked against the constituent list this week the tag is an approximation from market capitalisation and is not a claim of index membership. Second, the percentages are price returns adjusted for splits and bonuses and exclude dividends, which is the same basis the index cards use; Capital Market prints APL Apollo at -29.08% against NSE's own -28.85%, a difference in the reference close rather than in the direction. Third, the week had four sessions, so a 17.58% weekly gain is a four-session move, not five.",
     gainers: [
       {
-        name: "INOX India",
-        changePct: 7.81,
+        name: "Jupiter Wagons",
+        changePct: 17.58,
         cap: "Smallcap",
-        note: "+7.81% to Rs 2,123.20, the best stock in the Nifty 500, and the arithmetic checks against Tuesday's close of about Rs 1,969: 2,123.20 is 7.81% above it. It is a capital-goods name in a session when that bucket fell 1.00%, so the move is stock-specific and it came on a day when only 47.9% of the Nifty 500 was above its 200-day average. No exchange filing was found in the sources checked, so the honest read is a single-stock re-rating inside a falling sector rather than a company event. (researchandinvest.com's Nifty 500 top-gainers table at 16:08 IST for the price and the percentage; ET's smallcap constituents table for Tuesday's Rs 1,969 level.)"
+        note: "+17.58% to Rs 224.84, the best stock in the Nifty 500 for the week, on a joint venture: Jupiter Wagons will hold 80% of a company with South Korea's Woojin Industrial Systems to manufacture metro coaches and propulsion systems in India, with Woojin holding the remaining 20%. The move takes it to 27.3% above its level a month ago but still 35.3% below its 52-week high, so this is a recovery inside a de-rated stock rather than a new high. Capital Market prints the stock's weekly gain at 17.38% against NSE's 17.58%, the difference being the reference close used. (oquilia's Nifty 500 weekly gainers table for the close and the percentage, built on NSE's bhavcopy; Capital Market's week-in-review for the JV terms and the 17.38% figure.)"
       },
       {
-        name: "Urban Company",
-        changePct: 6.87,
+        name: "PB Fintech",
+        changePct: 16.01,
         cap: "Midcap",
-        note: "+6.87% to Rs 172.73, the second-best in the 500, and a bounce rather than a trend: the stock fell 5.86% on Tuesday to Rs 161.63, so it is now 6.9% above Monday's close and still about 6% below its 52-week high of Rs 183.97. Consumer services fell 1.20% today, so this is not a sector bid. No company filing was found in the sources checked. (researchandinvest.com's Nifty 500 top-gainers table for the close and the percentage; this page's Tuesday edition for the 5.86% fall and the 52-week range.)"
+        note: "+16.01% to Rs 1,186.50, the second-best in the 500, and the largest weekly gain among the financials in a week when Nifty Financial Services fell 1.85%. Moneycontrol lists it among the week's top gainers alongside MCX, Laurus Labs, Glenmark, Prestige Estates and Dabur. Even after the move it is 39.4% below its 52-week high, which is the useful number: a 16% week inside a 39% drawdown is a bounce, not a trend. No company filing was found in the sources checked. (oquilia's Nifty 500 weekly gainers table for the close and the percentage; Moneycontrol's weekly gainers list for the name; the 52-week-high distance is oquilia's, from closing prices.)"
       },
       {
-        name: "Sun TV Network",
-        changePct: 5.56,
-        cap: "Midcap",
-        note: "+5.56% to Rs 696.35 at a 52-week high, on a day when Nifty Media rose 0.46% — the stock did 5.1 percentage points better than its own sector. It is the third session in four in which the media index has risen while the Nifty fell. No company announcement was found in the sources checked; what there is, is a cash-rich broadcaster being bought as a defensive in a tape that lost 0.63%. (researchandinvest.com's Nifty 500 tables for the price, the percentage and the 52-week high; NSE's ind_close_all file for the Media index close.)"
-      },
-      {
-        name: "HFCL",
-        changePct: 4.95,
+        name: "BEML",
+        changePct: 14.31,
         cap: "Smallcap",
-        note: "+4.95% to Rs 197.50 on a day when telecom fell 0.27% and Sterlite Technologies rose 4.93% alongside it — the optical-fibre pair moving together, which is the tell that this is a sector read and not a company one. Tuesday the two fell 3.59% and 5.00%, so today is a partial recovery rather than a new high. No company filing was found in the sources checked. (researchandinvest.com's Nifty 500 top-gainers table for both prices and percentages; this page's Tuesday edition for the prior session's falls.)"
+        note: "+14.31% to Rs 2,346.10, and it closed the week at its 52-week high — the only one of the five that did. Upstox attributes the move to the defence rally after Omnitech Engineering won an order from BrahMos Aerospace to assemble and sub-assemble metallic airframe components and canister subsystems, and notes a Bloomberg report this month that BEML aims to build tunnel-boring machines for India's infrastructure programme. Nifty India Defence rose 3.3% for the week, so BEML did about 11 percentage points better than its own theme. (oquilia's Nifty 500 weekly gainers table for the close and the percentage; Upstox's weekly wrap for the order and the tunnel-boring report; Upstox and MarketCue for the defence index's 3.3% weekly gain.)"
       },
       {
-        name: "Sterlite Technologies",
-        changePct: 4.93,
+        name: "Action Construction Equipment",
+        changePct: 13.27,
         cap: "Smallcap",
-        note: "+4.93% to Rs 673.15, and the interesting number is not the gain but the level: it closed 35.96% below its 52-week high of Rs 1,051.10 and 696% above its low of Rs 84.60, on 29.1 lakh shares. Tuesday's -5.00% and today's +4.93% are the same trade marked both ways, and the pairing with HFCL (+4.95%) is the cleanest sector signal on the board. No company filing was found in the sources checked. (researchandinvest.com's Nifty 500 top-gainers table for the price, the percentage and the range; this page's Tuesday edition for the -5.00%.)"
+        note: "+13.27% to Rs 1,325.70, also at a 52-week closing high, and 27.9% above its level a month ago — the strongest one-month run of any name in this list. It is a capital-goods crane and construction-equipment maker, and the sector's index was mixed rather than strong this week, so the move is company-specific: no exchange filing was found in the sources checked, and the honest read is order-flow expectation in the infrastructure and defence-adjacent capital-goods complex rather than a disclosed event. (oquilia's Nifty 500 weekly gainers table for the close, the percentage and the one-month return.)"
+      },
+      {
+        name: "Jammu & Kashmir Bank",
+        changePct: 11.13,
+        cap: "Smallcap",
+        note: "+11.13% to Rs 166.39, the week's fifth-best in the 500, and a genuine divergence: Nifty PSU Bank fell 3.94% over the same four sessions and Nifty Bank 2.47%, so this bank rose about 15 percentage points against its own sector. It is also 34.3% above its level a month ago, which makes it the strongest one-month performer here. No company filing was found in the sources checked, and a move of this size against the sector is usually a shareholder or an ownership story rather than a deposit story. (oquilia's Nifty 500 weekly gainers table for the close, the percentage and the one-month return; NSE's ind_close_all files for the two sector percentages.)"
       }
     ],
     losers: [
       {
-        name: "Caplin Point Laboratories",
-        changePct: -7.2,
+        name: "APL Apollo Tubes",
+        changePct: -28.85,
+        cap: "Midcap",
+        note: "-28.85% to Rs 1,509.50, the worst stock in the Nifty 500 by a distance, and this one has a disclosed cause rather than a tape. Tata Steel will acquire APL Apollo's downstream tubes and colour-coated steel businesses, including Tata Steel Colors, for Rs 28,000 crore; separately Tata Steel will buy a 26.38% stake in APL Apollo for Rs 15,510.61 crore and make an open offer of up to Rs 16,755.66 crore — a package of up to Rs 60,266.27 crore that makes Tata Steel the promoter, subject to approvals. The combined downstream capacity goes from 5 MTPA to 7.5 MTPA with a 15.5 MTPA target by 2035 and an EBITDA ambition of Rs 10,000 crore. The stock is 33.8% below its 52-week high and 31.8% lower over the month. Capital Market prints -29.08% on its reference close. (Capital Market's week-in-review for the transaction terms and the 29.08% figure; oquilia's Nifty 500 weekly losers table for the NSE-based -28.85% and the Rs 1,509.50 close.)"
+      },
+      {
+        name: "Adani Energy Solutions",
+        changePct: -10.38,
+        cap: "Largecap",
+        note: "-10.38% to Rs 1,337.00, the second-worst in the 500, and the shape is a one-day event rather than a drift: it is still 1.9% higher over the month, so the fall gave back a month's gain in a week. The sector context is against a pure read-across — Nifty Energy fell only 1.04% and Adani Green Energy 7.48%, so the two Adani utilities were sold harder than power as a group. No company filing was found in the sources checked. (oquilia's Nifty 500 weekly losers table for the close, the percentage and the one-month return; NSE's ind_close_all files for the energy sector and for Adani Green's separate weekly move.)"
+      },
+      {
+        name: "Lloyds Metals And Energy",
+        changePct: -9.69,
+        cap: "Midcap",
+        note: "-9.69% to Rs 1,556.80, and the interesting part is the timing: it fell with the metal complex on Monday and Wednesday and then rose 0.95% on Friday, when Nifty Metal gained 1.40%. It is 12.2% lower over the month and 25.9% below its 52-week high, on a market capitalisation of about Rs 87,600 crore. Reuters put the metal sector's weekly fall at 3.2% on weaker commodity prices and worries about slowing data-centre investment, and a sponge-iron and power name losing three times the sector is a high-beta expression of the same trade. (oquilia's Nifty 500 weekly losers table for the close, the percentage and the one-month return; tapetide's Nifty 500 heatmap for the market capitalisation and the Friday move; Reuters for the metal sector's weekly loss.)"
+      },
+      {
+        name: "Hyundai Motor India",
+        changePct: -9.44,
+        cap: "Largecap",
+        note: "-9.44% to Rs 2,006.00, the worst automobile name in the 500 in a week when Nifty Auto fell 2.04%, so it lost about 7.4 percentage points more than its sector. It is still 7.8% higher over the month, which makes this a give-back of November's rally rather than a re-rating, and it sits 16.3% below its 52-week high. Auto was sold on the two days the rupee and crude were the story — Friday's 1.48% sector fall came with Brent near $97 and the rupee at about 92.98 — and an import-heavy, rate-sensitive manufacturer is the natural place for that to land. No company filing was found in the sources checked. (oquilia's Nifty 500 weekly losers table for the close, the percentage and the one-month return; NSE's ind_close_all files for the auto sector's daily and weekly moves; BusinessLine and Reuters for the crude and rupee context.)"
+      },
+      {
+        name: "HFCL",
+        changePct: -8.26,
         cap: "Smallcap",
-        note: "-7.20% to Rs 2,085.30, the worst stock in the 500, on a day when Nifty Pharma rose 0.15% — a 7.35-point divergence between a stock and its own sector, with peer Laurus Labs up 5.32% in the same session. No company filing was found in the sources checked. A fall of this size inside a flat-to-up pharma tape is usually about a shareholder, a guidance cut or a regulatory letter, and nothing in today's public sources identifies which. (researchandinvest.com's Nifty 500 top-losers table at 16:08 IST for the price and the percentage; NSE's ind_close_all file for the Pharma close.)"
-      },
-      {
-        name: "CreditAccess Grameen",
-        changePct: -5.75,
-        cap: "Midcap",
-        note: "-5.75% to Rs 1,046.20, and the company is the second-worst in the 500 but not the only microfinance lender sold: Manappuram Finance fell 4.59% to Rs 283.00 in the same session, while Nifty Financial Services fell only 0.72%. Two MFI lenders falling five times faster than their sector is a read on credit cost expectations in the segment rather than on either balance sheet. No company filing was found in the sources checked. (researchandinvest.com's Nifty 500 top-losers table for both prices and percentages; NSE's ind_close_all file for the sector close.)"
-      },
-      {
-        name: "Vedanta Aluminium Metal",
-        changePct: -5.67,
-        cap: "Largecap",
-        note: "-5.67% to Rs 374.50 on a day when Nifty Metal fell 2.46% and Hindalco 2.99% — the aluminium trade being sold harder than the diversified metal index, which is what a single-commodity exposure does when the dollar firms to 103.76 and US rate-hike expectations build. It is a demerged listing with a short price history, so no 52-week range is quoted here; the source's Nifty 500 table ranks it in the universe. No company announcement was found in the sources checked. (researchandinvest.com's Nifty 500 top-losers table for the price and the percentage; Capital Market for the dollar index and the Fed context.)"
-      },
-      {
-        name: "Titan Company",
-        changePct: -5.3,
-        cap: "Largecap",
-        note: "-5.30% to Rs 4,648.10, the worst stock in the Nifty 50 and the single largest drag on the consumer-durables index's -3.13%, with Kalyan Jewellers -4.80% behind it. Gold on MCX fell 2.32% to Rs 1,31,106 per 10 grams, and a jewellery de-rating on a falling gold price is the reverse of the usual festive trade: the metal that supports the ticket size is going down, so the market marks down the studded-ratio premium at the same time. No company announcement was found in the sources checked. (researchandinvest.com's Nifty 500 top-losers table for the price and the percentage; Upstox, India Today and Angel One for the Nifty 50 ranking; Kotak Neo for the MCX gold print.)"
-      },
-      {
-        name: "Polycab India",
-        changePct: -5.12,
-        cap: "Midcap",
-        note: "-5.12% to Rs 7,307.50, and it was not alone: KEI Industries -4.20%, Apar Industries -4.45% and APL Apollo -2.74% all fell with it while capital goods fell 1.00%. Cables and wires have been the market's momentum trade for two years and today they were the funding source for the PSU-bank and pharma bid — a 5.1% fall in the group's largest name on a day the Nifty lost 0.63% is rotation, not a demand signal. No company filing was found in the sources checked. (researchandinvest.com's Nifty 500 top-losers table for the price and the percentage; ET's Midcap 150 constituents table for KEI, Apar and APL Apollo.)"
+        note: "-8.26% to Rs 172.48, and this is the sharpest trend in the list: 31.0% lower over the month and 36.6% below its 52-week high, on a market capitalisation of about Rs 27,300 crore. It is the optical-fibre and telecom-equipment name that led the small-cap tape in October, and it has now given all of that back. There was no company filing in the sources checked; the read is a momentum stock unwinding as the small-cap index's leadership rotated to defence and capital goods. (oquilia's Nifty 500 weekly losers table for the close, the percentage and the one-month return; oicharts' Nifty Smallcap 250 constituent table for the Rs 172-179 range and the market capitalisation.)"
       }
     ]
   },
 
   watch: [
     {
-      title: "Nvidia's beat is in, and Indian IT fell anyway — that is the read-across to test on Thursday",
-      detail: "Nvidia reported third-quarter fiscal 2027 revenue of $115.8 billion, up 103% year on year and 20% sequentially, with net income up 105% to $65.3 billion, diluted EPS up 108% to $2.70 and data-centre revenue up 110% to $107.6 billion. Indian IT fell 1.24% on the day that news broke, after falling 0.90% the day before, with TCS -2.13% and Infosys about -1%. So the sector is no longer trading the AI capex cycle — it is trading the rupee, which moved to 93.44 against the dollar from 93.5125, and the discount rate, with the US 10-year at 5.095%. Watch Thursday's open: a gap-up in TCS and Infosys would mean the Nvidia read-across is finally being paid for; another down day means the sector has decoupled from its usual global proxy for as long as the rupee keeps appreciating. (Capital Market's 16:38 IST close report for the Nvidia numbers and the rupee; NSE's ind_close_all file for the IT index; Upstox and India Today for the constituent moves.)"
+      title: "The RBI meets next week and a Reuters poll has a 25 basis-point hike in it — that is the week's single biggest risk",
+      detail: "Reuters reported on Friday that investors await the Reserve Bank of India's policy decision next week, where a poll of economists expects a 25 basis-point hike. Capital Market's week-in-review frames the same expectation through the global data: US third-quarter GDP was revised up to 4.3% annualised from 3.4%, October PCE inflation rose to 3.8% from 3.6% and core PCE to 3.3% from 3.1%, and it calls a 25 basis-point Fed hike in December a very real possibility. India's own October CPI print at 6.09% is what started this repricing in mid-November. Watch three things: the Bank Nifty, which fell 2.47% this week and is the most rate-sensitive large index; the ten-year G-sec; and whether the rupee at about 92.98 forces a more hawkish tone than the market expects. (Reuters' weekly wrap for the poll; Capital Market's 16:55 IST week-in-review for the US data and the Fed path.)"
     },
     {
-      title: "A Fed hike, not a cut, is what the December FOMC is now priced for — and metals are the first casualty",
-      detail: "The dollar index rose 0.19% to 103.76, the US 10-year yield sat at 5.095% and the close reports attribute the metal selloff directly to rising expectations of a rate hike at the December FOMC. Nifty Metal fell 2.46%, its worst day in about four weeks, with Hindalco -2.99% and Vedanta Aluminium -5.67%; Nifty Realty fell 0.85% for the same reason, and the ten-year G-sec was flat at 7.251%. If that expectation hardens, the two sectors that have led November — metals and realty — are the two with the most to lose, and the rupee's 93.44 is the pressure valve. Watch the dollar index and the US 10-year into the December meeting. (Upstox and Rediff for the Fed context; Capital Market for the DXY, the US 10-year, the G-sec and Brent at $92.03; NSE's ind_close_all file for the sector closes.)"
+      title: "Crude at $95.44 and the rupee at 92.98 are now the two variables that decide the index, not earnings",
+      detail: "Brent rose about 5% on the week to $95.44, having touched $98, on attacks on Saudi energy infrastructure and on tankers near the Strait of Hormuz; The Hindu BusinessLine puts the weekly gain at about 5% to around $97 with intraday prints of $97-98, and Upstox prints the Friday close at $95.44. The rupee weakened about 0.5% to near 92.98. For India the transmission is direct: a higher import bill widens the current-account deficit, feeds the CPI that the RBI is already fighting, and marks down every importer's margin. Watch the oil marketing companies and paints on Monday, and the rupee's open — a print below 93 would put the December policy in play again. (Upstox's weekly wrap and The Hindu BusinessLine for Brent and the rupee; Reuters for the Strait of Hormuz and Saudi infrastructure attacks.)"
     },
     {
-      title: "November's foreign inflow is a record $9.53 billion, and one down day does not test it",
-      detail: "FPIs bought Rs 4,195.38 crore of Indian equities on Tuesday, taking the five-session total to Rs 35,190.54 crore while domestic institutions sold Rs 20,341.40 crore over the same five sessions — the mirror image of the pattern through the summer. Today's fall was attributed in part to doubts about whether that flow can continue, and the mechanism is narrow: with DIIs net sellers, the marginal buyer of Indian large-caps this month has been foreign. Watch the 19 November cash-market print. A single negative FII day after five positive ones is noise; two in a row would put the Nifty's 25,000 support — the level every technical note on the street is quoting — in play. (researchandinvest.com's FII/DII table for the daily and five-day totals; Upstox and Rediff for the flow narrative; ET's market wrap for the 25,000 support and 25,300 resistance levels.)"
+      title: "IT rose 4.58% in a week and then fell 1.88% on Friday — the bounce is unproven until it survives a second week",
+      detail: "The sector's week was Monday +1.69%, Wednesday +1.12%, Thursday +3.66% and Friday -1.88%, which is a four-day round trip that ended with the index up 4.58% but with the last session in the red. TCS gained 8.26% and HCLTech 5.93%, and both are still 22.6% and 17.7% below their 52-week highs. The reason to be careful is the driver: the gain came from a recovery in global technology and Asian tech, not from an Indian order-book or currency event, and the same global recovery made Indian IT a funding source again on Friday. Watch whether the sector holds Wednesday's and Thursday's gains on Monday and Tuesday, and whether the rupee — the sector's other variable — stabilises. (NSE's ind_close_all files for the four daily sector moves; oquilia's Nifty 50 weekly table for the stock returns and the 52-week-high distances.)"
     },
     {
-      title: "SEBI's free-float idea took 1.96% off the capital-market index in one session",
-      detail: "Nifty Capital Markets fell 1.96% to 5,783 after SEBI chairman Tuhin Kanta Pandey reportedly said the regulator is considering linking margin-trading-facility limits to a stock's free float. CAMS fell 3.76%, KFin Technologies 3.34%, Angel One 3.29%, BSE 2.83%, MCX 2.33% and CDSL 1.61%; only 360 ONE WAM (+0.68%), Aditya Birla Sun Life AMC (+0.57%) and IEX (+0.52%) closed green. The index is still up 10.32% over 30 days, so this is a policy headline landing on a crowded trade. Watch for the consultation paper: if MTF limits are tied to free float, the smaller and more closely-held brokers lose the most leverage capacity. (Capital Market's 16:38 IST close report for the SEBI remark and every constituent move; NSE's ind_close_all file for the index level.)"
+      title: "Foreign buying is still running at a record pace for November, and it is now the only bid under large-caps",
+      detail: "NSDL's provisional data, cited by Upstox, shows foreign institutional investors at a net Rs 1,53,705 crore of Indian equity purchases for November as of Friday's close; Reuters puts the same flow at $15.48 billion and calls it a record month. That flow is what carried the benchmarks to within striking distance of their all-time highs before this week's 0.75% fall. The risk is that it is price-elastic: four weeks of gains brought the Nifty within about 1% of erasing its 2025-26 losses, and this week's profit-booking in financials is what a marginal buyer taking some off the table looks like. Watch the daily FII print and whether the Nifty holds 25,350, Monday's low close and the level the week's two bad sessions both tested. (Upstox's weekly wrap for the NSDL provisional figure; Reuters for the $15.48 billion and the record-month description; NSE's ind_close_all files for the 25,349.65 Monday close.)"
     }
   ],
 
   reads: [
     {
-      title: "Market wrap, Nov 18: SENSEX falls 500 pts, NIFTY50 ends below 25,250; 126 stocks hit lower circuit, Titan Company top loser",
+      title: "Market weekly wrap: NIFTY50, SENSEX end 4-week rally; Tata Steel lags, TCS leads gains",
       source: "Upstox",
-      url: "https://upstox.com/news/market-news/stocks/market-wrap-nov-18-sensex-falls-500-pts-nifty-50-ends-below-25-250-126-stocks-hits-lower-circuit-titan-company-top-loser/article-203645/"
+      url: "https://upstox.com/news/market-news/stocks/market-weekly-wrap-nifty-50-sensex-end-4-week-rally-tata-steel-lags-tcs-leads-gains/article-204119/"
     },
     {
-      title: "Stock Market Close: Sensex sheds 500 pts, Nifty at 25,228; consumer durables top sectoral loser",
-      source: "Business Standard",
-      url: "https://www.business-standard.com/markets/news/stock-market-live-november-18-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-bond-yields-hero-motocorp-share-price-hcltech-stock-price-today-ipo-today-126111800134_1.html"
-    },
-    {
-      title: "Sensex falls 500 points, Nifty settles at 25,228; Titan sinks over 4%",
-      source: "India Today",
-      url: "https://www.indiatoday.in/business/market/story/sensex-falls-500-points-nifty-settles-at-25228-titan-sinks-over-4-3041463-2026-11-18"
-    },
-    {
-      title: "Sensex drops 500 points, Nifty slips below 25,250 on profit booking",
+      title: "Markets end lower amid volatility and persistent inflation concerns",
       source: "Capital Market",
-      url: "https://www.capitalmarket.com/markets/news/live-news/sensex-drops-500-points-nifty-slips-below-25-250-on-profit-booking/1751185"
+      url: "https://www.capitalmarket.com/markets/news/the-week-that-was-news/markets-end-lower-amid-volatility-and-persistent-inflation-concerns/1752411"
     },
     {
-      title: "Closing Bell, 18 November 2026: Profit Booking Coupled With a Decline in Metal Stocks Drag Benchmarks",
-      source: "Kotak Neo",
-      url: "https://www.kotakneo.com/news/market-news/market-wrap-18-november-2026-profit-booking-and-a-drag-in-metal-stocks-pull-benchmarks-down/"
+      title: "Dalal Street weekly wrap: Sensex sheds 580 points; defence stocks outperform amid banking, IT sell-off",
+      source: "The Week",
+      url: "https://www.theweek.in/news/biz-tech/2026/11/27/dalal-street-weekly-wrap-sensex-sheds-580-points-defence-stocks-outperform-amid-banking-it-sell-off.html"
+    },
+    {
+      title: "Sensex sheds 989 pts as crude, rupee end 4-week Nifty rally",
+      source: "The Hindu BusinessLine",
+      url: "https://www.thehindubusinessline.com/markets/sensex-sheds-989-points-as-crude-rupee-end-four-week-nifty-rally/article71750532.ece"
+    },
+    {
+      title: "Dalal Street Weekly Wrap: Nifty50 snaps 4-week winning streak as PSU banks slide; over to RBI",
+      source: "Zee Business",
+      url: "https://www.zeebiz.com/market-news/news-nifty50-sensex-niftybank-nov-23-25-26-27-2026-trading-week-how-to-trade-next-week-avinash-gorakshakar-stock-picks-405827"
     }
   ],
 
   ratio: {
-    name: "Current Ratio",
-    category: "Liquidity / short-term solvency",
+    name: "Debtor Days",
+    category: "Working capital / receivables efficiency",
     company: "Infosys Ltd",
     companyNote: "IT services · Nifty 50 / Nifty 500",
-    period: "Every figure is from Infosys' Integrated Annual Report 2025-26 (FY26), the audited consolidated financial statements prepared under Indian Accounting Standards (Ind AS), in rupees crore. The report's printed page numbers run 30 ahead of the PDF page number, so in the PDF every page cited below is 30 lower than the printed number you see in the report (printed p. 317 = PDF p. 287). The comparison year is FY25, the prior-year column of the same balance sheet, read on the same date one year earlier.",
+    period: "Every figure is from Infosys' Integrated Annual Report 2025-26 (FY26), the audited consolidated financial statements prepared under Indian Accounting Standards (Ind AS), in rupees crore. The report's printed page numbers run 30 ahead of the PDF page number, so in the PDF every page cited below is 30 lower than the printed number you see in the report (printed p. 318 = PDF p. 288). The comparison year is FY25, the prior-year column of the same statements, read on the same date one year earlier.",
     report: {
       label: "Download the Infosys Integrated Annual Report 2025-26 (PDF) and follow along",
       url: "https://www.infosys.com/investors/reports-filings/annual-report/annual/documents/infosys-ar-26.pdf"
     },
-    formula: "Current Ratio = total current assets ÷ total current liabilities, both taken from the balance sheet on the same date. The rule the ratio encodes is simple: everything the company expects to turn into cash inside twelve months, divided by everything it expects to pay inside twelve months. Below 1 means long-term assets are being funded with short-term money; far above 2 usually means cash is sitting idle. Both halves are read at the close of the year rather than averaged, because the question is what the position was on the last day of the period.",
-    formulaNote: "This is the first liquidity ratio in this series, and it is the one that makes least sense for a software company read alone and most sense read next to yesterday's asset turnover. Infosys carries no borrowings to speak of, so 1.98 is not a solvency warning — it is a measure of how much of a very liquid balance sheet is short-dated. The answer lands almost exactly on the textbook 2, which is a coincidence of two large numbers moving in step rather than a management target: current assets grew Rs 6,390 crore and current liabilities grew Rs 9,472 crore in the same year, and the ratio fell because the second grew faster.",
+    formula: "Debtor Days = trade receivables at the year-end ÷ revenue from operations for the year × 365. The ratio answers one question: if the company stopped selling today, how long would it take to collect what its customers already owe it? The numerator is a stock — the balance on the last day of the year — and the denominator is a flow, so the 365 turns the flow into an average day's billing and the answer into days. It is the mirror of the current ratio read from the other side: current assets say how much is owed, debtor days say how long it takes to arrive.",
+    formulaNote: "This is the first receivables-efficiency ratio in this series, and it is the one that matters most for a services business with almost no inventory and no borrowings. Infosys' balance sheet is essentially receivables plus cash; 35,234 of the 1,03,489 of current assets is money clients owe. A two-day stretch looks trivial in the ratio and is not: two days of FY26 revenue is about Rs 980 crore of cash that arrives later. The convention to hold on to is that this is a closing-balance ratio, not an average-balance one — using the average of the opening and closing receivables would give 71 days instead of 72, and the report's own disclosure of 72 days is on the closing balance.",
     inputsLabel: "The numbers we need, straight from the report",
     inputs: [
       {
-        label: "Total current assets, 31 March 2026 — the numerator",
-        value: "Rs 1,03,489 crore",
-        page: "p. 317"
+        label: "Revenue from operations, FY26 — the denominator",
+        value: "Rs 1,78,650 crore",
+        page: "p. 318"
       },
       {
-        label: "Total current liabilities, 31 March 2026 — the denominator",
-        value: "Rs 52,322 crore",
-        page: "p. 317"
-      },
-      {
-        label: "Total current assets, 31 March 2025 — the prior-year numerator",
-        value: "Rs 97,099 crore",
-        page: "p. 317"
-      },
-      {
-        label: "Total current liabilities, 31 March 2025 — the prior-year denominator",
-        value: "Rs 42,850 crore",
-        page: "p. 317"
-      },
-      {
-        label: "Cash and cash equivalents, 31 March 2026 — the most liquid line inside the numerator",
-        value: "Rs 22,201 crore",
-        page: "p. 317"
-      },
-      {
-        label: "Trade receivables, 31 March 2026 — the largest single current asset",
+        label: "Trade receivables at 31 March 2026 — the numerator",
         value: "Rs 35,234 crore",
-        page: "p. 317"
+        page: "p. 316–317"
       },
       {
-        label: "Lease liabilities due within a year, 31 March 2026 — the convention-sensitive line",
-        value: "Rs 3,160 crore",
-        page: "p. 317"
+        label: "Revenue from operations, FY25 — the prior-year denominator",
+        value: "Rs 1,62,990 crore",
+        page: "p. 318"
       },
       {
-        label: "Total equity, 31 March 2026 — for the leverage cross-read",
-        value: "Rs 93,297 crore",
-        page: "p. 317"
+        label: "Trade receivables at 31 March 2025 — the prior-year numerator",
+        value: "Rs 31,158 crore",
+        page: "p. 316–317"
+      },
+      {
+        label: "Gross trade receivables before allowance, 31 March 2026",
+        value: "Rs 35,895 crore",
+        page: "p. 340"
+      },
+      {
+        label: "Allowance for expected credit loss, 31 March 2026",
+        value: "Rs 661 crore",
+        page: "p. 340"
+      },
+      {
+        label: "Cash and cash equivalents, 31 March 2026 — for the liquidity cross-read",
+        value: "Rs 22,201 crore",
+        page: "p. 316–317"
+      },
+      {
+        label: "Total assets, 31 March 2026 — to size the receivable",
+        value: "Rs 1,55,967 crore",
+        page: "p. 316–317"
       }
     ],
-    working: "Step 1 — Take the numerator off the Consolidated Balance Sheet: total current assets are Rs 1,03,489 crore at 31 March 2026 (printed p. 317, PDF p. 287), made up of investments Rs 12,950 crore, trade receivables Rs 35,234 crore, cash and cash equivalents Rs 22,201 crore, loans Rs 234 crore, other financial assets Rs 15,890 crore, income tax assets Rs 1,835 crore and other current assets Rs 15,145 crore. Step 2 — Take the denominator from the same page: total current liabilities are Rs 52,322 crore, made up of lease liabilities Rs 3,160 crore, trade payables Rs 4,744 crore, other financial liabilities Rs 21,483 crore, other current liabilities Rs 15,779 crore, provisions Rs 1,512 crore and income tax liabilities Rs 5,644 crore. Step 3 — Divide: 1,03,489 ÷ 52,322 = 1.978, so 1.98. Step 4 — Repeat for FY25 on the same page: 97,099 ÷ 42,850 = 2.266, so 2.27. Step 5 — Cross-read the two halves as a working-capital number: 1,03,489 - 52,322 = Rs 51,167 crore of net working capital, which is 32.8% of total assets of Rs 1,55,967 crore (p. 317).",
-    result: "1.98 — Rs 1.03 of current assets for every rupee of current liabilities due within a year, against 2.27 a year earlier. Put in rupees, Infosys ended FY26 with Rs 51,167 crore of net working capital on a Rs 1,55,967 crore balance sheet, and the ratio fell 0.29 turns because current liabilities grew Rs 9,472 crore (up 22.1%) while current assets grew Rs 6,390 crore (up 6.6%). The fall is not a liquidity problem: Rs 22,201 crore of the numerator is cash, Rs 35,234 crore is receivables from clients who pay in about 72 days, and the company carries no borrowings. The rise in the denominator is largely other financial liabilities (up Rs 3,345 crore) and other current liabilities (up Rs 4,014 crore) — the accounts a services business runs its payables and accrued costs through.",
-    meaning: "Read alone, 1.98 says Infosys can pay everything it owes within a year and still keep 98 paise of every rupee — comfortable, not bloated, and almost exactly the 2.0 that textbooks hold up as the benchmark. Read properly, it says something more useful about the model: a software company's balance sheet is mostly receivables and cash, its liabilities are mostly accrued salaries and tax, and neither side needs much managing. The ratio's job here is as a warning light for the one thing that could move it — a stretch in client payment cycles, which would lift receivables without lifting cash. That is why the same page is worth reading for debtor days, at 72 in FY26, as for this number.",
-    crossCheck: "Three checks and one honest convention gap. First, the arithmetic is reproducible from the balance sheet's own subtotals: the seven current-asset lines on printed p. 317 add to exactly Rs 1,03,489 crore and the six current-liability lines to exactly Rs 52,322 crore, which is the strongest kind of internal check. Second, the ratio agrees to two decimals with three independent screeners read on 18 November 2026 — ETMoney's Infosys financials page prints 1.98 for FY26 and 2.27 for FY25, TopStockResearch prints the same pair with a -12.71% year-on-year change, and TrueCAGR prints 1.98 and 2.27 in its five-year table. Third, Screener.in's consolidated page for Infosys carries ROCE of 40% and working capital days of 33 for FY26 but no current-ratio row, so the check against it is qualitative: its balance-sheet lines are the same ones used here. The gap is whether current lease liabilities of Rs 3,160 crore belong in the denominator. This page includes them, because Ind AS puts them inside total current liabilities and the report's own subtotal does too; a screener that strips them out would print 1,03,489 ÷ 49,162 = 2.11, which is how the same company can show a current ratio 0.13 apart on two sites without either being wrong.",
-    source: "Infosys Ltd, Integrated Annual Report 2025-26, Consolidated Financial Statements under Ind AS for the year ended 31 March 2026: Consolidated Balance Sheet, printed p. 317 (PDF p. 287), for total current assets of Rs 1,03,489 crore at 31 March 2026 and Rs 97,099 crore at 31 March 2025; total current liabilities of Rs 52,322 crore at 31 March 2026 and Rs 42,850 crore at 31 March 2025; the seven current-asset lines (investments Rs 12,950 crore, trade receivables Rs 35,234 crore, cash and cash equivalents Rs 22,201 crore, loans Rs 234 crore, other financial assets Rs 15,890 crore, income tax assets Rs 1,835 crore, other current assets Rs 15,145 crore); the six current-liability lines (lease liabilities Rs 3,160 crore, trade payables Rs 4,744 crore, other financial liabilities Rs 21,483 crore, other current liabilities Rs 15,779 crore, provisions Rs 1,512 crore, income tax liabilities Rs 5,644 crore); and total assets of Rs 1,55,967 crore and total equity of Rs 93,297 crore at the same date. All page numbers are the report's printed numbers."
+    working: "Step 1 — Take the numerator off the Consolidated Balance Sheet: trade receivables at 31 March 2026 are Rs 35,234 crore (printed p. 316-317, PDF p. 286-287), net of an allowance for expected credit loss of Rs 661 crore on gross receivables of Rs 35,895 crore (note 2.8, printed p. 340, PDF p. 310). Step 2 — Take the denominator off the Consolidated Statement of Profit and Loss: revenue from operations for FY26 is Rs 1,78,650 crore (printed p. 318, PDF p. 288). Step 3 — Divide and annualise: 35,234 ÷ 1,78,650 = 0.1972 of a year's revenue sitting in receivables, and 0.1972 × 365 = 71.99, so 72 days. Step 4 — Repeat for FY25 on the same pages: 31,158 ÷ 1,62,990 = 0.1912, × 365 = 69.77, so 70 days. Step 5 — Check the direction against the two growth rates: receivables grew 13.1% (35,234 against 31,158) while revenue grew 9.6% (1,78,650 against 1,62,990), so the collection period stretched two days.",
+    result: "72 days — Infosys collected from its clients in about 72 days in FY26, against 70 days in FY25. Put in rupees, the average day's billing was Rs 489 crore (1,78,650 ÷ 365), so two extra days of collection is roughly Rs 980 crore of cash arriving later in the year. The stretch is small and it is explained by growth rather than by credit quality: revenue rose 9.6% and receivables rose 13.1%, which is what happens when the fourth quarter is the strongest of the year — Q4 FY26 revenue of Rs 46,402 crore was 2.0% above Q3's Rs 45,479 crore, and a bigger closing quarter leaves a bigger closing receivable. The allowance for expected credit loss is Rs 661 crore, or 1.84% of the Rs 35,895 crore gross, which is the number to watch if the stretch ever becomes a credit story rather than a growth one.",
+    meaning: "Read alone, 72 days says Infosys is paid roughly every ten weeks, which for a company billing global enterprises monthly is neither fast nor slow — it is the shape of the contract. Read against the sector it is the competitive position: a services firm that collects in 72 days is funding about a fifth of its year for its clients, and every day it takes off that number is cash released without a single new order. Read against the balance sheet it is the reason the company can carry no borrowings and still hold Rs 22,201 crore of cash: the receivables are the working capital, and they are of high quality — 28,651 of the 35,895 gross is not yet due and only 88 is more than three years old. The ratio's warning light is not a high number on its own but a number that rises while revenue does not, which is the signature of a client stretching payment terms or a disputed bill.",
+    crossCheck: "Three checks and one convention gap. First, the internal arithmetic is exact: gross receivables of Rs 35,895 crore less the Rs 661 crore allowance is Rs 35,234 crore, which is the balance-sheet line, and 35,234 ÷ 1,78,650 × 365 reproduces 72 days to the decimal. Second, the two inputs reconcile to Infosys' own quarterly and statutory filings: the Q4 FY26 consolidated statement under IFRS carries the same Rs 35,234 crore of trade receivables and Rs 1,03,489 crore of current assets, and the audited results filed with the SEC carry the same balance sheet in full. Third, the revenue line reconciles to Screener.in, whose consolidated quarterly table for Infosys sums to Rs 1,78,650 crore for FY26 (42,279 + 44,490 + 45,479 + 46,402), exactly the annual report's revenue from operations; Screener's key-ratios block for the same page prints ROCE of 40.0% and working capital days of 32.7, down from 42.0, but that measure nets trade payables against receivables and is not comparable with debtor days. The gap is the convention: on 360 days the ratio prints 71 days rather than 72, and on gross receivables rather than net it prints 73 days (35,895 ÷ 1,78,650 × 365 = 73.3). This page uses net receivables and 365 days, because that is the balance-sheet line an investor can tie to and the convention that matches the report's own 72-day disclosure.",
+    source: "Infosys Ltd, Integrated Annual Report 2025-26, Consolidated Financial Statements under Ind AS for the year ended 31 March 2026: Consolidated Statement of Profit and Loss, printed p. 318 (PDF p. 288), for revenue from operations of Rs 1,78,650 crore in FY26 and Rs 1,62,990 crore in FY25; Consolidated Balance Sheet, printed p. 316-317 (PDF p. 286-287), for trade receivables of Rs 35,234 crore at 31 March 2026 and Rs 31,158 crore at 31 March 2025, cash and cash equivalents of Rs 22,201 crore, total current assets of Rs 1,03,489 crore and total assets of Rs 1,55,967 crore at 31 March 2026; note 2.8 Trade receivables, printed p. 340 (PDF p. 310), for gross trade receivables of Rs 35,895 crore, the allowance for expected credit loss of Rs 661 crore and the ageing (Rs 28,651 crore not due, Rs 6,989 crore less than six months past due, Rs 133 crore six months to a year, Rs 18 crore one to two years, Rs 16 crore two to three years and Rs 88 crore more than three years). All page numbers are the report's printed numbers, which run 30 ahead of the PDF."
   }
 };
