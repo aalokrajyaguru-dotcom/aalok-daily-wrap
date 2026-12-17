@@ -4,83 +4,75 @@ const dailyWrapData = {
     edition: "Market Close — India",
     tagline: "The day on Dalal Street, in one scroll"
   },
-  updatedLabel: "Updated: Wednesday, 16 December 2026, 5:30 PM IST — Market Close",
-  asOfLabel: "Closing levels as of the 16 December 2026 close (3:30 PM IST), the third session of the week; the exchanges were shut on Saturday 12 and Sunday 13 December, so the previous close everywhere on this page is Tuesday 15 December 2026. Every week change on an index card is measured from the Friday 11 December 2026 close, the last close of the previous week, so a Wednesday week change spans three sessions; the five spark values are the closes of 10, 11, 14, 15 and 16 December 2026",
+  updatedLabel: "Updated: Thursday, 17 December 2026, 5:30 PM IST — Market Close",
+  asOfLabel: "Closing levels as of the 17 December 2026 close (3:30 PM IST), the fourth session of the week; the exchanges were shut on Saturday 12 and Sunday 13 December, so the previous close everywhere on this page is Wednesday 16 December 2026. Every week change on an index card is measured from the Friday 11 December 2026 close, the last close of the previous week, so a Thursday week change spans four sessions; the five spark values are the closes of 11, 14, 15, 16 and 17 December 2026",
   returnsBasis: "1Y returns are absolute; 3Y and 5Y are annualised (CAGR), point-to-point from the closes nearest 6 November 2025, 6 November 2023 and 5 November 2021, measured to the 6 November 2026 close and carried forward unchanged from the last Saturday edition — they are not recomputed for a single session's close. USD/INR returns are the dollar's return against the rupee — a positive number means the rupee weakened.",
 
   indices: [
     {
       name: "Nifty 50",
-      close: 25666.7,
-      dayChange: -233.9,
-      dayChangePct: -0.9,
-      weekChangePct: -0.98, // measured from the 11 December close of 25,921.80 — three sessions, Monday, Tuesday and Wednesday
-      spark: [25719.45, 25921.8, 25931.5, 25900.6, 25666.7], // the five most recent closes: 10, 11, 14, 15 and 16 Dec
+      close: 25660.25,
+      dayChange: -6.45,
+      dayChangePct: -0.03,
+      weekChangePct: -1.01, // measured from the 11 December close of 25,921.80 — four sessions, Monday to Thursday
+      spark: [25921.8, 25931.5, 25900.6, 25666.7, 25660.25], // the five most recent closes: 11, 14, 15, 16 and 17 Dec
       returns:     { oneY: -1.88, threeY: 8.84, fiveY: 6.92 }, // 1Y absolute; 3Y and 5Y annualised, measured to the 6 Nov 2026 close
-      note: "25,666.70, down 233.90 points or 0.90% from 25,900.60 — the lowest close in a week and the second consecutive fall. It opened lower at 25,791.15, made its high of 25,880.40 early and then slid to 25,637.00 before a late bid lifted the close 30 points off the floor, so the index never traded above Tuesday's close after the first half hour. The week is now down 0.98%. The damage was concentrated in two weights: Nifty IT fell 2.71% and Nifty PSU Bank 3.75%, and the two biggest Nifty 50 falls were IT and banking names — HCL Technologies -4.37% at Rs 1,462.00 and State Bank of India -4.06% at Rs 1,074.00 — followed by Infosys -3.12%, TCS -2.58%, Reliance Industries -2.44% and ICICI Bank -2.05%. The offsets were defensive: Sun Pharma +2.04% at Rs 2,084.30, Nestle India +2.03%, Tata Steel +1.41%, Max Healthcare +0.92% and JSW Steel +0.77%. India VIX rose 2.32% to 14.58, which is a modest move for a 900-point Sensex day and says the selling was rotation rather than panic. (NSE's index watch for the 25,666.70 close, the 25,900.60 previous close, the 25,791.15 open and the 25,880.40 / 25,637.00 range; Moneycontrol, The Hindu, Business Standard and Upstox for the identical close and the -233.90 points and -0.90%; Upstox and DSIJ for the constituent moves; Strota for the VIX at 14.58, +0.33 and +2.32%.)"
+      note: "25,660.25, down 6.45 points or 0.03% from 25,666.70 — a fourth consecutive fall, but a close that hides the session it came from. The index opened lower at 25,596.20, slid to 25,455.90 — a fall of 0.82% at the low — and then climbed 204.35 points off that floor to a high of 25,679.65, finishing 19 points under it. The recovery came from pharma, healthcare, PSU banks and FMCG, and it was enough to hold the Nifty almost exactly flat while Nifty IT fell 2.10%. Inside the 50, 19 stocks rose and 31 fell. The best were Trent +2.74% at Rs 5,010.00, ITC +1.64%, Max Healthcare +1.53%, ICICI Bank +1.53% and Dr Reddy's Laboratories +1.48%; the worst were TCS -2.77% at Rs 2,495.00, Infosys -2.51% at Rs 1,095.20, HCL Technologies -1.95%, BSE -2.24% and Shriram Finance -1.75%. The week is now down 1.01%. India VIX fell 2.88% to 14.16, so the tape was calmer at the close than it was at the open. (NSE's index watch file for the 25,660.25 close, the 25,666.70 previous close, the 25,596.20 open, the 25,679.65 high and the 25,455.90 low; researchandinvest and MarketPing print the same levels and the -6.45 / -0.03%; Capital Market and FinMinutes for the same close and the VIX at 14.16; India Today, Zee Business and Upstox for the constituent moves, which differ by a few hundredths between vendors.)"
     },
     {
       name: "Nifty Next 50",
-      close: 72738.85,
-      dayChange: -616.15,
-      dayChangePct: -0.84,
-      weekChangePct: -1.19, // measured from the 11 December close of 73,612.55
-      spark: [73414.5, 73612.55, 73366.35, 73355.0, 72738.85], // the five most recent closes: 10, 11, 14, 15 and 16 Dec
-      returns:     { oneY: 3.4, threeY: 16.58, fiveY: 10.7 }, // 1Y absolute; 3Y and 5Y annualised, measured to the 6 Nov 2026 close
-      note: "72,738.85, down 616.15 points or 0.84% from 73,355.00 — a smaller fall than the Nifty's 0.90%, which is the first time this week the second rung of large-caps has held up better than the benchmark. The range was 72,624 to 73,625, and the close sits 114 points above the low. The index is now 1.19% lower since Friday, the worst of the three large-cap cards on the week, and 3.0% below its 52-week high of 75,000.40. The interesting split inside it is IT: the large IT names were sold with the sector, but the mid-tier ones rose — Firstsource Solutions +2.87% at Rs 299.00, Cyient +2.83% at Rs 1,450.30 and BLS International +5.21% at Rs 248.29 — which is the market pricing the smaller, non-AI-exposed contracts differently from the mega-deal franchises. (NSE's index watch and Strota for the 72,738.85 close, the -616.15 points and the -0.84%; NDTV Profit carries the same -616.15; researchandinvest and flashfinance for the constituent moves and the day range.)"
+      close: 72793.85,
+      dayChange: 55.0,
+      dayChangePct: 0.08,
+      weekChangePct: -1.11, // measured from the 11 December close of 73,612.55 — four sessions
+      spark: [73612.55, 73366.35, 73355.0, 72738.85, 72793.85], // the five most recent closes: 11, 14, 15, 16 and 17 Dec
+      returns:     { oneY: 3.4, threeY: 16.58, fiveY: 10.7 },
+      note: "72,793.85, up 55.00 points or 0.08% from 72,738.85 — the first gain in three sessions and the second-best of the five cards. It opened at 72,770.30, ran to 72,920.45 and dipped to 72,388.95, a 531-point band, and closed 126 points off the high. The index is the purest read on the large-cap second tier, and today it tracked the mid-caps rather than the benchmark: the recovery in the last two hours was led by pharma and healthcare names that sit in this bucket, and the IT weight — which is smaller here than in the Nifty 50 — did less damage. The week is still down 1.11%, the worst of the five cards, because Monday and Wednesday both cost it more than 0.8%. (researchandinvest and MarketPing for the 72,793.85 close, the 72,738.85 previous close, the 72,770.30 open, the 72,920.45 high, the 72,388.95 low and the +55.00 / +0.08%; FinMinutes prints the same close and +0.08%; Jivani Markets for the level and the +0.08%.)"
     },
     {
       name: "Nifty Midcap 150",
-      close: 22660.15,
-      dayChange: -166.1,
-      dayChangePct: -0.73,
-      weekChangePct: -0.69, // measured from the 11 December close of 22,816.80
-      spark: [22787.6, 22816.8, 22825.1, 22826.25, 22660.15], // the five most recent closes: 10, 11, 14, 15 and 16 Dec
-      returns:     { oneY: 1.59, threeY: 14.2, fiveY: 13.62 }, // 1Y absolute; 3Y and 5Y annualised, measured to the 6 Nov 2026 close
-      note: "22,660.15, down 166.10 points or 0.73% from 22,826.25, ending a four-session run of gains. It opened at 22,761.70, made a high of 22,833.90 and a low of 22,624.40, and closed 36 points off the low — a narrower loss than the Nifty's, which is what you would expect on a day when the selling was in index heavyweights rather than in the market as a whole. The mid-cap gains of the day were industrial and defence: Data Patterns +8.70% at Rs 5,049.00, Kirloskar Oil Engines +8.10%, Craftsman Automation +3.08% and Bharat Heavy Electricals +3.05%. The falls were in chemicals and consumer names, PI Industries -3.78% and Devyani International -4.23%. (NSE's index watch for the 22,660.15 close, the 22,826.25 previous close and the 22,761.70 / 22,833.90 / 22,624.40 range; livemint, ET and Business Today print 22,658.70 to 22,660 at -0.73% to -0.75%; flashfinance's Nifty 500 tables for the constituent moves.)"
+      close: 22724.0,
+      dayChange: 63.85,
+      dayChangePct: 0.28,
+      weekChangePct: -0.41, // measured from the 11 December close of 22,816.80 — four sessions
+      spark: [22816.8, 22825.1, 22826.25, 22660.15, 22724.0], // the five most recent closes: 11, 14, 15, 16 and 17 Dec
+      returns:     { oneY: 1.59, threeY: 14.2, fiveY: 13.62 },
+      note: "22,724.00, up 63.85 points or 0.28% from 22,660.15 — a second consecutive gain and a clear outperformance of the benchmark, which fell 0.03%. The mid-cap 100 was up 0.39% and the mid-cap 50 0.54%, so the smaller the size band the better it did: Vishal Mega Mart +6.07%, Apar Industries +5.61%, Glenmark Pharmaceuticals +5.31%, APL Apollo Tubes +5.05% and Laurus Labs +3.12% led the 100, against Patanjali Foods -5.15%, Swiggy -4.67%, Godrej Properties -2.67%, Prestige Estates -2.18% and PB Fintech -2.15% at the bottom. The week is down 0.41% — better than the Nifty's 1.01% — because this band never carried the IT weight that took the damage on Wednesday. (Capital Market and Jivani Markets for the 22,724.00 close, the +63.45 points and the +0.28%; Zee Business and MarketPing for the +0.28% and the Nifty Midcap 100 at 62,106.75 +0.39%; Upstox for the constituent moves inside the Midcap 100.)"
     },
     {
       name: "Nifty Smallcap 250",
-      close: 17937.05,
-      dayChange: -100.5,
-      dayChangePct: -0.56,
-      weekChangePct: -0.83, // measured from the 11 December close of 18,086.95
-      spark: [18130.7, 18086.95, 18078.8, 18037.55, 17937.05], // the five most recent closes: 10, 11, 14, 15 and 16 Dec
-      returns:     { oneY: 1.9, threeY: 11.97, fiveY: 12.42 }, // 1Y absolute; 3Y and 5Y annualised, measured to the 6 Nov 2026 close
-      note: "17,937.05, down 100.50 points or 0.56% from 18,037.55 — the best-behaved of the three size cards on a red day, and the fourth consecutive lower close. The range was 17,915 to 18,089. Two vendors disagree slightly at the second decimal: NDTV Profit's 3:30 pm print is 17,938.40 with -99.15 and -0.55%, which is a 1.35-point difference in the level and 0.01 percentage point in the change, so the direction and the size of the move are not in question. The breadth inside the market was far worse than the index: 353 of the 497 traded Nifty 500 stocks fell against 144 that rose, and the median stock lost 0.69% — more than this index did, which is the usual signature of a sell-off concentrated in a handful of large weights. The index is 3.3% below its 52-week high of 18,551.00. (Strota for the 17,937.05 close, the -100.50 and the -0.56%; NDTV Profit for the 17,938.40 / -99.15 cross-check; flashfinance for the 144 up and 353 down breadth and the -0.69% median move.)"
+      close: 18045.75,
+      dayChange: 108.7,
+      dayChangePct: 0.61,
+      weekChangePct: -0.23, // measured from the 11 December close of 18,086.95 — four sessions
+      spark: [18086.95, 18078.8, 18037.55, 17937.05, 18045.75], // the five most recent closes: 11, 14, 15, 16 and 17 Dec
+      returns:     { oneY: 1.9, threeY: 11.97, fiveY: 12.42 },
+      note: "18,045.75, up 108.70 points or 0.61% from 17,937.05 — the best of the four NSE size cards and the third straight session in which the small-caps beat the Nifty. The small-cap 100 rose 0.92% and the small-cap 50 1.23%, so breadth improved as size fell, which is the opposite of what a risk-off tape looks like: 247 of the 497 Nifty 500 stocks rose against 249 that fell, and the median stock was flat at -0.01%. The week is down 0.23%, the smallest weekly fall of the five cards. (Capital Market and Jivani Markets for the 18,045.75 close and the +0.61%; Zee Business and MarketPing for the +0.61% against the small-cap 100's +0.92% and the small-cap 50's +1.23%; flashfinance's Nifty 500 table for the 247 / 249 breadth and the -0.01% median. Jivani prints the day's point change as +109.41 against this page's 108.70, a difference in the previous close it uses rather than in the level.)"
     },
     {
       name: "BSE SME Index",
-      close: 113013.95,
-      dayChange: 102.27,
-      dayChangePct: 0.09,
-      weekChangePct: -0.58, // measured from the 11 December close of 1,13,673.44
-      spark: [113426.44, 113673.44, 113773.63, 112911.68, 113013.95], // the five most recent closes: 10, 11, 14, 15 and 16 Dec
-      returns:     { oneY: 9.81, threeY: 40.48, fiveY: 70.41 }, // 1Y absolute; 3Y and 5Y annualised, measured to the 6 Nov 2026 close
-      note: "1,13,013.95, up 102.27 points or 0.09% from 1,12,911.68 — the only one of the five cards to close higher, on a day when the Nifty lost 0.90%. It opened at 1,12,786.96, ran to 1,13,463.13 and dipped to 1,12,465.59 before finishing in the middle of a 998-point band. Breadth was mildly negative on the ET print at 87 advances against 103 declines, so the gain is a large-weight effect rather than a broad SME rally. This is also the card the vendors agree on most closely today: Goodreturns, livemint and ET all print 1,13,013.95 with a change of +102.27 and +0.09%, against a previous close of 1,12,911.68. The index is still 8.4% below its 52-week high of 1,23,353.65. (livemint and Goodreturns for the close, the change and the range; ET's BSE index page and its Hindi edition for the same 1,13,013.95 and the 87 / 103 breadth.)"
+      close: 113366.51,
+      dayChange: 352.56,
+      dayChangePct: 0.31,
+      weekChangePct: -0.27, // measured from the 11 December close of 1,13,673.44 — four sessions
+      spark: [113673.44, 113773.63, 112911.68, 113013.95, 113366.51], // the five most recent closes: 11, 14, 15, 16 and 17 Dec
+      returns:     { oneY: 9.81, threeY: 40.48, fiveY: 70.41 },
+      note: "1,13,366.51, up 352.56 points or 0.31% from 1,13,013.95 — a second consecutive gain, and the only card that rose on Wednesday as well. It opened at 1,13,023.02, ran to 1,13,655.40 and dipped to 1,12,940.17 before closing 289 points under the high, on 89 advances against 101 declines inside the index. The index is still 8.1% below its 52-week high of 1,23,353.65 and 0.27% lower on the week. The wider SME platform was mixed — the Nifty SME Emerge index rose 0.41% to 14,035.70 — so the gain is broad rather than one stock's doing. (Goodreturns' BSE sector watch and ET's Hindi indices page for the 1,13,366.51 close, the 1,13,013.95 previous close, the +352.56 / +0.31% and the 89 / 101 breadth; livemint prints 1,13,368.00 with +354.05 / +0.31% and the same range, a two-rupee difference in the last print; Jivani Markets for the Nifty SME Emerge level.)"
     }
   ],
 
   dailyWrap: {
     label: "The Day That Was",
     kicker: "Daily Wrap",
-    headline: "Sensex falls 922.59 points to 83,537.32 and the Nifty 233.90 points to 25,666.70 as a US rate-hike scare sinks IT and PSU banks, and only FMCG and metal end higher",
-    summary: "The Nifty opened at 25,791.15, made its high of 25,880.40 early and slid to 25,637.00 before closing at 25,666.70, down 233.90 points or 0.90%; the Sensex fell 922.59 points or 1.09% to 83,537.32, its third consecutive decline. The trigger was global, not Indian. Asian equities fell as much as 2% to their lowest in more than eight months on doubts about the durability of the AI trade and the prospect of rate hikes in 2027, and November US producer price data showed services costs rising, which lifted the odds of a Federal Reserve hike in January. That hit the two sectors most exposed to US demand and to US rates: Nifty IT fell 2.71% to 32,949.80 with HCL Technologies -4.37%, Infosys -3.12% and TCS -2.58%, and Nifty PSU Bank fell 3.75% to 9,231.45 — the worst of the sixteen sectors — with State Bank of India -4.06%, Union Bank of India -4.84%, Bank of India -6.36% and Bank of Maharashtra -9.03%, as reports of stress in the microfinance segment added to the rate worry. Fourteen of the sixteen sectors fell. Only Nifty FMCG, up 0.28% to 48,712.30 on Nestle India +2.03% and Britannia +1.57%, and Nifty Metal, up 0.06% to 11,647.00 on Tata Steel +1.41% and JSW Steel +0.77%, closed higher. Nifty Auto -1.27%, Nifty Bank -1.30% and Nifty Oil & Gas -1.58% fell with them, the last on Reliance Industries -2.44%. Breadth was negative but not disorderly: 1,583 NSE stocks rose against 2,600 that fell and 196 were unchanged, while inside the Nifty 500 only 144 of 497 rose and the median stock lost 0.69%. India VIX rose 2.32% to 14.58, still a low reading. The rupee slipped 12 paise to 92.11 against the dollar from Tuesday's nine-month high of 91.99, and Brent traded around $83-84 a barrel, recovering from a four-month low after a 1.43-million-barrel draw in US crude stocks — vendors differ on the day's direction, with CNBC-TV18 printing Brent up 0.85% at $83.88 and NDTV reading the move as a 2% slide to near $83. One domestic detail cut the other way: the BSE SME IPO index rose 0.09% and the two NBFC initial public offerings that listed this morning, InCred Holdings and Veritas Finance, opened at or just below their issue prices rather than gapping, which is a cooling primary market rather than a broken one.",
-    stats: ["Nifty -0.90%", "Sensex -1.09%"],
+    headline: "Sensex snaps a three-day slide with 49.23 points to 83,586.55 while the Nifty ends 6.45 points lower at 25,660.25, as IT falls 2.10% and pharma, PSU banks and FMCG hold the market up",
+    summary: "The recovery was the story, not the close. The Nifty opened at 25,596.20, fell to 25,455.90 — down 0.82% at the low — and then climbed 204.35 points to close at 25,660.25, down just 6.45 points or 0.03%, its fourth consecutive decline. The Sensex was down 590.60 points or 0.70% at its low of 82,946.72 and finished at 83,586.55, up 49.23 points or 0.06%, snapping a three-day slide of 1,065 points. Three things drove it. First, the India-EU trade deal: optimism around the landmark agreement brought buyers into banks and domestic cyclicals through the afternoon. Second, the rotation was explicit — Nifty IT fell 2.10% to 32,258.30 with TCS -2.77% at Rs 2,495.00, Infosys -2.51% at Rs 1,095.20 and HCL Technologies -1.95%, because global money is still rotating out of Indian IT into the AI trade elsewhere, while Nifty Pharma rose 1.37% to 31,231.50, Nifty Healthcare 1.27% to 19,024.90 and Nifty PSU Bank 0.58% to 9,284.55. Third, technicals: the Nifty held the 25,400-25,550 support band that had been tested twice this week, and Anil Singhvi's read on Zee Business was blunt — oversold conditions into the weekly expiry and short covering, with no change in fundamentals. The broader market did better than the benchmark all day: Nifty Midcap 150 +0.28% to 22,724.00, Nifty Smallcap 250 +0.61% to 18,045.75, Nifty 500 +0.12% to 24,029.60, and inside the Nifty 500 247 stocks rose against 249 that fell with the median stock flat. India VIX fell 2.88% to 14.16. The backdrop that has not gone away: Brent rose 1.31% to $87.31 a barrel, the rupee weakened for a second session, and the market is still pricing a Federal Reserve hike in January and waiting on the Bank of Japan and the European Central Bank, both of which decide on Friday. One stock-specific note: Patanjali Foods fell 5.15% to Rs 313.00 and hit a 52-week low even as its board approved a buyback of up to Rs 965 crore at a maximum of Rs 400 a share.",
+    stats: ["Nifty -0.03%", "Sensex +0.06%"],
     statsLabel: "Day"
   },
 
   weeklyWrap: null,
 
   dayByDay: [
-    {
-      date: "2026-12-10",
-      label: "Thu 10 Dec",
-      niftyClose: 25719.45,
-      niftyChangePct: -0.94,
-      sensexChangePct: -0.8,
-      note: "The four-day winning run ended the morning after the Fed raised rates, and it ended in the two places the run had been built. The Nifty opened lower, ran to 26,008.25, and then fell 303.85 points from that high to a low of 25,704.40 before closing at 25,719.45, down 243.90 points or 0.94% and 15 points off the low. The Sensex fell 672.68 points or 0.80% to 83,839.77, having dropped 1,012 points from its intraday high to 83,792.71. The US Federal Reserve raised its benchmark rate 25 basis points to 4.00-4.25% on Wednesday night in a unanimous 12-0 vote and lifted its median 2027 projection to 4.6% from 4.1%, and Chair Kevin Warsh said inflation was still too high; the IT stocks that had risen 8.85% over the previous four sessions gave back part of it, with HCL Technologies -3.00%, Infosys -1.98%, TCS and Tech Mahindra also lower and Nifty IT down 1.85% to 34,495.10. Reliance Industries fell 3.48% to Rs 1,278.80, its fourth consecutive fall, and JSW Steel -3.21% and Hindalco -1.92% fell with the metal complex, Nifty Metal -1.62% to 11,744.85. The five best Nifty stocks were all domestic cyclicals: Bharat Electronics +1.85%, Mahindra & Mahindra +1.19%, Maruti Suzuki +1.18%, Eternal +1.07% and Grasim +1.02%, and 13 of the 50 closed higher. Every NSE sectoral index except Chemicals, up 0.03% to 29,832.05, closed in the red: Defence +0.35% and Transport +0.01% were the only other green marks on flashfinance's board, while Media -1.91%, IT -1.85%, Metal -1.62%, Oil & Gas -1.46% and Infrastructure -1.33% were the worst. The benchmark was the weakest size band of the day, not the strongest: Next 50 -0.36% to 73,414.50, Smallcap 250 -0.67% to 18,130.70 and Midcap 150 -0.77% to 22,787.60 all fell less than the Nifty, because the selling was concentrated in its heaviest weights. Breadth was poor: 1,306 NSE stocks rose against 2,297 that fell, 106 were unchanged, and within the Nifty 500 only 146 of 497 rose against 351 down with the median stock 0.71% lower. Foreign investors bought Rs 4,985.56 crore of equities and domestic institutions Rs 3,944.39 crore. (NSE's index watch file for the 25,719.45 close, the -0.94%, the 26,008.25 high, the 25,704.40 low and the 25,963.35 previous close; Moneycontrol, Business Standard, The Hindu BusinessLine, CNBC-TV18, NDTV Profit, Capital Market, Upstox, Trendlyne and India Today for the two benchmark closes and point changes; the Fed's statement and the press coverage of the 12-0 vote for the rate decision; flashfinance for the sector percentages, the Nifty 500 breadth and the median move; Capital Market for the NSE breadth; PTI via Rediff and Moneycontrol for the FII and DII figures.)"
-    },
     {
       date: "2026-12-11",
       label: "Fri 11 Dec",
@@ -111,70 +103,103 @@ const dailyWrapData = {
       niftyClose: 25666.7,
       niftyChangePct: -0.9,
       sensexChangePct: -1.09,
-      note: "The fall came from outside India and landed on the two sectors most tied to the US. The Nifty opened at 25,791.15, made its high of 25,880.40 in the first half hour and then slid to 25,637.00 before closing at 25,666.70, down 233.90 points or 0.90%. The Sensex fell 922.59 points or 1.09% to 83,537.32, having been down 1,010.1 points or 1.19% at 83,449.81 intraday — its third consecutive decline. Asian equities fell as much as 2% to an eight-month low on doubts over the durability of the AI trade and the prospect of rate hikes in 2027, and November US producer price data showing higher services costs raised the odds of a Fed hike in January, which is why Nifty IT fell 2.71% to 32,949.80 and Nifty PSU Bank 3.75% to 9,231.45. In the 50, HCL Technologies -4.37% at Rs 1,462.00, State Bank of India -4.06% at Rs 1,074.00, Infosys -3.12%, Bajaj Auto -2.63% and TCS -2.58% led the falls; Sun Pharma +2.04% at Rs 2,084.30, Nestle India +2.03%, Tata Steel +1.41%, Max Healthcare +0.92% and JSW Steel +0.77% were the only five gainers of size. Fourteen of the sixteen sectors fell and only Nifty FMCG (+0.28% to 48,712.30) and Nifty Metal (+0.06% to 11,647.00) held. Breadth was negative across the market — 1,583 advances against 2,600 declines and 196 unchanged on NSE, and within the Nifty 500 only 144 of 497 rose with the median stock 0.69% lower — but the smaller size bands held better than the benchmark, with Midcap 150 -0.73% to 22,660.15, Smallcap 250 -0.56% to 17,937.05 and the BSE SME IPO index actually up 0.09% to 1,13,013.95. India VIX rose 2.32% to 14.58. The rupee slipped 12 paise to 92.11 against the dollar after Tuesday's nine-month high of 91.99, and InCred Holdings and Veritas Finance listed flat to 7.4% below their issue prices. (NSE's index watch file for the 25,666.70 close, the 25,900.60 previous close, the 25,791.15 open, the 25,880.40 high, the 25,637.00 low and every sector level above; Moneycontrol for the close, the -922.59 points, the 1,583 / 2,600 / 196 NSE breadth and the 92.09 rupee; The Hindu for the Sensex intraday low of 83,449.81; The Hindu BusinessLine for the AI-trade and Fed attribution and the 92.09 rupee close; Upstox and DSIJ for the constituent moves; flashfinance for the 144 / 353 Nifty 500 breadth and the -0.69% median; Strota and NDTV Profit for the Midcap 150, Smallcap 250 and VIX levels; livemint and Goodreturns for the BSE SME close; CNBC-TV18 and The Hindu BusinessLine for the 92.11 provisional rupee fix.)"
+      note: "The fall came from outside India and landed on the two sectors most tied to the US. The Nifty opened at 25,791.15, made its high of 25,880.40 in the first half hour and then slid to 25,637.00 before closing at 25,666.70, down 233.90 points or 0.90%. The Sensex fell 922.59 points or 1.09% to 83,537.32, having been down 1,010.1 points or 1.19% at 83,449.81 intraday — its third consecutive decline. Asian equities fell as much as 2% to an eight-month low on doubts over the durability of the AI trade and the prospect of rate hikes in 2027, and November US producer price data showing higher services costs raised the odds of a Fed hike in January, which is why Nifty IT fell 2.71% to 32,949.80 and Nifty PSU Bank 3.75% to 9,231.45. In the 50, HCL Technologies -4.37% at Rs 1,462.00, State Bank of India -4.06% at Rs 1,074.00, Infosys -3.12%, Bajaj Auto -2.63% and TCS -2.58% led the falls; Sun Pharma +2.04% at Rs 2,084.30, Nestle India +2.03%, Tata Steel +1.41%, Max Healthcare +0.92% and JSW Steel +0.77% were the only five gainers of size. Fourteen of the sixteen sectors fell and only Nifty FMCG (+0.28% to 48,712.30) and Nifty Metal (+0.06% to 11,647.00) held. Breadth was negative across the market — 1,583 advances against 2,600 declines and 196 unchanged on NSE, and within the Nifty 500 only 144 of 497 rose with the median stock 0.69% lower — but the smaller size bands held better than the benchmark, with Midcap 150 -0.73% to 22,660.15, Smallcap 250 -0.56% to 17,937.05 and the BSE SME IPO index actually up 0.09% to 1,13,013.95. India VIX rose 2.32% to 14.58. The rupee slipped 12 paise to 92.11 against the dollar after Tuesday's nine-month high of 91.99, and InCred Holdings and Veritas Finance listed flat to 7.4% below their issue prices. (NSE's index watch file for the 25,666.70 close, the 25,900.60 previous close, the 25,791.15 open, the 25,880.40 high, the 25,637.00 low and every sector level above; Moneycontrol for the close, the -922.59 points, the 1,583 / 2,600 breadth and the rupee; Business Standard and The Hindu for the AI-trade and US PPI framing; flashfinance for the 144/497 Nifty 500 breadth and the -0.69% median.)"
+    },
+    {
+      date: "2026-12-17",
+      label: "Thu 17 Dec",
+      niftyClose: 25660.25,
+      niftyChangePct: -0.03,
+      sensexChangePct: 0.06,
+      note: "The index fell 6.45 points and the session it fell in was the most violent of the week. The Nifty opened at 25,596.20, sank to 25,455.90 — 0.82% below Wednesday's close — and then climbed 204.35 points to a high of 25,679.65, closing at 25,660.25, down 6.45 points or 0.03% and a fourth consecutive decline. The Sensex went the other way: down 590.60 points or 0.70% at its low of 82,946.72, it closed at 83,586.55, up 49.23 points or 0.06%, ending a three-day slide. The recovery was led by the sectors that do not depend on US demand: Nifty Pharma +1.37% to 31,231.50, Nifty Healthcare +1.27% to 19,024.90 and Nifty PSU Bank +0.58% to 9,284.55, with Nifty Bank +0.52% to 63,579.75 and Nifty FMCG +0.35% to 48,883.05 behind them. Nifty IT was the worst sector for a second day, down 2.10% to 32,258.30, with TCS -2.77%, Infosys -2.51%, HCL Technologies -1.95% and LTIMindtree -3.00%. In the 50, Trent +2.74% at Rs 5,010.00, ITC +1.64%, Max Healthcare +1.53%, ICICI Bank +1.53% and Dr Reddy's +1.48% led, and 19 of the 50 closed higher. The wider market was better than the benchmark: Nifty Midcap 150 +0.28%, Nifty Smallcap 250 +0.61%, Nifty 500 +0.12% to 24,029.60, and inside the Nifty 500 247 stocks rose against 249 that fell with the median stock flat at -0.01%. India VIX fell 2.88% to 14.16. Brent rose 1.31% to $87.31 and the rupee weakened for a second session. Patanjali Foods fell 5.15% to Rs 313.00 and touched a 52-week low even after its board approved a buyback of up to Rs 965 crore at a maximum of Rs 400 a share. (NSE's index watch file and researchandinvest for the 25,660.25 close, the 25,666.70 previous close, the 25,596.20 open, the 25,679.65 high, the 25,455.90 low, the 83,586.55 / 83,537.32 Sensex pair and every sector level; MarketPing and Jivani Markets for the identical index and sector table; India Today, Zee Business and The Hindu for the constituent moves, the India-EU framing and Brent at $87.31; flashfinance for the Nifty 500 breadth and median; phoenixscreener and Business Standard for the Patanjali buyback and the 52-week low.)"
     }
   ],
 
   sectors: [
     {
-      name: "Nifty FMCG",
-      changePct: 0.28,
-      note: "48,712.30, up 0.28% and the best sector of the day — the only one of the sixteen to gain with any conviction on a session in which fourteen fell. The buying was in the staples that had been sold hardest this month: Nestle India +2.03% at Rs 1,315.00, Britannia Industries +1.57% at Rs 4,935.00, Dabur +1.38%, Honasa Consumer +1.69%, Emami +1.19% and Tata Consumer Products +0.7%. The read is defensive rotation rather than a sector call: when the selling is in IT and PSU banks because of a US rate scare, money moves to the part of the market whose earnings do not depend on either. The one caveat is that FMCG is up 0.28% on a day when food inflation is running at 9.04%, which caps how much of the input cost these companies can absorb rather than pass on. (NSE's index watch for the 48,712.30 close and the +0.28%; Moneycontrol and Jivani Markets print the same 48,712.30 and +0.28%; HDFC Sky and flashfinance for the constituent moves; Business Standard for the FMCG-and-metal-only-gainers framing.)"
-    },
-    {
-      name: "Nifty Metal",
-      changePct: 0.06,
-      note: "11,647.00, up 0.06% — a marginal gain, but a gain on a day when the Sensex lost 1.09%, and it came from the steel majors rather than from a commodity move. Tata Steel +1.41% at Rs 162.26 and JSW Steel +0.77% led, with Usha Martin +4.23%, Shyam Metalics +1.59%, PTC Industries +1.71% and JSW Infrastructure +1.32% behind them. The index traded a 175-point band, from 11,614.35 to 11,789.75, and closed 15 points above the low, so the gain was ground out in the last hour rather than held all day. Metal is the one cyclical that has fallen enough this quarter — the sector is down 7.97% over a month and 10.45% over three — for a bad global day to look like a buying opportunity. (NSE's index watch for the 11,647.00 close, the +0.06% and the 11,614.35 / 11,789.75 range; Jivani Markets and DSIJ for the same +0.06%; flashfinance for the constituent moves and the 1-month and 3-month sector returns.)"
-    },
-    {
-      name: "Nifty Media",
-      changePct: -0.17,
-      note: "1,630.65, down 0.17% — the third-best sector of the day by default, because almost everything fell harder. The split inside it was unusual: PVR Inox rose 2.82% to Rs 1,720.00 and EIH +1.58% was firm, while Physicswallah fell 3.70% to Rs 139.95 and Cartrade Tech rose 2.84% in the adjacent internet bucket. Media has been the weakest sector of the month for most of December, so a 0.17% fall on a 900-point Sensex day is relative strength, not strength. (NSE's index watch for the 1,630.65 close and the -0.17%; Jivani Markets and DSIJ for the same -0.17%; flashfinance's Nifty 500 tables for the constituent moves.)"
+      name: "Nifty Pharma",
+      changePct: 1.37,
+      note: "31,231.50, up 1.37% and the best of the seventeen sector indices — the second session running in which pharma led the recovery. The buying was in the large-cap generics rather than one name: Dr Reddy's Laboratories +1.48%, Zydus Lifesciences +6.41% at Rs 1,333.50, Glenmark Pharmaceuticals +5.31%, IPCA Laboratories +5.22%, Laurus Labs +3.12% and Syngene International +4.99%. The read is the same one that has held all week: when the selling is in IT because of a US rate scare and in PSU banks because of microfinance stress, the money that stays in equities goes to the part of the market whose revenue is dollar-denominated but whose demand is not cyclical. Pharma is also the sector least exposed to the crude price at $87.31. (MarketPing and Jivani Markets for the 31,231.50 close and the +1.37%; India Today and Zee Business print the same +1.37%; flashfinance's Nifty 500 table for the constituent moves.)"
     },
     {
       name: "Nifty Healthcare",
-      changePct: -0.37,
-      note: "18,785.40, down 0.37% — the sector where the day's biggest single-stock fall sat inside a nearly flat index. Syngene International fell 8.09% to Rs 416.90, the second-biggest fall in the Nifty 500, while Max Healthcare +0.92%, Rainbow Childrens Medicare +2.52%, Aster DM +1.62% and Poly Medicure +3.09% rose. That is a stock-specific de-rating rather than a sector move, and it is the mirror image of Tuesday, when healthcare and pharma led the market up. (NSE's index watch for the 18,785.40 close and the -0.37%; Jivani Markets for the same -0.37%; flashfinance and researchandinvest for the constituent moves and the Syngene fall.)"
+      changePct: 1.27,
+      note: "19,024.90, up 1.27% — pharma's sister index and the second-best of the day, with the two together accounting for the entire gain at the top of the board. Max Healthcare Institute +1.53% at Rs 1,178.00 was the Nifty 50's third-best stock, and the broader hospital and diagnostics names did the rest. The midsmall healthcare index was the single strongest index on the exchange at +1.71%, which says the buying went down the market cap ladder rather than into the two or three large hospitals alone. (MarketPing and Jivani Markets for the 19,024.90 close and the +1.27%; India Today and Zee Business for the same +1.27%; FinMinutes for the Midsmall Healthcare index at +1.71%.)"
     },
     {
-      name: "Nifty Realty",
-      changePct: -0.48,
-      note: "Down 0.48% and the first of the rate-sensitive sectors to go, which is the cleanest read on why the market fell: a higher-for-longer US rate path lifts the cost of capital everywhere, and property is the most leveraged domestic demand story on the board. The one stock that held was Sobha, up 1.61% to Rs 1,295.10 on thin turnover of about Rs 5.9 crore. Realty had been the best sector as recently as Monday at +1.46%, so this is a give-back of that move rather than a new trend. (Jivani Markets and DSIJ for the -0.48%; flashfinance's Nifty 500 table for the Sobha close and traded value.)"
-    },
-    {
-      name: "Nifty Pharma",
-      changePct: -0.61,
-      note: "30,808.05, down 0.61% — a full reversal of Tuesday's 1.22% gain, and the day's most instructive sector split. The large caps rose: Sun Pharma +2.04% at Rs 2,084.30 was the biggest Nifty 50 gainer, Lupin +2.42% at Rs 2,151.00, Torrent Pharmaceuticals +1.53% and Glenmark +1.37%. The index fell anyway because two mid-caps were hit hard: Laurus Labs -5.82% at Rs 2,662.00, the fifth-biggest Nifty 500 fall on Rs 819 crore of turnover, and Syngene -8.09%. Pharma has been the best sector of the quarter at +16.83%, so a day of profit-taking in the second line while the leaders are bought is what a crowded trade looks like when it starts to unwind. (NSE's index watch for the 30,808.05 close and the -0.61%; DSIJ and Jivani Markets for the same -0.61%; flashfinance for the constituent moves, the traded values and the 3-month sector return.)"
-    },
-    {
-      name: "Nifty Private Bank",
-      changePct: -0.79,
-      note: "31,611.05, down 0.79% — half the fall of the PSU bank index, which is the day's most important relative number. ICICI Bank -2.05% was the heaviest drag and is the second-largest weight in the Nifty, but IndusInd Bank +1.88% at Rs 981.85 rose, and the private banks as a group were sold on the rate story rather than on credit stress. That distinction matters: the microfinance worry that hit state-owned lenders is a credit-quality question, and the market is not yet pricing it into the private book. (NSE's index watch for the 31,611.05 close and the -0.79%; Jivani Markets for the same -0.79%; flashfinance for the ICICI and IndusInd moves.)"
-    },
-    {
-      name: "Nifty Auto",
-      changePct: -1.27,
-      note: "28,539.80, down 1.27% — Tuesday's second-best sector at +0.81% and Wednesday's fourth-worst, which is a complete round trip in one session. Bajaj Auto -2.63% was the fourth-biggest Nifty 50 fall and JBM Auto -3.67% led the components down, while the day's second-biggest Nifty 500 gain, Kirloskar Oil Engines +8.10%, and Craftsman Automation +3.08% sat in the same bucket and rose. The index fell from a 28,992.55 high to a 28,488.35 low and closed 51 points off the floor, so the selling was steady rather than a single flush. (NSE's index watch for the 28,539.80 close, the -1.27% and the 28,488.35 / 28,992.55 range; DSIJ and Jivani Markets for the same -1.27%; flashfinance for the constituent moves.)"
-    },
-    {
-      name: "Nifty Bank",
-      changePct: -1.3,
-      note: "63,250.95, down 830.80 points or 1.30%, from a 64,009 high to a 63,071 low. The index is the sum of two opposite moves: the private banks fell 0.79% while the state-owned ones fell 3.75%, and because the PSU names are the smaller weights the composite sits between them. State Bank of India -4.06% at Rs 1,074.00 on Rs 2,363 crore of turnover, the heaviest traded value of any Nifty 500 stock on the day, is the single line that explains most of it. (NSE's index watch for the 63,250.95 close and the -1.30%; Moneycontrol and Strota for the identical 63,250.95 and -830.80; flashfinance for the SBI traded value and the private-versus-PSU split.)"
-    },
-    {
-      name: "Nifty Oil & Gas",
-      changePct: -1.58,
-      note: "Down 1.58%, the second-worst sector of the session, and the one where the crude story cuts the wrong way. Brent traded around $83-84 a barrel, close to a four-month low, after an unexpected 1.43-million-barrel draw in US crude inventories; low crude is good for the import bill and bad for upstream realisations, and Reliance Industries -2.44% — the heaviest weight in both the Nifty and the Sensex — did most of the damage. This is the second consecutive session in which the complex has lagged: on Tuesday Nifty Oil & Gas fell 1.26% while pharma and autos rose. (DSIJ and Jivani Markets for the -1.58%; flashfinance for the Reliance move; The Hindu BusinessLine and GEPL's morning note for the 1.43-million-barrel US inventory draw and the Brent level.)"
-    },
-    {
-      name: "Nifty IT",
-      changePct: -2.71,
-      note: "32,949.80, down 2.71% — the sector that turned a flat-to-negative morning into a 900-point Sensex fall, and the second-worst of the day. November US producer price data showed services costs rising, which lifted the odds of a Federal Reserve hike in January and, with them, the discount rate on long-duration growth earnings; Asian technology stocks fell as much as 2% overnight on the same AI-spending doubts. HCL Technologies -4.37% at Rs 1,462.00 was the biggest Nifty 50 fall on Rs 566 crore of turnover, Infosys -3.12% and TCS -2.58% followed, and the index traded from 33,652.75 down to 32,833.40. The split worth noting is that the mid-tier IT names rose against the sector: BLS International +5.21%, Firstsource Solutions +2.87% and Cyient +2.83%. (NSE's index watch for the 32,949.80 close, the -2.71% and the 32,833.40 / 33,652.75 range; DSIJ, Jivani Markets and flashfinance for the same -2.71%; The Hindu BusinessLine for the US PPI and Fed attribution; flashfinance for the constituent moves and traded values.)"
+      name: "Nifty Energy",
+      changePct: 0.78,
+      note: "36,451.70, up 0.78% — a gain that looks odd next to crude at $87.31 until you look inside it. Reliance Industries, the index's heaviest weight, held up after Wednesday's 2.44% fall, and the power utilities rose with the broader domestic cyclicals. Oil & Gas, which carries the upstream producers, rose only 0.34% to 10,939.10, so the move is a refining-and-utility gain rather than a bet on a higher crude price. (MarketPing for the 36,451.70 close and the +0.78%; Marketcalls and Jivani Markets for the +0.78% and the Oil & Gas +0.34%.)"
     },
     {
       name: "Nifty PSU Bank",
-      changePct: -3.75,
-      note: "9,231.45, down 360.00 points or 3.75% — the worst sector of the day, and the sharpest one-day fall in the index since Monday's 2.59% drop on the Supreme Court pension order. Two things landed together: the rate story, which compresses the value of the government bond books these banks carry, and reports of stress in the microfinance segment, which is where the fast-growing retail books of the smaller state lenders sit. Bank of Maharashtra -9.03% at Rs 94.85 was the biggest Nifty 500 fall on Rs 1,839 crore of turnover, Bank of India -6.36%, Union Bank of India -4.84% and State Bank of India -4.06% followed, and Jammu & Kashmir Bank +3.11% was the only large gainer in the group. The index ran from 9,572.85 to 9,185.00 and closed 46 points off the low, so there was no late rescue. (NSE's index watch for the 9,231.45 close, the -3.75% and the 9,185.00 / 9,572.85 range; Moneycontrol for the 9,231.45 and -360.00; The Hindu BusinessLine and HDFC Sky for the microfinance-stress attribution; flashfinance for the constituent moves and traded values.)"
+      changePct: 0.58,
+      note: "9,284.55, up 0.58% — a bounce after Wednesday's 3.75% fall, not a recovery of it. The index is still 0.9% below Monday's close of 9,593.90 and 3.2% below where it started the week, because the two worries that caused the fall are unresolved: reports of stress in the microfinance segment, and the Supreme Court's 14 December pension-revision order, which none of the banks has yet quantified. State Bank of India +0.86% led the bounce, with the private bank index up 0.43% and the Bank index up 0.52% to 63,579.75. (MarketPing and Jivani Markets for the 9,284.55 close and the +0.58%; Zee Business and India Today for the same +0.58% and the SBI +0.86%.)"
+    },
+    {
+      name: "Nifty Bank",
+      changePct: 0.52,
+      note: "63,579.75, up 328.80 points or 0.52% from 63,250.95 — a second consecutive gain and the steadiest large sector of the day, with a 842-point range between 62,860.15 and 63,702.70. ICICI Bank +1.53% and Kotak Mahindra Bank were the engines, and the BSE Bankex rose 0.54% to 71,581.95. The private bank index gained 0.43% to 31,747.90 while financial services as a whole fell 0.06% to 28,552.80, which is the tell: the money went to lenders and not to the NBFCs and insurers. (researchandinvest and MarketPing for the 63,579.75 close, the 63,250.95 previous close, the +328.80 / +0.52% and the day's range; Marketcalls and Jivani Markets for the same close and +0.52%; Jivani for the Bankex at 71,581.95.)"
+    },
+    {
+      name: "Nifty Private Bank",
+      changePct: 0.43,
+      note: "31,747.90, up 0.43% — a smaller gain than the PSU index and a smaller gain than the Bank index, which is unusual: normally the private banks lead a bank rally. The reason is composition. ICICI Bank, the largest private weight, rose 1.53% and HDFC Bank was steady, but the mid-sized private banks that carry microfinance and unsecured retail exposure were sold with the PSU lenders on Wednesday and did not fully bounce. (Jivani Markets for the 31,747.90 close and the +0.43%; Zee Business and India Today for the same +0.43%; MarketPing for the sector table.)"
+    },
+    {
+      name: "Nifty Chemicals",
+      changePct: 0.43,
+      note: "29,453.75, up 0.43% — a quiet gain that matters for one reason: it is the sector most exposed to the rupee, and the rupee weakened for a second session. Apar Industries +5.61%, Sumitomo Chemical India +5.48%, Aether Industries +3.79% and Clean Science +3.08% led, and the move tracks the same dollar-earning logic as pharma rather than any domestic demand data. (Jivani Markets for the 29,453.75 close and the +0.43%; flashfinance's Nifty 500 table for the constituent moves.)"
+    },
+    {
+      name: "Nifty Media",
+      changePct: 0.36,
+      note: "1,636.45, up 0.36% — the smallest of the seven gainers and a gain that sits awkwardly beside the index's own constituents: Zee Entertainment fell 2.86% to Rs 64.09, Prime Focus 2.06% and the print and digital names were mixed. The advance is carried by the handful of media stocks that trade with the domestic consumption basket, and on a day when the Nifty Consumer Durables index fell 0.05% that is a thin foundation. (MarketPing for the 1,636.45 close and the +0.36%; Marketcalls, India Today and Zee Business for the same +0.36%; flashfinance for the Zee Entertainment -2.86%.)"
+    },
+    {
+      name: "Nifty FMCG",
+      changePct: 0.35,
+      note: "48,883.05, up 0.35% — a second consecutive gain after Wednesday's 0.28%, and this time it came from the heavyweights rather than the mid-caps. ITC +1.64% and Trent +2.74% at Rs 5,010.00 were two of the Nifty 50's four best stocks, with Varun Beverages +3.89% at Rs 433.00 and Honasa Consumer +5.89% behind them. The index is 0.4% below its 16 December high but the defensive bid is intact, which is what you would expect with food inflation at 9.04% and the market still pricing a US hike. (MarketPing and Jivani Markets for the 48,883.05 close and the +0.35%; India Today and Zee Business for the same +0.35%; flashfinance for the constituent moves.)"
+    },
+    {
+      name: "Nifty Oil & Gas",
+      changePct: 0.34,
+      note: "10,939.10, up 0.34% — a modest gain on a day when Brent rose 1.31% to $87.31, which is the opposite of the usual relationship: higher crude normally hurts the refiners and the city gas distributors that make up most of this index. Petronet LNG +2.82% at Rs 335.50 and Aegis Logistics +3.17% led, and the upstream names were mixed. It is a stock-level move inside a flat sector, not a crude call. (MarketPing for the 10,939.10 close and the +0.34%; India Today and Zee Business for the same +0.34%; The Hindu for Brent at $87.31, up 1.31%.)"
+    },
+    {
+      name: "Nifty Infrastructure",
+      changePct: 0.23,
+      note: "9,336.25, up 0.23% — a gain that hides a split. Ircon International +3.72%, Railtel +4.92%, HFCL and the railway PSUs rose, while Godrej Properties -2.67%, Prestige Estates -2.18%, Nuvoco Vistas -1.98% and Dalmia Bharat -2.11% fell hard inside the same index. The Nifty India Railways PSU index was up 0.84%, so the money was in the government capex names, not in the builders. (MarketPing for the 9,336.25 close and the +0.23%; Marketcalls and Zee Business for the same +0.23%; flashfinance for the constituent moves and FinMinutes for the Railways PSU index at +0.84%.)"
+    },
+    {
+      name: "Nifty Consumer Durables",
+      changePct: -0.05,
+      note: "38,008.35, down 0.05% — the first of the losers and, at five basis points, barely one. The split is inside it: Titan Company -1.05% in the Nifty 50 and Berger Paints -3.59% at Rs 439.00 in the Nifty 500 fell, while the white-goods names held. A flat close here on a day when the Nifty was flat is the honest description of a market with no direction. (MarketPing and Jivani Markets for the 38,008.35 close and the -0.05%; flashfinance for Berger Paints at -3.59% and India Today for Titan at -1.05%.)"
+    },
+    {
+      name: "Nifty Financial Services",
+      changePct: -0.06,
+      note: "28,552.80, down 15.95 points or 0.06% from 28,568.75 — and the most instructive fall of the day, because the banks rose while this index fell. It carries the NBFCs, the insurers and the capital-market names: PB Fintech -2.15%, Piramal Finance -3.10%, Choice International -3.27%, Sundaram Finance -2.72%, BSE -2.24% and Indian Energy Exchange -2.15% were all sold, and that selling was heavier than the +0.52% in Nifty Bank. (researchandinvest and MarketPing for the 28,552.80 close, the 28,568.75 previous close and the -15.95 / -0.06%; flashfinance for the constituent moves.)"
+    },
+    {
+      name: "Nifty Realty",
+      changePct: -0.28,
+      note: "947.05, down 0.28% — the first sector to fall with any size, and it gave back Monday's 1.46% gain over three sessions. Godrej Properties -2.67%, Prestige Estates -2.18% and Signatureglobal, which had risen earlier in the week, led the falls while the index's smaller names were mixed. Realty is the most rate-sensitive sector on the board, so a market still pricing a US hike in January and a rupee at 92 does not fund it. (MarketPing for the 947.05 close and the -0.28%; Marketcalls, Jivani Markets and Zee Business for the same -0.28%; flashfinance for the constituent moves.)"
+    },
+    {
+      name: "Nifty Auto",
+      changePct: -0.36,
+      note: "28,436.25, down 0.36% — a second consecutive fall and a quiet one, with the damage spread across the ancillaries rather than concentrated in the makers. Ather Energy +6.09% at Rs 2,175.00 was the exception and the fifth-best stock in the Nifty 500, on the electric two-wheeler order flow; Shriram Pistons -3.02%, Ola Electric -2.35%, CEAT -2.21% and UNO Minda -1.85% were the drags. Maruti Suzuki and Bajaj Auto were both lower in the 50. (MarketPing and Jivani Markets for the 28,436.25 close and the -0.36%; India Today, Zee Business and Marketcalls for the same -0.36%; flashfinance for the constituent moves.)"
+    },
+    {
+      name: "Nifty Metal",
+      changePct: -0.48,
+      note: "11,590.85, down 0.48% — a reversal of Wednesday's +0.06%, and the fall is bigger than the benchmark's because of two stocks. Vedanta Aluminium fell 5.10% to Rs 365.00 and is the second-biggest fall in the Nifty 500, with Vedanta Iron and Steel -2.71%, Jindal Steel and Graphite India mixed and APL Apollo Tubes +5.05% at Rs 1,670.00 the one strong name. The sector also had to absorb a higher crude price, which is a direct cost for the aluminium and zinc smelters. (MarketPing and Jivani Markets for the 11,590.85 close and the -0.48%; India Today and Zee Business for the same -0.48%; flashfinance for the Vedanta Aluminium -5.10% and APL Apollo +5.05%.)"
+    },
+    {
+      name: "Nifty IT",
+      changePct: -2.1,
+      note: "32,258.30, down 2.10% — the worst sector for the second consecutive session and the only one of the seventeen to fall more than half a percent. TCS -2.77% at Rs 2,495.00, Infosys -2.51% at Rs 1,095.20, HCL Technologies -1.95% at Rs 1,433.50, LTIMindtree -3.00% at Rs 4,195.00 and MphasiS -1.91% all fell, and the BSE Focused IT index fell 1.67%. The index is now down 4.75% over two sessions and 6.7% from its 8 December high, and the cause has not changed since Wednesday: global money is rotating out of Indian IT services into the AI hardware and platform trade, and a rupee at 92 does not compensate for a client base that is deferring discretionary spend. (MarketPing, Jivani Markets and FinMinutes for the 32,258.30 close and the -2.10%; India Today, Zee Business and Upstox for the constituent moves; flashfinance for the LTIMindtree -3.00% and MphasiS -1.91%.)"
     }
   ],
 
@@ -183,204 +208,212 @@ const dailyWrapData = {
     scope: "day",
     gainers: [
       {
-        name: "Data Patterns (India)",
-        changePct: 8.7,
-        cap: "Smallcap",
-        note: "Rs 5,049.00, up 8.70% — the biggest gain in the Nifty 500 on a day when 353 of the 497 traded constituents fell — on Rs 2,091 crore of traded value, the highest turnover of any stock in the top five, and a market cap of about Rs 21,928 crore. It makes defence electronics: radar, avionics and electronic warfare subsystems for the armed forces, which is the one order book on the exchange that does not care what the Federal Reserve does in January. That is the whole explanation for the move: on a session driven by a US rate scare, the money that stayed in equities went to domestic defence and capital goods, and Data Patterns, Bharat Heavy Electricals +3.05%, Siemens +1.71% and GE Vernova T&D +1.57% all rose together. There was no company filing behind the 8.70%. (flashfinance's Nifty 500 gainers table for the Rs 5,049.00 close, the +8.70%, the Rs 2,091 crore traded value and the Rs 21,928 crore market cap; Strota's Nifty 500 list, researchandinvest and MarketOwl all print the same +8.70%.)"
-      },
-      {
-        name: "Kirloskar Oil Engines",
-        changePct: 8.1,
-        cap: "Midcap",
-        note: "Rs 1,678.40, up 8.10% — the second-biggest Nifty 500 gain, on Rs 336 crore of traded value and a market cap of about Rs 26,381 crore. It makes diesel engines and generator sets for industrial, marine and defence use, and it is the same trade as Data Patterns one rung down: domestic capital goods and standby power, sold to Indian buyers in rupees. The gain came against Nifty Auto -1.27%, which is the tell — the index it is classified under fell while the stock rose 8%, so this is an order-book story rather than a sector move. One vendor gap to note: flashfinance's 15:58 snapshot has the stock at Rs 1,674.00 and +7.82%, about 0.3 percentage points below the two closing screens. (Strota's Nifty 500 gainers list and researchandinvest print +8.10% with Rs 1,678.40; MarketOwl prints +8.10% with Rs 1,678.40; flashfinance carries the Rs 26,381 crore market cap and the Rs 336 crore traded value on its +7.82% row.)"
-      },
-      {
         name: "BLS International Services",
-        changePct: 5.21,
+        changePct: 13.18,
         cap: "Smallcap",
-        note: "Rs 248.29, up 5.21% — the third-biggest Nifty 500 gain — on Rs 901 crore of traded value, the second-highest in the top five, and a market cap of about Rs 9,292 crore. It runs visa and passport application centres for governments, so its revenue is a fee per application and its costs are largely fixed, which makes it a high-operating-leverage play on outbound travel volumes. It rose on a day Nifty IT fell 2.71% even though it sits in that sector bucket, alongside Firstsource Solutions +2.87% and Cyient +2.83%: the market sold the AI-exposed mega-caps and bought the transaction-processing names. (flashfinance's Nifty 500 gainers table for the Rs 248.29 close, the +5.18%, the Rs 901 crore traded value and the Rs 9,292 crore market cap; Strota's Nifty 500 list and researchandinvest print +5.21% at Rs 248.37; MarketOwl prints +5.21%.)"
+        note: "Rs 281.10, up 13.18% — the biggest gain in the Nifty 500 on a day when 249 of the 497 traded constituents fell, on Rs 1,191 crore of traded value and a market capitalisation of about Rs 9,292 crore. It runs visa and consular outsourcing desks for governments, which is the one services business on the exchange whose revenue is contracted in dollars and billed per application rather than per project — so a rupee at 92 is a margin gain and a client deferral cycle does not touch it. That is the whole explanation for a 13% move on a day Nifty IT fell 2.10%: the same dollar tailwind, without the discretionary-spend risk. There was no company filing behind the move. (flashfinance's Nifty 500 top-gainers table for the Rs 281.10 close, the +13.18%, the Rs 1,191 crore traded value and the Rs 9,292 crore market cap; researchandinvest prints Rs 280.50 and +12.94% at its 16:08 snapshot, the same stock and the same rank with a slightly different last price.)"
       },
       {
-        name: "Usha Martin",
-        changePct: 4.23,
+        name: "INOX India",
+        changePct: 10.93,
         cap: "Smallcap",
-        note: "Rs 444.50, up 4.23% — the fourth-biggest Nifty 500 gain — on Rs 140 crore of traded value and a market cap of about Rs 14,094 crore. It makes wire ropes and specialty steel for mining, elevators and offshore use, and it rose with the only sector that closed green: Nifty Metal +0.06%, where Tata Steel +1.41%, JSW Steel +0.77%, Shyam Metalics +1.59% and PTC Industries +1.71% were all higher. The 4.23% print is the one number in this list the vendors disagree on: flashfinance's 15:58 row shows Rs 444.50 and +3.71%, while Strota and researchandinvest both show +4.23% with a close of Rs 446.75, so the level is right to within about Rs 2 and the rank could move one place. (Strota's Nifty 500 gainers list and researchandinvest for the +4.23% and Rs 446.75; flashfinance for the Rs 444.50 / +3.71% snapshot, the Rs 140 crore traded value and the Rs 14,094 crore market cap.)"
+        note: "Rs 2,645.00, up 10.93% — the second-biggest gain, on Rs 1,194 crore of traded value, the highest turnover of any stock in the top five, and a market cap of about Rs 19,168 crore. It makes cryogenic tanks and equipment for industrial gases, LNG and hydrogen, which puts it on the capital-goods side of the energy transition rather than the commodity side. The move came with the rest of the capital-goods complex: the Nifty Capital Goods sector rose 0.88% and 43 of its 69 stocks were up, so this is a 10.9% move inside a 0.9% sector — stock-specific, with no filing behind it. (flashfinance's Nifty 500 top-gainers table for the Rs 2,645.00 close, the +10.93%, the Rs 1,194 crore traded value and the Rs 19,168 crore market cap; researchandinvest prints Rs 2,686.40 and +12.67%, a wider move on a higher last price, and the two agree on the rank.)"
       },
       {
-        name: "Berger Paints (I)",
-        changePct: 4.19,
+        name: "Kirloskar Brothers",
+        changePct: 8.2,
+        cap: "Smallcap",
+        note: "Rs 1,720.50, up 8.20% on only Rs 38 crore of traded value and a market cap of about Rs 12,368 crore — the thinnest turnover in the top five, which is what makes an 8% move in a pump maker possible. It makes pumps and fluid-handling systems for irrigation, power and water infrastructure, and it rose with the railway and government capex names: Ircon International +3.72%, Railtel +4.92% and the Nifty India Railways PSU index +0.84%. Note the name confusion risk — this is Kirloskar Brothers, not Kirloskar Oil Engines, which was the second-biggest gainer on Wednesday. (flashfinance's Nifty 500 top-gainers table for the Rs 1,720.50 close, the +8.20%, the Rs 38 crore traded value and the Rs 12,368 crore market cap; researchandinvest prints Rs 1,706.70 and +7.33%, and both place it third.)"
+      },
+      {
+        name: "Zydus Lifesciences",
+        changePct: 6.41,
+        cap: "Largecap",
+        note: "Rs 1,333.50, up 6.41% on Rs 746 crore of traded value and a market cap of about Rs 1,16,838 crore — the only large-cap in the top five and the reason the pharma rally was not just a small-cap story. It is the biggest single contributor to Nifty Pharma's +1.37% and to Nifty Healthcare's +1.27%, and it rose with Glenmark +5.31%, IPCA +5.22% and Laurus Labs +3.12%. The trigger is sector-wide rather than company-specific: pharma was the only place in the market with a dollar-denominated revenue line and no US rate sensitivity on a day when IT fell 2.10%. (flashfinance's Nifty 500 top-gainers table for the Rs 1,333.50 close, the +6.41%, the Rs 746 crore traded value and the Rs 1,16,838 crore market cap; researchandinvest and phoenixscreener both print +6.41% at the same Rs 1,333.50.)"
+      },
+      {
+        name: "Ather Energy",
+        changePct: 6.09,
         cap: "Midcap",
-        note: "Rs 455.90, up 4.19% — the fifth-biggest Nifty 500 gain — on Rs 73 crore of traded value and a market cap of about Rs 55,408 crore. Paint is the most rate- and crude-sensitive consumer business on the exchange: titanium dioxide and crude-linked resins are the raw materials, and repainting demand follows housing transactions. So it rose for two reasons on the same day: crude at a four-month low near $83-84 cuts the input bill, and the fall in bond yields that a bad equity day brings helps the housing cycle it sells into. Nestle India +2.03% and Britannia +1.57% in FMCG rose for the same defensive reason. (Strota's Nifty 500 gainers list and researchandinvest print +4.19% with Rs 455.35; flashfinance's 15:58 row carries Rs 455.90 and +4.31%, the Rs 73 crore traded value and the Rs 55,408 crore market cap.)"
-      },
+        note: "Rs 2,175.00, up 6.09% on Rs 799 crore of traded value and a market cap of about Rs 55,243 crore, and the fifth-biggest gain in the Nifty 500 on a day when Nifty Auto fell 0.36%. That divergence is the point: the electric two-wheeler maker rose while the internal-combustion ancillaries — Shriram Pistons -3.02%, CEAT -2.21%, UNO Minda -1.85% — fell, so the money inside autos moved from the old supply chain to the new one. No company filing was behind it; the volume is 799 crore of value, which is real participation rather than a thin squeeze. (flashfinance's Nifty 500 top-gainers table for the Rs 2,175.00 close, the +6.09%, the Rs 799 crore traded value and the Rs 55,243 crore market cap; researchandinvest and phoenixscreener print the same +6.09% and Rs 2,175.00.)"
+      }
     ],
     losers: [
       {
-        name: "Bank of Maharashtra",
-        changePct: -9.03,
+        name: "Patanjali Foods",
+        changePct: -5.15,
         cap: "Midcap",
-        note: "Rs 94.85, down 9.03% — the biggest fall in the Nifty 500 — on Rs 1,839 crore of traded value, the second-highest turnover of any stock on the day, and a market cap of about Rs 57,364 crore. It is a Pune-headquartered public sector bank with a large retail and MSME book, and it fell hardest in a session where Nifty PSU Bank lost 3.75% on two things at once: a Fed hike scare that raises the discount rate on bank earnings, and reports of stress in the microfinance segment. A 9% fall on Rs 1,839 crore is not a liquidity event — the stock traded more than most large-caps today — so this is a repricing of credit cost, not a seller finding no bid. (flashfinance's Nifty 500 losers table for the Rs 94.85 close, the -9.03%, the Rs 1,839 crore traded value and the Rs 57,364 crore market cap; Strota's Nifty 500 losers list and researchandinvest print the same -9.03%.)"
+        note: "Rs 313.00, down 17.00 or 5.15% — the biggest fall in the Nifty 500, on Rs 1,725 crore of traded value and a market cap of about Rs 37,681 crore, and it hit a 52-week low of Rs 299.20 during the session before closing 14 rupees above it. The move is the odd one of the day because the news was good: the board approved an open-market buyback of up to Rs 965 crore at a maximum of Rs 400 a share, with promoters excluded, which is 28% above today's close. The market read it the other way — a buyback at Rs 400 on a stock that has fallen 21.9% in twenty sessions says the company sees its own price as depressed, not that the business has turned. (flashfinance's Nifty 500 top-losers table for the Rs 313.00 close, the -5.15%, the Rs 1,725 crore traded value, the Rs 37,681 crore market cap and the 52-week low; livemint, Anand Rathi, ScanX and phoenixscreener all print the same Rs 313.00 and -5.15%; phoenixscreener and Business Standard for the Rs 965 crore buyback at a maximum of Rs 400 and the 21.9% twenty-session fall.)"
       },
       {
-        name: "Syngene International",
-        changePct: -8.09,
-        cap: "Smallcap",
-        note: "Rs 416.90, down 8.09% — the second-biggest Nifty 500 fall — on a comparatively light Rs 124 crore of traded value and a market cap of about Rs 14,461 crore. It is the contract research and manufacturing arm spun out of Biocon, and its clients are global pharma companies, so it sits at the intersection of the two things that hurt today: US-facing revenue and a stronger dollar that raises the cost of the discovery work it sells. It fell while Sun Pharma +2.04% and Lupin +2.42% rose, which is the split inside healthcare — the domestic formulation businesses were bought, the export-facing services business was sold. flashfinance's 15:58 row shows Rs 418.00 and -7.85%, about 0.2 percentage points shallower than the closing screens. (Strota's Nifty 500 losers list and researchandinvest for the -8.09% and Rs 416.90; flashfinance for the Rs 418.00 / -7.85% snapshot, the Rs 124 crore traded value and the Rs 14,461 crore market cap.)"
-      },
-      {
-        name: "Shipping Corporation of India",
-        changePct: -6.46,
-        cap: "Smallcap",
-        note: "Rs 220.53, down 6.46% — the third-biggest Nifty 500 fall — on Rs 119 crore of traded value and a market cap of about Rs 12,121 crore. It is the state-owned fleet operator, split between crude tankers and dry bulk, and it fell as Brent slid towards a four-month low near $83-84: a lower oil price narrows the tanker arbitrage that pays for floating storage and long-haul crude voyages. It is the same trade that took Great Eastern Shipping down 5.30% on Tuesday, running a second session. The direction is also the opposite of what a chokepoint story would suggest, which tells you the market is pricing a 2027 supply surplus rather than a Hormuz disruption. (Strota's Nifty 500 losers list and researchandinvest for the -6.46% and Rs 220.53; flashfinance for the Rs 220.90 / -6.30% snapshot, the Rs 119 crore traded value and the Rs 12,121 crore market cap.)"
-      },
-      {
-        name: "Bank of India",
-        changePct: -6.36,
-        cap: "Midcap",
-        note: "Rs 163.30, down 6.36% — the fourth-biggest Nifty 500 fall — on Rs 287 crore of traded value and a market cap of about Rs 61,211 crore. It is the third of the four public sector banks in the day's ten biggest falls, after Bank of Maharashtra -9.03% and ahead of Union Bank of India -4.84% and State Bank of India -4.06%, which is the shape of a sector-wide de-rating rather than a stock story: the whole PSU bank index fell 3.75% and every large constituent except Jammu & Kashmir Bank +3.11% went with it. These banks carry large government securities books, so a market that now expects another Fed hike is a market that marks those books down. (flashfinance's Nifty 500 losers table for the Rs 163.30 close, the -6.36%, the Rs 287 crore traded value and the Rs 61,211 crore market cap; Strota's Nifty 500 losers list and researchandinvest print the same -6.36%.)"
-      },
-      {
-        name: "Laurus Labs",
-        changePct: -5.82,
+        name: "Vedanta Aluminium Metal",
+        changePct: -5.1,
         cap: "Largecap",
-        note: "Rs 2,662.00, down 5.82% — the fifth-biggest Nifty 500 fall and the largest company in the day's ten worst, with a market cap of about Rs 1,08,365 crore on Rs 819 crore of traded value. It makes active pharmaceutical ingredients and finished dosages, with a large US generics and contract-development business, and it had risen 1.86% as recently as Tuesday when pharma was the best sector. Today's fall is the mirror of that: the sector gave back 0.61%, but the stock gave back three times as much, which is what happens when a crowded winner is sold for liquidity rather than for news. There was no company filing behind the move. (flashfinance's Nifty 500 losers table for the Rs 2,662.00 close, the -5.82%, the Rs 819 crore traded value and the Rs 1,08,365 crore market cap; Strota's Nifty 500 losers list and researchandinvest print the same -5.82%.)"
+        note: "Rs 365.00, down 19.60 or 5.10%, on Rs 415 crore of traded value and a market cap of about Rs 1,45,606 crore — the largest company in either list and the second-biggest fall. It is the demerged aluminium arm of the Vedanta group, listed recently, and it fell with Vedanta Iron and Steel -2.71% and the whole Vedanta complex on a day when Nifty Metal lost 0.48%: the stock fell ten times harder than its sector. The pressure is two-sided, with Brent at $87.31 raising the power and fuel cost of a smelter and the group's holding-company debt structure keeping a discount on every listed entity. (flashfinance's Nifty 500 top-losers table for the Rs 365.00 close, the -5.10%, the Rs 415 crore traded value and the Rs 1,45,606 crore market cap; livemint's Nifty 500 negative-contributors table prints the same Rs 365.00 and -5.10%; 5paisa's Nifty 500 heatmap and Anand Rathi agree on the ranking.)"
+      },
+      {
+        name: "Avanti Feeds",
+        changePct: -4.84,
+        cap: "Smallcap",
+        note: "Rs 765.00, down 4.84% on Rs 129 crore of traded value and a market cap of about Rs 9,837 crore — a shrimp feed and processed-shrimp exporter, and the third-biggest fall in the Nifty 500. It is the mirror image of the BLS and pharma trade at the top of the list: this is a dollar earner too, but its revenue depends on US and Japanese retail demand for shrimp and on soya and fishmeal input costs, and neither moved in its favour today. The stock has now given back most of what it gained in the first half of December. (flashfinance's Nifty 500 top-losers table for the Rs 765.00 close, the -4.84%, the Rs 129 crore traded value and the Rs 9,837 crore market cap. This is the one name in the two lists that appears on the Nifty 500 table alone: flashfinance's separate 500-largest-companies table drops it and Swan Corp and ranks Cartrade Tech -3.78% and Berger Paints -3.59% next, so the third and fourth places can shift by a name depending on the vendor's cut-off.)"
+      },
+      {
+        name: "Swan Corp",
+        changePct: -4.7,
+        cap: "Smallcap",
+        note: "Rs 265.50, down 4.70% on only Rs 18 crore of traded value and a market cap of about Rs 8,429 crore — the thinnest turnover of any stock in either list, which is what a 4.7% fall looks like when there is no bid. It is a recent listing in the packaging and specialty-films space and it trades at the small end of the Nifty 500, where a single seller can move the price. No company filing was behind the move. (flashfinance's Nifty 500 top-losers table for the Rs 265.50 close, the -4.70%, the Rs 18 crore traded value and the Rs 8,429 crore market cap; the same caveat as above applies — flashfinance's 500-largest table omits it, so treat the fourth place as a cut-off difference rather than a disagreement on the price.)"
+      },
+      {
+        name: "Swiggy",
+        changePct: -4.67,
+        cap: "Midcap",
+        note: "Rs 209.04, down 10.24 or 4.67%, on Rs 1,997 crore of traded value — the highest turnover of any stock in the top ten of either list — and a market cap of about Rs 47,933 crore. Volume was 2.8 times its usual level, so large orders were behind it rather than retail. No confirmed company news explains the fall; it comes after a 15.8% rise over twenty sessions, which makes this a give-back of a third of that run in one session, and it happened alongside the rest of the internet and new-age complex: Cartrade Tech -3.78% and PB Fintech -2.15% fell with it. (flashfinance's Nifty 500 top-losers table for the Rs 209.04 close, the -4.67%, the Rs 1,997 crore traded value and the Rs 47,933 crore market cap; livemint, Anand Rathi, 5paisa and phoenixscreener print the same Rs 209.04 and -4.67%; phoenixscreener for the 2.8x volume, the Rs 219.28 previous close and the absence of company news.)"
       }
     ],
-    source: "Nifty 500 constituents as NSE lists them, ranked by the day's change from the 15 December 2026 close. Percentages cross-checked across Strota's Nifty 500 gainers and losers tables, researchandinvest's market-wide movers table at the 16 Dec close and flashfinance's Nifty 500 top-gainers and top-losers tables at 15:58 IST. The two closing screens agree exactly on Data Patterns +8.70%, Kirloskar Oil Engines +8.10%, BLS International +5.21%, Usha Martin +4.23%, Berger Paints +4.19%, Bank of Maharashtra -9.03%, Syngene International -8.09%, Shipping Corporation of India -6.46%, Bank of India -6.36% and Laurus Labs -5.82%, and those are the ten published here. flashfinance's intraday snapshot differs on five of them — Kirloskar +7.82%, Usha Martin +3.71%, Berger +4.31%, Syngene -7.85%, Shipping Corporation -6.30% — and it carries two names the closing screens do not rank as high (Rubicon Research +4.72% and Allied Blenders +4.46% against +3.88% and +4.08% on researchandinvest), so the fourth and fifth places on both lists can shift by one or two names depending on the vendor's cut-off. Prices, traded value and market capitalisation are from flashfinance's Nifty 500 tables; where a closing screen prints a different last price the note says so. MapmyIndia +9.13% appears on MarketOwl's market-wide gainers list but is not a Nifty 500 constituent, so it is excluded here. Cap buckets follow NSE's large-cap (top 100), mid-cap (101-250) and small-cap (251-500) split by market capitalisation."
+    source: "Nifty 500 constituents as NSE lists them, ranked by the day's change from the 16 December 2026 close. Percentages and levels from flashfinance's Nifty 500 top-gainers and top-losers tables at 16:00 IST on 17 December, cross-checked against researchandinvest's market-wide movers table at 16:08, livemint's Nifty 500 contributor tables, 5paisa's Nifty 500 heatmap, Anand Rathi's top-losers list, ScanX's Nifty 500 top-loser screen and phoenixscreener's NSE bhavcopy-based table. The two closing screens agree on the ranking of all ten names but differ on three last prices: BLS Rs 281.10 against Rs 280.50, INOX India Rs 2,645.00 against Rs 2,686.40 and Kirloskar Brothers Rs 1,720.50 against Rs 1,706.70, with the flashfinance prints published here and the alternative shown in each note. livemint, Anand Rathi, ScanX and 5paisa independently confirm Patanjali Foods -5.15% at Rs 313.00, Vedanta Aluminium -5.10% at Rs 365.00 and Swiggy -4.67% at Rs 209.04. Avanti Feeds -4.84% and Swan Corp -4.70% appear only on flashfinance's Nifty 500 table; its separate 500-largest table ranks Cartrade Tech -3.78% and Berger Paints -3.59% in their places, so the third and fourth losers can shift by one or two names depending on the vendor's cut-off. MarketPing's and Jivani's market-wide gainers lists carry smaller non-Nifty 500 names (Supreme Facility Management +22.99%, Manaksia +20.72%, Unichem Laboratories +20.29%) and are excluded here. Prices, traded value and market capitalisation are from flashfinance's Nifty 500 tables. Cap buckets follow NSE's large-cap (top 100), mid-cap (101-250) and small-cap (251-500) split by market capitalisation."
   },
 
   watch: [
     {
-      title: "US retail sales, industrial production and PMI land on Thursday, and the rupee at 92.11 is the Indian price of that data",
-      detail: "The rupee settled at 92.11 against the dollar on Wednesday, down 12 paise from Tuesday's nine-month high of 91.99, and the reason is the same one that took 922 points off the Sensex: November US producer prices showed services costs rising, and the market now prices a Federal Reserve hike in January. Thursday brings the US data that either confirms or undercuts that — retail sales, industrial production and the PMI prints — and for an Indian investor the transmission is direct. A stronger dollar and higher US yields push the rupee towards 92.50, which is good for IT and pharma margins in rupees and bad for the import bill and for the pace at which the RBI can cut. The level to watch on the currency is 92.14, Wednesday's low; a close above it puts the March level of 92.42 in play."
+      title: "The Bank of Japan and the European Central Bank both decide on Friday, and the yen carry trade is what an Indian investor is actually exposed to",
+      detail: "The Nifty's whole week has been a US-rates story — November producer prices on Wednesday, a Fed hike priced for January, IT sold for two sessions. Friday's two decisions are the other half of that trade. A Bank of Japan hike, or even a hawkish hold with a higher inflation forecast, strengthens the yen and unwinds part of the carry trade that has funded emerging-market equity buying all year; that is the channel through which a Tokyo decision reaches a Mumbai close, and it is faster than any domestic data. The ECB matters for the other side: a hold with a softer 2027 outlook would weaken the euro against the dollar, push the dollar index up and the rupee towards 92.50, which is good for IT and pharma margins in rupees and bad for the import bill. Watch the rupee's 92.11 close first on Friday morning — it weakened for a second session on Thursday and is the cheapest real-time read on how the market is pricing both decisions."
     },
     {
-      title: "PSU banks have now fallen 3.75% in one session on microfinance stress, and the pension arrears from the Supreme Court order are still unquantified",
-      detail: "Nifty PSU Bank fell 3.75% to 9,231.45 on Wednesday, its sharpest one-day fall since Monday's 2.59% drop, and it did so on two separate worries that the market has not yet separated. The first is credit: reports of stress in the microfinance segment hit the state-owned lenders with the fastest-growing retail books, which is why Bank of Maharashtra fell 9.03% and Bank of India 6.36% while the private bank index fell only 0.79%. The second is the Supreme Court's pension-revision order of 14 December, which applies the RBI formula with arrears from 1 March 2019 and which none of the banks has yet quantified in rupees. Watch for any bank that puts a number on the catch-up provision, and for the microfinance disbursement data — the sector has already given back 5.8% over two sessions, so the question is whether this is a repricing of credit cost or the start of a funding problem."
+      title: "IT has fallen 4.75% in two sessions and 6.7% from its December high, and the 32,000 level on Nifty IT is now the line that decides whether this is rotation or a trend",
+      detail: "Nifty IT closed at 32,258.30, down 2.10%, the worst sector for a second straight day, with TCS -2.77% at Rs 2,495.00 and Infosys -2.51% at Rs 1,095.20. Two sessions have now taken 4.75% off the index and 6.7% off its 8 December high, and the selling is not stock-specific — every large IT name fell, LTIMindtree by 3.00% and MphasiS by 1.91%. The 32,000 level is the one to watch: it is where the index spent three weeks in October before the AI-driven rally began, and a close below it would turn a rotation into a downtrend. The other side of the trade is the rupee. At 92.11 the currency adds roughly 1.5% to a dollar-billed book for every 1% it falls, so an orderly slide cushions the earnings; a disorderly one does not, because it comes with the global risk-off that takes the multiples down faster than the earnings go up."
     },
     {
-      title: "Two NBFC listings came in flat to 7.4% below issue, and the SME index rose 0.09% while the mainboard fell — the primary market is cooling, not closing",
-      detail: "InCred Holdings listed at Rs 129 on the BSE and Rs 129.80 on the NSE against an issue price of Rs 130, and Veritas Finance listed at Rs 325 on both exchanges against Rs 351, a 7.4% discount, on Wednesday morning. Both recovered some ground intraday — InCred traded above its issue price and Veritas moved up from its opening print — but the pattern matters more than the prices: InCred's Rs 1,494 crore issue was subscribed 4.41 times with the retail portion at just 0.88 times, and Veritas' Rs 1,183.57 crore issue scraped through at 1.06 times with retail at 0.16 times. That is a thin retail bid meeting a full calendar, and it sits alongside a BSE SME IPO index that rose 0.09% to 1,13,013.95 on a day the Nifty fell 0.90%. The next test is the listing gains on the issues now in the pipeline; a second flat week would be the first real evidence that the small-cap bid that has run all year is meeting resistance."
+      title: "Patanjali Foods is buying back stock at Rs 400 while the market pays Rs 313, and that gap is the market's verdict on the buyback, not a free lunch",
+      detail: "The board approved an open-market buyback of up to Rs 965 crore at a maximum of Rs 400 a share, with promoters excluded, and the stock fell 5.15% to Rs 313.00 and hit a 52-week low of Rs 299.20 in the same session. Read the arithmetic: the buyback cap is 28% above the closing price, which means the company is offering to buy at a level the market does not believe it is worth, and an open-market buyback at a ceiling is a commitment to spend up to Rs 965 crore only if the price gets there. What to watch is the acceptance ratio and the pace of the daily purchases once the offer opens, and whether the Rs 299.20 low holds. The stock is down 21.9% in twenty sessions, so the buyback is a floor argument, not a re-rating one."
+    },
+    {
+      title: "PSU banks bounced 0.58% but the pension-arrears liability from the Supreme Court order is still unquantified, and one bank putting a number on it will reprice the sector",
+      detail: "Nifty PSU Bank rose 0.58% to 9,284.55 after Wednesday's 3.75% fall, but it is still 3.2% below where it started the week and the two causes of the fall are both unresolved. The Supreme Court's 14 December order applies the RBI pension formula to bank retirees with arrears from 1 March 2019, and no bank has yet disclosed the catch-up provision in rupees; the microfinance stress reports that hit Bank of Maharashtra -9.03% on Wednesday have not been confirmed or denied either. Watch for the first bank to quantify the pension liability in an exchange filing — that number will set the sector's provision benchmark for the March quarter — and for microfinance disbursement and collection data, because the sector's 5.8% two-session fall was a credit-cost repricing, not a funding problem yet."
+    },
+    {
+      title: "The India-EU trade deal is now doing real work in the price, and the detail that matters is which sectors get the tariff line",
+      detail: "Thursday's recovery from a 0.82% intraday fall was attributed by three separate houses to optimism over the India-EU trade agreement, and it showed up exactly where a tariff deal would: Nifty Pharma +1.37%, Nifty Healthcare +1.27%, Nifty Auto -0.36% despite the headline, and Nifty IT -2.10% because services are the part of an EU deal that takes longest to negotiate. The framework is the easy part; the schedules are not. Watch for the published tariff lines on pharmaceuticals, textiles, leather and auto components, because those are the sectors where an Indian exporter's realisations change within a quarter, and for any EU safeguard or rules-of-origin clause that limits how much of the benefit actually lands. A deal headline lifts the market for a day; a tariff schedule changes earnings for a year."
     }
   ],
 
   reads: [
     {
-      title: "Taking Stock: Nifty ends below 25,700, Sensex sheds 923 pts; IT, PSU Bank stocks lead losses",
-      source: "Moneycontrol",
-      url: "https://www.moneycontrol.com/news/business/stocks/taking-stock-nifty-below-25-700-sensex-sheds-923-pts-it-psu-bank-stocks-lead-losses-14105259.html"
-    },
-    {
-      title: "Sensex tanks 923 points; Nifty falls to 25,666 as IT, banking stocks drag",
+      title: "Sensex snaps 3-day slide on buying in healthcare, bank stocks, optimism over EU trade deal",
       source: "The Hindu",
-      url: "https://www.thehindu.com/business/sensex-tanks-923-points-nifty-falls-to-25666-as-it-banking-stocks-drag/article71822295.ece"
+      url: "https://www.thehindu.com/business/markets/sensex-snaps-3-day-slide-on-buying-in-healthcare-bank-stocks-optimism-over-eu-trade-deal/article71826882.ece"
     },
     {
-      title: "Stock Market Highlights, December 16: Sensex tanks 922 pts, Nifty slips to 25,666 led by IT stocks, financials",
-      source: "The Hindu BusinessLine",
-      url: "https://www.thehindubusinessline.com/markets/sensex-nifty50-today-stock-market-highlights-16-december-2026/article71818164.ece"
+      title: "Sensex and Nifty end flat on December 17; IT stocks drag as pharma and PSU banks support",
+      source: "ET Now",
+      url: "https://www.etnownews.com/markets/sensex-nifty-recover-intraday-losses-end-flat-it-stocks-drag-article-156688609"
     },
     {
-      title: "Top gainers and losers, Dec 16: HCLTech, State Bank shares drop 4%; Sun Pharma, Nestle surge 2%",
+      title: "Closing Bell: Sensex rebounds 640 points from day's low, Nifty ends flat; IT stocks drag, pharma and PSU banks gain",
+      source: "Zee Business",
+      url: "https://www.zeebiz.com/market-news/news-closing-bell-sensex-rebounds-723-points-nifty-recovers-224-points-from-days-low-what-triggered-rebound-407252"
+    },
+    {
+      title: "Stock Market Close: Sensex edges 49 pts higher in muted trade; Nifty ends at 25,660; SMIDs shine",
+      source: "Business Standard",
+      url: "https://www.business-standard.com/markets/news/stock-market-live-december-17-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-ipo-listing-today-126121700093_1.html"
+    },
+    {
+      title: "Top gainers and losers, Dec 17: TCS shares fall 3%, Infosys down 2%, Trent surges 2%",
       source: "Upstox",
-      url: "https://upstox.com/news/market-news/stocks/top-gainers-and-losers-dec-16-hcl-tech-state-bank-shares-drop-4-sun-pharma-nestle-surge-2/article-205157/"
-    },
-    {
-      title: "Rupee sheds 12 paise to settle at 92.11 against US dollar",
-      source: "CNBC-TV18",
-      url: "https://www.cnbctv18.com/market/rupee-sheds-12-paise-to-settle-at-92-11-against-us-dollar-20055745.htm"
+      url: "https://upstox.com/news/market-news/stocks/top-gainers-and-losers-dec-17-tcs-shares-fall-3-infosys-down-2-trent-surges-2-check-list/article-205229/"
     }
   ],
 
   ratio: {
-    name: "Return on Capital Employed (ROCE)",
-    category: "Profitability / capital efficiency",
+    name: "Operating Margin",
+    category: "Profitability",
     company: "Infosys Ltd",
-    companyNote: "IT services · Nifty 50 / Nifty 500",
-    period: "Every figure is from Infosys' Integrated Annual Report 2025-26 (FY26), the audited consolidated financial statements prepared under Indian Accounting Standards (Ind AS), in rupees crore, for the year ended 31 March 2026. The report's printed page numbers run 30 ahead of the PDF page number — printed p. 318 is PDF p. 288, printed p. 317 is PDF p. 287 and printed p. 316 is PDF p. 286 — so in the PDF every page cited below is 30 lower than the printed page. Same company as every previous edition, a new ratio: this is the sixth in the series on Infosys, and it stays on the balance sheet but changes the question from whether the company can pay its bills to how much profit it earns on the capital it keeps. The Consolidated Balance Sheet is on printed p. 316 (PDF p. 286) for assets and printed p. 317 (PDF p. 287) for equity and liabilities; the Consolidated Statement of Profit and Loss is on printed p. 318 (PDF p. 288).",
+    companyNote: "India's second-largest IT services exporter, and the rare large company whose income statement can be read end to end without a single judgment call about inventory, provisions or capitalisation. Revenue is billed in dollars, most of the cost is people, and there are no factories. That makes it the cleanest place to learn what an operating margin actually measures.",
+    period: "Every figure is from Infosys' Integrated Annual Report 2025-26 (FY26), the audited consolidated financial statements prepared under Indian Accounting Standards (Ind AS), in rupees crore, for the year ended 31 March 2026, with the prior-year column from the same statement. The report's printed page numbers run 30 ahead of the PDF page number — printed p. 318 is PDF p. 288, printed p. 317 is PDF p. 287 and printed p. 316 is PDF p. 286 — so in the PDF every page cited below is 30 lower than the printed page. Same company as every previous edition, a new ratio: this is the seventh in the series on Infosys, and after six editions on the balance sheet and the capital base it moves to the income statement. The Consolidated Statement of Profit and Loss is on printed p. 318 (PDF p. 288), and every line item used below is on that one page.",
     report: {
       label: "Download the Infosys Integrated Annual Report 2025-26 (PDF) and follow along",
       url: "https://www.infosys.com/investors/reports-filings/annual-report/annual/documents/infosys-ar-26.pdf"
     },
-    formula: "ROCE = earnings before interest and tax (EBIT) ÷ capital employed, expressed as a percentage. EBIT here is profit before tax plus finance cost, which is the profit the business made on its operations before anybody was paid for lending it money and before the tax authority took a share. Capital employed is the money actually at work in the business: total assets minus total current liabilities, which leaves the long-term capital — equity plus long-term debt plus lease liabilities — that funds the plant, the software, the receivables and the cash. The ratio answers the only question a capital allocator really has: for every Rs 100 tied up in this business, how many rupees of operating profit did it produce in the year? It is the pre-tax, pre-financing cousin of return on equity, and unlike ROE it cannot be flattered by borrowing more, because debt sits inside capital employed rather than under the line.",
-    formulaNote: "Three conventions decide the answer, and Infosys is a good company to see them on. (1) Capital employed. This page uses total assets minus total current liabilities, which is the same thing as equity plus non-current liabilities and is the route that ties directly to two printed totals. The other common route — total equity plus borrowings — gives a different number because Infosys' non-current liabilities include lease liabilities of Rs 9,176 crore, which some screens count as debt and others do not. (2) EBIT before or after exceptional items. FY26 carries a Rs 1,289 crore exceptional charge for the Labour Codes, and whether you stop above it or below it moves the answer by about 1.2 percentage points. (3) Other income sits inside profit before tax, so it sits inside this EBIT. For a company with Rs 35,151 crore of cash and current investments that is not a rounding difference: part of the 40.2% is treasury income on the cash pile, not return on the software business. Screener and Trendlyne both compute on the pre-exceptional base, which is why the headline here matches them.",
+    formula: "Operating margin = operating profit ÷ revenue from operations, expressed as a percentage. Operating profit here is revenue minus every operating cost — employee benefits, sub-contractors, software, travel, communication, consultancy, depreciation and other expenses — with finance cost and the one-off exceptional item left out, because neither is a cost of running the business. The ratio answers the question a customer would ask if they could see the invoice: of every Rs 100 Infosys bills, how many rupees are left after the people and the software are paid for? It is the single number that decides whether revenue growth is worth anything, because a company can grow revenue for years at a falling margin and end up with less profit than it started with.",
+    formulaNote: "Three conventions decide the answer, and on Infosys all three matter. (1) Whether other income is inside the numerator. Infosys earns Rs 4,322 crore of interest and treasury income on a Rs 35,000-crore cash pile; the Ind AS profit and loss statement puts it above profit before tax, so an EBIT built from that statement includes it and the margin comes out at 23.3% instead of 20.9%. This page takes it out, because interest on cash is not a return on billing clients. (2) Depreciation. The statement charges Rs 4,902 crore, and whether you stop above it (EBITDA, which is what Screener.in prints, giving 24%) or below it (EBIT, 20.9%) is a 3-percentage-point swing. (3) The exceptional item. FY26 carries a Rs 1,289 crore charge for the Labour Codes, shown below operating profit but inside total expenses for the year; leaving it in takes the margin to 20.2% and leaving it out keeps it at 20.9%. The headline below names its convention on all three.",
     inputsLabel: "The numbers we need, straight from the report",
     inputs: [
       {
-        label: "Profit before exceptional items and tax, FY26 — the starting point for EBIT",
-        value: "Rs 41,284 crore",
-        page: "p. 318 (PDF p. 288) — Consolidated Statement of Profit and Loss, the line above the exceptional item"
-      },
-      {
-        label: "Exceptional item, impact of Labour Codes, FY26 — the charge that separates the two EBIT variants",
-        value: "Rs 1,289 crore",
-        page: "p. 318 (PDF p. 288) — Consolidated Statement of Profit and Loss, exceptional item"
-      },
-      {
-        label: "Profit before tax, FY26 — after the exceptional item",
-        value: "Rs 39,995 crore",
-        page: "p. 318 (PDF p. 288) — Consolidated Statement of Profit and Loss"
-      },
-      {
-        label: "Finance cost, FY26 — added back to get EBIT",
-        value: "Rs 416 crore",
-        page: "p. 318 (PDF p. 288) — Consolidated Statement of Profit and Loss, finance cost"
-      },
-      {
-        label: "Total assets, 31 March 2026 — the top of the capital-employed calculation",
-        value: "Rs 1,55,967 crore",
-        page: "p. 316 (PDF p. 286) — Consolidated Balance Sheet, total assets, last line"
-      },
-      {
-        label: "Total current liabilities, 31 March 2026 — subtracted from total assets",
-        value: "Rs 52,322 crore",
-        page: "p. 317 (PDF p. 287) — Consolidated Balance Sheet (contd.), current liabilities, last line"
-      },
-      {
-        label: "Total assets, 31 March 2025 — the prior-year top line",
-        value: "Rs 1,48,903 crore",
-        page: "p. 316 (PDF p. 286) — prior-year column of the same line"
-      },
-      {
-        label: "Total current liabilities, 31 March 2025 — the prior-year deduction",
-        value: "Rs 42,850 crore",
-        page: "p. 317 (PDF p. 287) — prior-year column of the same line"
-      },
-      {
-        label: "Profit before tax and finance cost, FY25 — the prior-year EBIT, from the same two lines",
-        value: "Rs 37,608 crore and Rs 416 crore",
-        page: "p. 318 (PDF p. 288) — prior-year column of the Consolidated Statement of Profit and Loss"
-      },
-      {
-        label: "Total equity, 31 March 2026 — the owners' share of capital employed",
-        value: "Rs 93,297 crore",
-        page: "p. 317 (PDF p. 287) — Consolidated Balance Sheet (contd.), total equity"
-      },
-      {
-        label: "Lease liabilities, 31 March 2026 — the only borrowing Infosys has",
-        value: "Rs 9,176 crore",
-        page: "p. 317 (PDF p. 287) — Consolidated Balance Sheet (contd.), non-current and current lease liabilities"
-      },
-      {
-        label: "Revenue from operations, FY26 — to split the return into margin and capital turnover",
+        label: "Revenue from operations, FY26 — the denominator",
         value: "Rs 1,78,650 crore",
         page: "p. 318 (PDF p. 288) — Consolidated Statement of Profit and Loss, first line"
       },
       {
-        label: "Profit for the year, FY26 — to compare the pre-tax return with the post-tax return on equity",
-        value: "Rs 29,474 crore",
+        label: "Total expenses, FY26 — every operating cost plus finance cost",
+        value: "Rs 1,41,688 crore",
+        page: "p. 318 (PDF p. 288) — Consolidated Statement of Profit and Loss, total expenses line"
+      },
+      {
+        label: "Finance cost, FY26 — taken out of total expenses to leave operating cost",
+        value: "Rs 416 crore",
+        page: "p. 318 (PDF p. 288) — Consolidated Statement of Profit and Loss, finance cost line"
+      },
+      {
+        label: "Depreciation and amortisation, FY26 — the line that separates EBITDA from EBIT",
+        value: "Rs 4,902 crore",
+        page: "p. 318 (PDF p. 288) — Consolidated Statement of Profit and Loss, depreciation and amortization expenses"
+      },
+      {
+        label: "Other income, net, FY26 — the treasury income that must come out of EBIT",
+        value: "Rs 4,322 crore",
+        page: "p. 318 (PDF p. 288) — Consolidated Statement of Profit and Loss, other income line"
+      },
+      {
+        label: "Profit before exceptional items and tax, FY26 — the reported profit the margin has to reconcile to",
+        value: "Rs 41,284 crore",
         page: "p. 318 (PDF p. 288) — Consolidated Statement of Profit and Loss"
       },
       {
-        label: "Income tax expense, FY26 — to convert the pre-tax return into an after-tax one",
-        value: "Rs 10,521 crore",
+        label: "Exceptional item, impact of Labour Codes, FY26 — the one-off that sits below operating profit",
+        value: "Rs 1,289 crore",
+        page: "p. 318 (PDF p. 288) — Consolidated Statement of Profit and Loss, exceptional item"
+      },
+      {
+        label: "Employee benefit expenses, FY26 — the largest single cost, 53% of revenue",
+        value: "Rs 95,094 crore",
+        page: "p. 318 (PDF p. 288) — Consolidated Statement of Profit and Loss, first expense line"
+      },
+      {
+        label: "Employee benefit expenses, FY25 — the same line a year earlier",
+        value: "Rs 85,950 crore",
+        page: "p. 318 (PDF p. 288) — prior-year column of the same line"
+      },
+      {
+        label: "Cost of technical sub-contractors, FY26 — the fastest-growing cost line",
+        value: "Rs 15,421 crore",
         page: "p. 318 (PDF p. 288) — Consolidated Statement of Profit and Loss"
+      },
+      {
+        label: "Revenue from operations, FY25 — the prior-year denominator",
+        value: "Rs 1,62,990 crore",
+        page: "p. 318 (PDF p. 288) — prior-year column of the first line"
+      },
+      {
+        label: "Total expenses, FY25 — the prior-year cost base",
+        value: "Rs 1,28,982 crore",
+        page: "p. 318 (PDF p. 288) — prior-year column of total expenses"
+      },
+      {
+        label: "Other income, net, FY25 — the prior-year treasury income to strip out",
+        value: "Rs 3,600 crore",
+        page: "p. 318 (PDF p. 288) — prior-year column of the other income line"
+      },
+      {
+        label: "Profit before tax, FY25 — the prior-year reconciliation point",
+        value: "Rs 37,608 crore",
+        page: "p. 318 (PDF p. 288) — prior-year column, profit before exceptional items and tax"
       }
     ],
-    working: "Step 1 — Build EBIT from the two lines that bracket it, on printed p. 318: profit before exceptional items and tax 41,284 + finance cost 416 = 41,700. Cross-check the other way: profit before tax 39,995 + the exceptional item 1,289 + finance cost 416 = 41,700, so the two routes agree to the rupee. Step 2 — Build capital employed from the two printed totals: total assets 1,55,967 (printed p. 316) minus total current liabilities 52,322 (printed p. 317) = 1,03,645. Step 3 — Divide: 41,700 ÷ 1,03,645 = 0.40233, so 40.2%. Step 4 — Do the after-exceptional variant, which is the same sum with the Labour Codes charge left in: 39,995 + 416 = 40,411, and 40,411 ÷ 1,03,645 = 0.38990, so 39.0%. The Rs 1,289 crore charge costs 1.24 percentage points of ROCE. Step 5 — Do FY25 on exactly the same lines: (37,608 + 416) = 38,024 over (1,48,903 − 42,850) = 1,06,053, which is 0.35854, so 35.9%. ROCE has risen 4.4 percentage points in a year. Step 6 — Attribute the rise. EBIT grew Rs 3,676 crore or 9.7% while capital employed fell Rs 2,408 crore or 2.3%, so both halves of the fraction moved the right way: the company earned more on less capital. The capital fell because total assets grew only Rs 7,064 crore or 4.7% while current liabilities grew Rs 9,472 crore or 22.1% — the same unearned revenue and accrued cost build-up that took the current ratio down to 1.98. Step 7 — Test the convention where the leases are treated as debt: capital employed becomes equity 93,297 + lease liabilities 9,176 = 1,02,473, and 41,700 ÷ 1,02,473 = 40.7%. That is the highest of the three readings and it is the one that matches a company with no bank borrowings. Step 8 — Test the other direction, adding the current slice of leases back into capital employed: 1,03,645 + 3,160 = 1,06,805, and 41,700 ÷ 1,06,805 = 39.0%. The full range across conventions is 39.0% to 40.7%, which is why the headline number is quoted to one decimal and the convention is named. Step 9 — Decompose it, which is the part that teaches: EBIT margin 41,700 ÷ 1,78,650 = 23.3%, capital turnover 1,78,650 ÷ 1,03,645 = 1.72 times, and 23.3% × 1.72 = 40.2%. Step 10 — Reconcile it with the return on equity, which was 31.6% on the same statements (29,474 ÷ 93,297): the pre-tax ROCE of 40.2% becomes 29.6% after tax at the effective 26.3% rate, and the difference between 29.6% and the 31.6% ROE is the small amount of lease interest and non-controlling interest sitting between the two measures.",
-    result: "40.2% for FY26 against 35.9% for FY25 on the pre-exceptional basis, or 39.0% for FY26 if the Rs 1,289 crore Labour Codes charge is left in. For every Rs 100 of capital at work in Infosys, the business earned Rs 40.23 of operating profit before interest and tax — at the top of its five-year range, up from 35.9% a year earlier, and earned on a capital base that shrank.",
-    meaning: "A ROCE of 40% is what a capital-light business looks like when it is working: Infosys needs no factories and no inventory, its capital is mostly receivables and cash, and it earns 40 paise of operating profit on every rupee of it. The number to hold on to is the direction. EBIT rose 9.7% while capital employed fell 2.3%, so the improvement is not leverage and it is not accounting — it is the same operating profit spread over less capital, which is what a share buyback and a rising dividend do to a balance sheet over time. The catch is composition. Rs 35,151 crore of the Rs 1,03,645 crore of capital employed — 34% — is cash and current investments, and that money earns treasury yields, not 40%. Strip the cash out and the return on the operating capital is far higher than 40%, which is the argument for the buybacks; leave it in and ROCE is diluted by exactly the cash the company has not yet deployed. The other caveat is the base: capital employed fell because current liabilities grew 22%, and unearned revenue is a liability that flatters this ratio by shrinking the denominator. What would change the reading is not a single bad quarter but a structural fall in the EBIT margin — 23.3% today — because at 1.72 turns of capital, margin is the only variable that matters much.",
-    crossCheck: "The FY26 figure reconciles exactly, and the FY25 one does not — which is worth saying plainly rather than smoothing over. Screener.in's ratio table prints ROCE of 40% for Mar 2026 against 38% for Mar 2025, Trendlyne prints ROCE Annual of 40.2% at its 4 December 2026 update, Altaha Screener prints 40.2%, and Fin Cascade prints 40.5% and 40% in its two panels. The 40.2% computed here on pre-exceptional EBIT of Rs 41,700 crore over capital employed of Rs 1,03,645 crore is the same number as Trendlyne's and Altaha's to one decimal, and the 39.0% after-exceptional variant explains why Screener rounds to 40 rather than 41. The gap is FY25: this page gets 35.9% from the report's own prior-year columns (Rs 38,024 crore over Rs 1,06,053 crore), while Screener prints 38% for that year. Nothing in the two printed totals can produce 38% on a closing-capital base, so the difference is in the EBIT base Screener uses for FY25 — most likely a different treatment of that year's other income or of a one-off — and this page therefore quotes its own arithmetic and flags the vendor's number rather than adopting it. Two other conventions worth naming: Screener's Debt/Equity of 0.09 is lease liabilities over equity, not bank debt, because Infosys carries no borrowings; and the ROCE 5-year average of 39% on Screener and 39.2% on Fin Cascade both sit either side of the FY26 print, which is the sanity check that 40.2% is a normal year for this company and not an outlier.",
-    source: "Infosys Integrated Annual Report 2025-26: Consolidated Statement of Profit and Loss, printed p. 318 (PDF p. 288), for profit before exceptional items and tax of Rs 41,284 crore, the exceptional item of Rs 1,289 crore, profit before tax of Rs 39,995 crore, finance cost of Rs 416 crore, income tax expense of Rs 10,521 crore, profit for the year of Rs 29,474 crore, revenue from operations of Rs 1,78,650 crore, and the prior-year column for profit before tax of Rs 37,608 crore and finance cost of Rs 416 crore; Consolidated Balance Sheet, printed p. 316 (PDF p. 286), for total assets of Rs 1,55,967 crore and Rs 1,48,903 crore; Consolidated Balance Sheet (contd.), printed p. 317 (PDF p. 287), for total current liabilities of Rs 52,322 crore and Rs 42,850 crore, total equity of Rs 93,297 crore and lease liabilities of Rs 9,176 crore; and current lease liabilities of Rs 3,160 crore on the same page for the sensitivity in Step 8."
+    working: "Step 1 — Build operating cost from the two printed lines on p. 318: total expenses 1,41,688 minus finance cost 416 = 1,41,272. That figure is the cost of running the business and nothing else. Step 2 — Subtract it from revenue: 1,78,650 − 1,41,272 = 37,378. This is operating profit before other income and before the exceptional item. Step 3 — Divide: 37,378 ÷ 1,78,650 = 0.20924, so 20.9%. Step 4 — Reconcile the other way, which is the check that matters: 37,378 + other income 4,322 = 41,700, and 41,700 ÷ 1,78,650 = 23.3%; add back finance cost 416 to 41,284 and the reported profit before exceptional items and tax ties exactly, so nothing has been double-counted or lost. Step 5 — Do the after-exceptional variant: 37,378 − 1,289 = 36,089, and 36,089 ÷ 1,78,650 = 20.2%. The Labour Codes charge costs 0.7 percentage points of margin. Step 6 — Do the EBITDA variant, which is what most screens print: add depreciation 4,902 back to 37,378 and you get 42,280, which is 42,280 ÷ 1,78,650 = 23.7%. The gap between 20.9% and 23.7% is depreciation, and it is the single biggest reason two websites can disagree about the same company's margin by three points. Step 7 — Do FY25 on exactly the same lines: (1,62,990 − (1,28,982 − 416)) = 34,424, and 34,424 ÷ 1,62,990 = 21.12%. The margin has fallen 0.2 percentage points. Step 8 — Attribute the fall, which is the part that teaches: revenue grew 9.61% while operating profit grew 8.58%, and the whole difference is in two cost lines. Employee benefit expenses rose 10.6% — 95,094 against 85,950 — taking wage cost from 52.7% of revenue to 53.2%, and cost of technical sub-contractors rose 19.2% to 15,421. Everything else was flat or better: cost of software packages fell 1.2%, communication fell 2.7%, and depreciation grew only 1.9%. Step 9 — Split the rupee of revenue: 53.2 paise to employees, 8.6 paise to sub-contractors, 8.8 paise to software, 2.7 paise to depreciation, 5.7 paise to everything else, which leaves 20.9 paise of operating profit and 2.4 paise of treasury income, or 23.3 paise before interest and tax. Step 10 — Read it against the exceptional item honestly: Infosys' own ratio analysis reports the margin as 20.3% on the IFRS statements and 21.0% adjusted for the Labour Codes, so the 20.9% here sits between the two and differs from the reported IFRS figure by 0.6 points for a presentation reason named in the cross-check below.",
+    result: "20.9% for FY26 against 21.1% for FY25 — Infosys kept 20.9 paise of operating profit on every rupee of the Rs 1,78,650 crore it billed, down from 21.1 paise on Rs 1,62,990 crore a year earlier. On the EBITDA basis the margin is 23.7%, and on the EBIT-including-other-income basis it is 23.3%. After the Rs 1,289 crore Labour Codes charge it is 20.2%.",
+    meaning: "A 20.9% operating margin on Rs 1.78 lakh crore of revenue is Rs 37,378 crore of operating profit, and the number to hold on to is not the level but the direction: revenue grew 9.6% and operating profit grew 8.6%, so growth is now costing a little margin. That is not a warning sign on its own — Infosys has held a 20-21% margin for four years through a pandemic, a wage cycle and an AI transition — but the mechanism is worth understanding, because it is the same in every services business. The company hired and raised pay ahead of the revenue: employee costs rose 10.6% against revenue growth of 9.6%, and sub-contractor costs rose 19.2%, which is what you pay when you buy capacity instead of building it. If the revenue catches up next year, the margin recovers without anything being done; if it does not, the margin is the thing that gives. The other half of the reading is the cash. Infosys earned Rs 4,322 crore of other income, 2.4% of revenue, which is treasury yield on a cash pile rather than a return on software — and because it is inside profit before tax but outside this margin, the 20.9% is the honest measure of the business and the 23.3% is the measure of the company. The number that would change the story is not a single quarter's margin but the rupee: with 97% of revenue billed abroad, every 1% of rupee depreciation adds roughly Rs 1,700 crore to revenue that falls almost entirely to operating profit, which is about 0.9 percentage points of margin — four years of the drift seen this year, in one currency move.",
+    crossCheck: "The inputs reconcile exactly and the conventions do not, which is the point of this page. On the same Ind AS statements: revenue Rs 1,78,650 crore, total expenses Rs 1,41,688 crore and other income Rs 4,322 crore produce operating profit of Rs 37,378 crore and a margin of 20.9%, and the FY25 arithmetic — Rs 34,424 crore over Rs 1,62,990 crore — reproduces the IFRS operating profit of Rs 34,424 crore to the rupee, which is the proof that the method is right. Three published numbers sit around it. Screener.in's consolidated profit and loss prints FY26 sales of Rs 1,78,650 crore, expenses of Rs 1,36,370 crore, operating profit of Rs 42,280 crore and OPM of 24%: that is EBITDA, because Screener's expenses exclude both depreciation of Rs 4,902 crore and finance cost of Rs 416 crore, and 1,41,688 − 4,902 − 416 = 1,36,370 exactly. Infosys' own ratio analysis, published with the FY26 results, reports operating profit / revenue of 20.3% for FY26 against 21.1% for FY25 on the IFRS statements, and 21.0% adjusted for the Labour Codes. Trendlyne's Q4FY26 review quotes the company's full-year adjusted margin at 21%. So the range across four credible sources is 20.2% to 24.0%, and every point of it is a definition, not an error: EBITDA 23.7% (24% on Screener), EBIT including other income 23.3%, EBIT excluding other income 20.9% (this page), after the Labour Codes charge 20.2%, IFRS reported 20.3%, IFRS adjusted 21.0%. The residual 0.6-point gap between this page's 20.9% and the company's IFRS 20.3% is a presentation difference between the Ind AS expense total of Rs 1,41,688 crore and the IFRS cost lines, which sum to Rs 1,42,396 crore — Rs 1,124 crore of the same costs classified on different lines, not Rs 1,124 crore of extra cost. When a screen and an annual report disagree on a margin, the first question is always which of these six numbers you are looking at.",
+    source: "Infosys Integrated Annual Report 2025-26: Consolidated Statement of Profit and Loss, printed p. 318 (PDF p. 288), for revenue from operations of Rs 1,78,650 crore (prior year Rs 1,62,990 crore), other income, net of Rs 4,322 crore (Rs 3,600 crore), employee benefit expenses of Rs 95,094 crore (Rs 85,950 crore), cost of technical sub-contractors of Rs 15,421 crore, cost of software packages and others of Rs 15,722 crore, depreciation and amortization of Rs 4,902 crore, finance cost of Rs 416 crore, other expenses of Rs 5,343 crore, total expenses of Rs 1,41,688 crore (Rs 1,28,982 crore), profit before exceptional items and tax of Rs 41,284 crore (Rs 37,608 crore), the exceptional item for the impact of the Labour Codes of Rs 1,289 crore, and profit before tax of Rs 39,995 crore. The IFRS comparison figures — operating profit of Rs 36,254 crore and Rs 34,424 crore, operating margin of 20.3% and 21.1%, and the adjusted margin of 21.0% — are the company's own ratio analysis published with the FY26 results and reproduced in the annual report's business highlights. Screener.in's consolidated profit and loss for Infosys supplied the EBITDA-basis comparison of Rs 42,280 crore and 24%."
   }
 
 };
