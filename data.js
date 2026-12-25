@@ -4,7 +4,7 @@ const dailyWrapData = {
     edition: "Market Close — India",
     tagline: "The day on Dalal Street, in one scroll"
   },
-  updatedLabel: "Updated: Thursday, 24 December 2026, 5:30 PM IST — Market Close",
+  updatedLabel: "Updated: Friday, 25 December 2026, 5:30 PM IST — Markets closed today - Christmas",
   asOfLabel: "Closing levels are as of the 24 December 2026 close (3:30 PM IST), the fourth and final session of the week — NSE and BSE are closed on Friday 25 December for Christmas and reopen on Monday 28 December. Every week change on this page is measured from the Friday 18 December 2026 close, the last close of the previous week, so the five spark values are the closes of 18, 21, 22, 23 and 24 December 2026. Stock moves in the movers block are the same one-session, close-to-close move, adjusted for splits and bonuses and excluding dividends",
   returnsBasis: "1Y returns are absolute; 3Y and 5Y are annualised (CAGR), point-to-point from the closes nearest 6 November 2025, 6 November 2023 and 5 November 2021, measured to the 6 November 2026 close and carried forward unchanged from the last Saturday edition — they are not recomputed for a single session's close. USD/INR returns are the dollar's return against the rupee — a positive number means the rupee weakened.",
 
@@ -280,131 +280,126 @@ const dailyWrapData = {
 
   reads: [
     {
-      title: "Taking Stock: No Santa rally on D-St; Sensex plunges 786 pts, Nifty below 25,300",
-      source: "moneycontrol",
-      url: "https://www.moneycontrol.com/news/business/stocks/taking-stock-no-santa-rally-on-d-st-sensex-plunges-786-pts-nifty-below-25-300-14110859.html"
+      title: "Markets Next Week: Budget expectations, global cues and FII flows among key triggers for D-Street",
+      source: "Business Today",
+      url: "https://www.businesstoday.in/markets/stocks/story/markets-next-week-budget-expectations-global-cues-and-fii-flows-among-key-triggers-for-d-street-575646-2026-12-24"
     },
     {
-      title: "Nifty, Sensex fall 1% as selling hits IT, FMCG before Christmas",
-      source: "The Hindu BusinessLine",
-      url: "https://www.thehindubusinessline.com/markets/nifty-sensex-fall-1-as-selling-hits-it-fmcg-before-christmas/article71852498.ece"
-    },
-    {
-      title: "Stock Market Close: Sensex tanks 786 pts, Nifty at 25,280; IT, FMCG indices slump 2% each",
-      source: "Business Standard",
-      url: "https://www.business-standard.com/markets/news/stock-market-live-december-24-nse-bse-sensex-today-nifty50-gift-nifty-carlsberg-india-ipo-listing-today-126122400079_1.html"
-    },
-    {
-      title: "Closing Bell: Sensex, Nifty fall sharply ahead of Christmas break; What triggered selling in stock market?",
-      source: "Zee Business",
-      url: "https://www.zeebiz.com/market-news/news-closing-bell-sensex-nifty-fall-sharply-ahead-of-christmas-break-what-triggered-selling-in-stock-market-407645"
-    },
-    {
-      title: "Sensex, Nifty end with sharp decline; IT index emerges as top laggard",
+      title: "Week ahead: IIP data, IPO activity and derivatives expiry in focus",
       source: "Capital Market",
-      url: "https://www.capitalmarket.com/markets/news/live-news/sensex-nifty-end-with-sharp-decline;-it-index-emerges-as-top-laggard/1755679"
+      url: "https://www.capitalmarket.com/markets/news/week-ahead-news/week-ahead-iip-data-ipo-activity-and-derivatives-expiry-in-focus/1755683"
+    },
+    {
+      title: "Stock market holiday today: NSE, BSE to remain shut for Christmas",
+      source: "moneycontrol",
+      url: "https://www.moneycontrol.com/news/business/stocks/stock-market-holiday-today-nse-bse-to-remain-shut-for-christmas-14110979.html"
+    },
+    {
+      title: "Christmas holiday: Stock, currency, commodity markets closed today; trading to resume on Dec 28",
+      source: "CNBC TV18",
+      url: "https://www.cnbctv18.com/market/christmas-holiday-stock-currency-commodity-markets-closed-trading-now-dec-28-20060603.htm"
+    },
+    {
+      title: "Indian Stock Market Prediction For Next Week: Nifty and Bank Nifty (28 December - 1 January 2027)",
+      source: "Choice",
+      url: "https://choiceindia.com/news/indian-stock-market-prediction-for-next-week"
     }
   ],
 
   ratio: {
-    name: "Interest Coverage Ratio",
-    category: "Coverage",
+    name: "Dividend Payout Ratio",
+    category: "Shareholder Returns",
     company: "Infosys Ltd",
-    companyNote: "The same company as every previous edition of this page, and the most interesting possible case for a coverage ratio precisely because there is nothing to cover. Infosys carries no borrowings at all: its entire Rs 9,176 crore of debt is lease liabilities under Ind AS 116, and Rs 359 crore of the Rs 416 crore finance cost in FY26 is lease interest. So an interest coverage ratio of 97.1 times is not a measure of safety in the usual sense — it is a measure of how small the fixed charge is, and of how little of the profit and loss account sits below the operating line. This edition works out FY26 against FY25 and shows why the answer is 97.1 rather than the 100.2 a reader might compute from the same page, and why two data providers print 89.9 instead.",
-    period: "Every figure is from Infosys' Integrated Annual Report 2025-26 (FY26), the audited consolidated financial statements prepared under Indian Accounting Standards (Ind AS), in rupees crore, for the year ended 31 March 2026, with the prior-year column from the same statement. The report's printed page numbers run 30 ahead of the PDF page number — printed p. 318 is PDF p. 288 — so in the PDF every page cited below is 30 lower than the printed page. Same company as every previous edition, a new ratio: this is the thirteenth in the series on Infosys, and the first that measures coverage rather than liquidity. The Consolidated Statement of Profit and Loss is printed p. 318 (PDF p. 288) and its continuation, which carries earnings per share, is printed p. 319 (PDF p. 289); the company's own key-ratio table is printed p. 112 (PDF p. 82).",
+    companyNote: "The same company as every previous edition of this page, and a useful case for a payout ratio because Infosys pays out on a definition of its own. The dividend payout ratio asks how much of profit leaves the company as dividend. For Infosys in FY26 the answer depends on what you put in the denominator: against basic EPS of Rs 71.58 it is 67.1%; against the cash that actually left as dividend, Rs 19,651 crore, it is 66.7% of the Rs 29,474 crore of net profit; and against the number the company itself prints, dividends plus the Rs 18,000 crore buyback measured against free cash flow, it is 113.9%. This edition works the first of those out from the FY26 statements, shows why the other two differ, and checks the answer against Screener.in.",
+    period: "Every figure is from Infosys' Integrated Annual Report 2025-26 (FY26), the audited consolidated financial statements prepared under Indian Accounting Standards (Ind AS), in rupees crore, for the year ended 31 March 2026, with the prior-year column from the same statement. The report's printed page numbers run 30 ahead of the PDF page number — printed p. 318 is PDF p. 288 — so in the PDF every page cited below is 30 lower than the printed page, except the front-matter spreads, where two printed pages share one PDF page (printed p. 30–31 is PDF p. 17). Same company as every previous edition, a new ratio: this is the fourteenth in the series on Infosys, and the first that measures what the company gives back rather than what it earns. The dividend is set out in the Board's Report, 'Buyback and dividend', printed p. 69 (PDF p. 39); the earnings per share in the Consolidated Statement of Profit and Loss (contd.), printed p. 319 (PDF p. 289), and again in the key financial ratios table, printed p. 112 (PDF p. 82).",
     report: {
       label: "Download the Infosys Integrated Annual Report 2025-26 (PDF) and follow along",
       url: "https://www.infosys.com/investors/reports-filings/annual-report/annual/documents/infosys-ar-26.pdf"
     },
-    formula: "Interest coverage = earnings before interest and tax ÷ finance cost = (profit before tax + finance cost) ÷ finance cost, expressed as a multiple. FY26: (Rs 39,995 crore + Rs 416 crore) ÷ Rs 416 crore = Rs 40,411 ÷ Rs 416 = 97.14, so 97.1 times. The result answers the shortest question a lender asks: how many times over does the profit earned before interest cover the interest bill? 97.1 means the company earns about 97 rupees of operating profit for every rupee of interest it owes; anything below 1.5 is a company living on its lenders' patience.",
-    formulaNote: "Three conventions move this number, and all three are visible on the same page. (1) Which earnings. The P&L prints 'profit before exceptional item and tax' of Rs 41,284 crore, then an exceptional item of Rs 1,289 crore for the Labour Codes notified on 21 November 2025, then profit before tax of Rs 39,995 crore. Add finance cost back to the second of those and you get 97.1 — the figure the company itself prints on p. 112. Add it back to the first and you get 100.2. The difference is entirely the one-off gratuity and leave provision, and this page uses the company's convention. (2) Whether other income belongs in EBIT. Rs 4,322 crore of other income — mostly interest and dividend on the Rs 43,075 crore of cash and investments — sits inside profit before tax. Strip it out to get a pure operating EBIT of Rs 37,378 crore and the ratio falls to 89.9 times. Both are right; they answer different questions. (3) What counts as interest. Finance cost of Rs 416 crore is almost entirely lease interest (Rs 359 crore accrued on lease liabilities); there is no borrowing cost at all. A screen that uses a narrower definition of interest gets a different denominator and a different answer.",
+    formula: "Dividend payout ratio = dividend per share ÷ earnings per share, expressed as a percentage. FY26: Rs 48.00 ÷ Rs 71.58 = 0.6706, so 67.1%. The ratio says what share of the profit the board chose to hand back in cash this year rather than keep in the business: 67.1% means about two rupees of every three earned per share went out as dividend and 32.9% stayed in the company. The same ratio in cash: total dividend of Rs 19,651 crore ÷ net profit of Rs 29,474 crore = 66.7%.",
+    formulaNote: "Four conventions move this number, and all four are visible in the same report. (1) Which earnings. The P&L prints basic EPS of Rs 71.58 and diluted EPS of Rs 71.46 for FY26 (p. 319); dividing Rs 48.00 by the diluted figure gives 67.2% instead of 67.1%. This page uses basic EPS, the number the company prints in its key financial ratios table on p. 112. (2) Which dividend. The Rs 48.00 is the dividend for fiscal 2026 as the Board's Report counts it: an interim dividend of Rs 23.00 declared on 16 October 2025 and paid on 7 November 2025, plus a final dividend of Rs 25.00 recommended by the Board on 23 April 2026 and paid on 25 June 2026 after shareholder approval (p. 69). A shareholder who owned the share on 31 March 2026 had received Rs 23.00 in cash and had a Rs 25.00 receivable; the report still counts the full Rs 48.00 against FY26. (3) Which profit. Net profit for FY26 is Rs 29,474 crore, of which Rs 29,440 crore is attributable to the owners of the Company and Rs 34 crore to non-controlling interests (p. 319). (4) What the company itself publishes. The payout ratio printed on p. 69 is 113.9%, and it is not a payout ratio in the usual sense: it divides dividends plus the Rs 18,000 crore buyback by free cash flow, not by profit, under a Capital Allocation Policy that targets about 85% of free cash flow cumulatively over five years. Three denominators, three answers: 67.1% of earnings, 66.7% of net profit in cash, 113.9% of free cash flow including the buyback.",
     inputsLabel: "The numbers we need, straight from the report",
     inputs: [
       {
-        label: "Finance cost, FY26 — the denominator",
-        value: "Rs 416 crore",
-        page: "p. 318 (PDF p. 288) — Consolidated Statement of Profit and Loss, expenses, finance cost line"
+        label: "Dividend per share, FY26 — the numerator",
+        value: "Rs 48.00 (interim Rs 23.00 + final Rs 25.00)",
+        page: "p. 69 (PDF p. 39) — Board's Report, 'Buyback and dividend' table, total dividend line"
       },
       {
-        label: "Finance cost, FY25 — the prior-year denominator",
-        value: "Rs 416 crore",
-        page: "p. 318 (PDF p. 288) — Consolidated Statement of Profit and Loss, prior-year column, finance cost line"
+        label: "Dividend per share, FY25 — the prior-year numerator",
+        value: "Rs 43.00 (interim Rs 21.00 + final Rs 22.00)",
+        page: "p. 69 (PDF p. 39) — Board's Report, 'Buyback and dividend' table, total dividend line, prior-year column"
       },
       {
-        label: "Profit before tax, FY26 — the starting point for the numerator",
-        value: "Rs 39,995 crore",
-        page: "p. 318 (PDF p. 288) — Consolidated Statement of Profit and Loss, profit before tax line"
+        label: "Basic earnings per share, FY26 — the denominator",
+        value: "Rs 71.58",
+        page: "p. 319 (PDF p. 289) — Consolidated Statement of Profit and Loss (contd.), earnings per equity share; the same figure on p. 112 (PDF p. 82), key financial ratios table"
       },
       {
-        label: "Profit before tax, FY25 — the prior-year numerator base",
-        value: "Rs 37,608 crore",
-        page: "p. 318 (PDF p. 288) — Consolidated Statement of Profit and Loss, prior-year column, profit before tax line"
+        label: "Basic earnings per share, FY25 — the prior-year denominator",
+        value: "Rs 64.50",
+        page: "p. 319 (PDF p. 289) — Consolidated Statement of Profit and Loss (contd.), earnings per equity share; the same figure on p. 112 (PDF p. 82)"
       },
       {
-        label: "Profit before exceptional item and tax, FY26 — the line above the Labour Codes charge",
-        value: "Rs 41,284 crore",
-        page: "p. 318 (PDF p. 288) — Consolidated Statement of Profit and Loss, profit before exceptional item and tax line"
+        label: "Diluted earnings per share, FY26 — for the convention check",
+        value: "Rs 71.46 (FY25: Rs 64.34)",
+        page: "p. 319 (PDF p. 289) — Consolidated Statement of Profit and Loss (contd.), diluted earnings per equity share"
       },
       {
-        label: "Exceptional item — impact of Labour Codes, FY26",
-        value: "Rs 1,289 crore",
-        page: "p. 318 (PDF p. 288) — Consolidated Statement of Profit and Loss, exceptional item, note 2.20.1"
+        label: "Profit for the year, FY26 — for the cash-basis payout",
+        value: "Rs 29,474 crore (FY25: Rs 26,750 crore)",
+        page: "p. 318 (PDF p. 288) — Consolidated Statement of Profit and Loss, profit for the year line"
       },
       {
-        label: "Revenue from operations, FY26 — used for the interest-to-revenue check",
-        value: "Rs 1,78,650 crore",
-        page: "p. 318 (PDF p. 288) — Consolidated Statement of Profit and Loss, revenue from operations line"
+        label: "Profit attributable to owners of the Company, FY26",
+        value: "Rs 29,440 crore (FY25: Rs 26,713 crore)",
+        page: "p. 319 (PDF p. 289) — Consolidated Statement of Profit and Loss (contd.), profit attributable to owners of the Company"
       },
       {
-        label: "Total expenses, FY26 — includes finance cost",
-        value: "Rs 1,41,688 crore",
-        page: "p. 318 (PDF p. 288) — Consolidated Statement of Profit and Loss, total expenses subtotal"
+        label: "Total dividend outgo, FY26 — cash basis",
+        value: "Rs 19,651 crore (interim Rs 9,534 crore + final Rs 10,117 crore)",
+        page: "p. 69 (PDF p. 39) — Board's Report, 'Buyback and dividend' table, dividend payout columns"
       },
       {
-        label: "Other income, net, FY26 — the line that separates 97.1 times from 89.9 times",
-        value: "Rs 4,322 crore",
-        page: "p. 318 (PDF p. 288) — Consolidated Statement of Profit and Loss, other income, net line"
+        label: "Total dividend outgo, FY25 — cash basis",
+        value: "Rs 17,814 crore (interim Rs 8,698 crore + final Rs 9,116 crore)",
+        page: "p. 69 (PDF p. 39) — Board's Report, 'Buyback and dividend' table, dividend payout columns, prior-year column"
       },
       {
-        label: "Depreciation and amortisation, FY26 — for the EBITDA version of the same ratio",
-        value: "Rs 4,902 crore",
-        page: "p. 318 (PDF p. 288) — Consolidated Statement of Profit and Loss, depreciation and amortization expenses line"
+        label: "Buyback completed during FY26",
+        value: "Rs 18,000 crore at Rs 1,800 per share (10,00,00,000 shares, extinguished 4 December 2025)",
+        page: "p. 69 (PDF p. 39) — Board's Report, 'Buyback and dividend' table, buyback line (excludes Rs 58 crore of transaction cost)"
       },
       {
-        label: "Interest coverage ratio as the company prints it, consolidated, FY26",
-        value: "97.1 times",
-        page: "p. 112 (PDF p. 82) — key financial ratios table, consolidated column; footnote (4) says 'Primarily lease interest'"
+        label: "Payout ratio the company prints for FY26 — on free cash flow, including the buyback",
+        value: "113.9%",
+        page: "p. 69 (PDF p. 39) — Board's Report, 'Buyback and dividend' table, with the footnote that the payout ratio is computed as a percentage of free cash flow prepared under IFRS"
       },
       {
-        label: "Interest coverage ratio as the company prints it, consolidated, FY25",
-        value: "91.4 times",
-        page: "p. 112 (PDF p. 82) — key financial ratios table, prior-year consolidated column"
+        label: "Payout ratio the company prints for FY25",
+        value: "51.6%",
+        page: "p. 69 (PDF p. 39) — Board's Report, 'Buyback and dividend' table, prior-year column"
       },
       {
-        label: "Interest coverage ratio as the company prints it, standalone, FY26 — for the contrast",
-        value: "188.2 times",
-        page: "p. 112 (PDF p. 82) — key financial ratios table, standalone column"
+        label: "Free cash flow, FY26 — the denominator of the company's own payout",
+        value: "Rs 33,097 crore",
+        page: "printed p. 30–31 (PDF p. 17) — Business highlights spread, free cashflow block, with footnote (2) defining free cash flow as net cash from operating activities less capital expenditure"
       },
       {
-        label: "Finance cost accrued on lease liabilities, FY26 — the interest that actually makes up the denominator",
-        value: "Rs 359 crore",
-        page: "p. 369 (PDF p. 339) — note 2.21 Leases, movement in lease liabilities, finance cost accrued during the period"
+        label: "Weighted average equity shares used for basic EPS, FY26",
+        value: "411,28,14,745 shares (FY25: 414,16,11,738)",
+        page: "p. 319 (PDF p. 289) — Consolidated Statement of Profit and Loss (contd.), weighted average equity shares"
       },
       {
-        label: "Total lease liabilities, FY26 — current Rs 3,160 crore plus non-current Rs 6,016 crore",
-        value: "Rs 9,176 crore",
-        page: "p. 317 (PDF p. 287) — Consolidated Balance Sheet (contd.), lease liabilities lines; p. 369 (PDF p. 339) prints the same total of 9,176"
-      },
-      {
-        label: "Total equity, FY26 — to express the debt as a multiple of equity",
-        value: "Rs 93,297 crore",
-        page: "p. 317 (PDF p. 287) — Consolidated Balance Sheet (contd.), total equity"
+        label: "Equity shares outstanding at 31 March 2026",
+        value: "404,69,40,812 shares, net of 86,50,911 treasury shares",
+        page: "p. 317 (PDF p. 287) — Consolidated Balance Sheet (contd.), equity share capital line and its share-count note"
       }
     ],
-    working: "Step 1 — Build the numerator. The P&L prints profit before tax of Rs 39,995 crore after the Rs 1,289 crore Labour Codes charge (p. 318). Add back the finance cost of Rs 416 crore, which was charged inside total expenses of Rs 1,41,688 crore: 39,995 + 416 = Rs 40,411 crore. Step 2 — Divide by the denominator. 40,411 ÷ 416 = 97.142, so 97.1 times. Step 3 — Check it against the company's own number. The key-ratio table on p. 112 prints consolidated interest coverage of 97.1 times for FY26, so the arithmetic above is the company's method, not an approximation of it. Step 4 — Do FY25 the same way: 37,608 + 416 = 38,024, and 38,024 ÷ 416 = 91.404, so 91.4 times — which is exactly the 91.4 the same table prints for FY25 (p. 112). The year-on-year move is 5.74 times, or 6.3% higher. Step 5 — Do the version without the exceptional item: 41,284 + 416 = 41,700, and 41,700 ÷ 416 = 100.24, so 100.2 times. That is what the ratio would have been without the one-off gratuity and leave provision of Rs 1,289 crore; the gap between 100.2 and 97.1 is that charge, and nothing else. Step 6 — Do the pure operating version. Revenue of Rs 1,78,650 crore less total expenses of Rs 1,41,688 crore, adding finance cost back to expenses because it is the line we are covering: 1,78,650 − 1,41,688 + 416 = Rs 37,378 crore, and 37,378 ÷ 416 = 89.85, so 89.9 times. This strips out other income of Rs 4,322 crore (p. 318) and answers the narrower question: does the operating business alone cover interest? Step 7 — Do the EBITDA version. Add depreciation and amortisation of Rs 4,902 crore (p. 318) to the EBIT of Rs 40,411 crore: 45,313 ÷ 416 = 108.9 times. Step 8 — Look at what the denominator actually is. Finance cost of Rs 416 crore is 0.23% of revenue of Rs 1,78,650 crore. Rs 359 crore of it is interest accrued on lease liabilities during the year (p. 369), which is 86.3% of the total; the rest is other finance cost. Total lease liabilities are Rs 9,176 crore (p. 317, and the same total on p. 369), which is 9.8% of total equity of Rs 93,297 crore (p. 317) — the 0.1 times debt-to-equity the company prints on p. 112, with footnote (3) stating that debt represents only lease liabilities. Step 9 — Note the standalone contrast: on the standalone statements the same ratio is 188.2 times for FY26 against 161.4 for FY25 (p. 112), because the standalone entity carries even less lease interest; the consolidated number is the one this page publishes.",
-    result: "97.1 times for FY26 against 91.4 times for FY25 — Infosys earned about Rs 97 of profit before interest and tax for every rupee of finance cost in FY26, up from Rs 91.4 a year earlier. In rupees that is Rs 40,411 crore of EBIT against Rs 416 crore of finance cost, of which Rs 359 crore is lease interest. The ratio rose 6.3% not because debt fell — lease liabilities rose from Rs 8,227 crore to Rs 9,176 crore — but because EBIT grew 6.3% while finance cost stayed at exactly Rs 416 crore, unchanged from FY25.",
-    meaning: "A coverage ratio is usually read as a safety margin, and for Infosys that reading is almost empty: the company has no borrowings, so the only fixed charge in the profit and loss account is rent, capitalised as a lease liability and unwound through interest. What the number does say is structural. A services business earns its revenue from people and collects it in cash; it does not need a factory or a bond, so the whole Rs 1,78,650 crore of revenue and Rs 40,411 crore of pre-interest profit sit above a Rs 416 crore charge that is 0.23% of revenue. The useful comparison is not the level of 97.1 but its direction and its composition. Direction: FY24 was 77.6, FY25 91.4, FY26 97.1 — the ratio has risen for two years on rising EBIT with a flat denominator, which is what a debt-free compounder's coverage line should look like. Composition: 86% of the charge is lease interest, so the ratio tracks the property market and the dollar-rupee rate rather than a lender's base rate — lease liabilities were translated at a weaker rupee this year, which is why they rose to Rs 9,176 crore even though lease payments of Rs 2,824 crore were made during the year. And the one caveat worth keeping: because the denominator is so small, this ratio is a poor early-warning indicator here. A company with Rs 10,000 crore of interest and a 5 times cover can be told from a 4 times cover in a quarter; a company at 97 times cannot be told from one at 91 times, because the swing is a rounding error on the interest line. For a debt-free company, watch the EBIT line and the receivables, not the coverage.",
-    crossCheck: "The result reconciles twice, to the rupee. First, internally: the numerator of Rs 40,411 crore builds exactly from two lines printed on p. 318 (profit before tax 39,995 and finance cost 416), and the ratio of 97.142 rounds to the 97.1 times the company itself prints for consolidated FY26 on p. 112; the same two-step on the prior year gives 91.404, which is the 91.4 printed on the same page. Second, against independent screens: smart-investing.in prints consolidated interest cover of 97.14 for Mar 2026 and 91.40 for Mar 2025, and stockkyc.com prints 97.14x and 91.40x for the same two years, with 77.57x for FY24, 118.33x for FY23 and 151.55x for FY22 — both computed the way this page computes it, from profit before tax plus finance cost. Third, against the raw line: Screener.in's consolidated profit and loss prints an Interest line of Rs 416 crore for Mar 2026 and Rs 416 crore for Mar 2025, which is the same denominator to the rupee. Two honest gaps to name. (1) Screener.in does not publish an interest coverage ratio as a row at all — it prints the interest line and leaves the multiple to the reader — and Trendlyne's ratio page did not return a readable table when checked for this edition, so neither is relied on for the multiple. (2) Two well-known screens print a different number for the same year, and the difference is the convention in Step 6: Craytheon and mool.ai both print 89.9x for FY26, which is operating profit excluding other income divided by finance cost (37,378 ÷ 416 = 89.85); Axis Securities' Q4FY26 result update prints 101.6x, which is the EBIT-before-exceptional-item version. Neither is wrong; they are three answers to three slightly different questions, and the 97.1 published here is the one the company prints on p. 112. Convention gaps: excluding the Labour Codes charge gives 100.2x; excluding other income gives 89.9x; adding back depreciation gives an EBITDA cover of 108.9x; and on the standalone statements the ratio is 188.2x, because the standalone entity carries less lease interest than the consolidated group.",
-    source: "Infosys Integrated Annual Report 2025-26: Consolidated Statement of Profit and Loss, printed p. 318 (PDF p. 288), for revenue from operations of Rs 1,78,650 crore, other income of Rs 4,322 crore, depreciation and amortization of Rs 4,902 crore, finance cost of Rs 416 crore (prior year Rs 416 crore), total expenses of Rs 1,41,688 crore, profit before exceptional item and tax of Rs 41,284 crore, the exceptional item of Rs 1,289 crore for the Labour Codes (note 2.20.1) and profit before tax of Rs 39,995 crore (prior year Rs 37,608 crore); the key financial ratios table, printed p. 112 (PDF p. 82), for the company's own consolidated interest coverage of 97.1 times for FY26 and 91.4 times for FY25, the standalone 188.2 times and 161.4 times, and footnote (4) 'Primarily lease interest'; Consolidated Balance Sheet (contd.), printed p. 317 (PDF p. 287), for current lease liabilities of Rs 3,160 crore, non-current lease liabilities of Rs 6,016 crore and total equity of Rs 93,297 crore; and note 2.21 Leases, printed p. 369 (PDF p. 339), for finance cost accrued on lease liabilities of Rs 359 crore and total lease liabilities of Rs 9,176 crore. Cross-checked against smart-investing.in and stockkyc.com, which both print 97.14 for Mar 2026 and 91.40 for Mar 2025, against Screener.in's consolidated Interest line of Rs 416 crore for both years, and against Craytheon and mool.ai at 89.9x and Axis Securities at 101.6x, with the convention gap named above. In the PDF the pages cited are PDF p. 288, 82, 287 and 339, thirty pages below the printed numbers."
+    working: "Step 1 — Build the numerator. The Board's Report sets the dividend for fiscal 2026 at Rs 23.00 interim plus Rs 25.00 final = Rs 48.00 per share, against Rs 21.00 plus Rs 22.00 = Rs 43.00 for fiscal 2025 (p. 69). Step 2 — Take the denominator. The Consolidated Statement of Profit and Loss prints basic EPS of Rs 71.58 for FY26 and Rs 64.50 for FY25 (p. 319), and the key financial ratios table repeats both (p. 112). Step 3 — Divide. 48.00 ÷ 71.58 = 0.670578, so 67.06%, rounded to 67.1%. Prior year: 43.00 ÷ 64.50 = 0.666667, so 66.67%, rounded to 66.7%. The year-on-year change is +0.39 percentage points, from 66.7% to 67.1%. Step 4 — Check the per-share figure against the rupees. 48.00 × 411.28 crore weighted-average shares = Rs 19,741 crore, against the Rs 19,651 crore of dividend the Board's Report actually shows (p. 69); the gap is because the interim was paid on the larger pre-buyback share count and the final on the smaller post-buyback one, 10,00,00,000 shares having been extinguished on 4 December 2025 (p. 69). Rs 19,651 crore ÷ 411.28 crore shares = Rs 47.78 per share. Step 5 — Do the ratio in cash. Total dividend of Rs 19,651 crore ÷ net profit of Rs 29,474 crore (p. 318) = 66.67%. Prior year: Rs 17,814 crore ÷ Rs 26,750 crore = 66.59%. Both round to 66.7%, within a tenth of the per-share answer in Step 3, which is the cross-check that the two routes agree. On profit attributable to owners instead (Rs 29,440 crore, p. 319): 19,651 ÷ 29,440 = 66.75%. Step 6 — Do the diluted version. 48.00 ÷ 71.46 = 67.17%, and 43.00 ÷ 64.34 = 66.83%; the convention changes the answer by about 0.1 percentage point and does not change the direction. Step 7 — Reproduce the company's own number. Dividends of Rs 19,651 crore plus the Rs 18,000 crore buyback = Rs 37,651 crore, divided by free cash flow of Rs 33,097 crore (printed p. 30–31) = 113.76%, which is the 113.9% the Board's Report prints (p. 69) to its own rounding. Note what that number is and is not: it is cash returned — including a one-off buyback — measured against free cash flow, not profit, and the footnote on p. 69 says so. On dividends alone, Rs 19,651 crore is 59.4% of FY26 free cash flow. Step 8 — Work out what stayed in the business. 100% − 67.1% = 32.9% of earnings retained; in rupees, Rs 29,474 crore − Rs 19,651 crore = Rs 9,823 crore of FY26 profit was not paid out as dividend. Step 9 — Add the buyback back for the full shareholder-return picture: (19,651 + 18,000) ÷ 29,474 = 127.7% of FY26 net profit returned in the year, which is why the FY26 balance sheet shows equity down to Rs 93,297 crore from Rs 96,203 crore (p. 317) even though profit rose 10.2%. Step 10 — Check the policy the payout sits inside: the company targets about 85% of free cash flow cumulatively over five years through dividends and/or buyback (p. 69, footnote 2), and reports 82.1% of the cumulative free cash flow of FY25 and FY26 returned so far.",
+    result: "67.1% for FY26 against 66.7% for FY25 — Infosys paid out Rs 48.00 per share out of basic earnings of Rs 71.58 in FY26, up from Rs 43.00 out of Rs 64.50 a year earlier. Dividend per share rose 11.6% and basic EPS rose 11.0%, so the payout crept up just 0.4 percentage points. In cash: Rs 19,651 crore of dividend against Rs 29,474 crore of net profit, also 66.7%. Add the Rs 18,000 crore buyback completed in December 2025 and the company returned Rs 37,651 crore, or 127.7% of FY26 net profit. On the company's own definition — dividends plus buyback over free cash flow — the payout is 113.9%, against 51.6% in FY25.",
+    meaning: "A payout ratio is a statement about capital allocation, not about profitability, and Infosys is the cleanest large-cap example of one that has decided to give most of the cash away. Three things are worth reading into the 67.1%. First, stability: the ratio has sat in a narrow band for years — 67% in FY25, 67.1% in FY26 on the per-share measure — because the board has been raising the dividend roughly in line with earnings rather than letting the payout drift. Dividend per share grew 11.6% against EPS growth of 11.0%, which is the whole of the 0.4-point move. Second, the mix: the dividend is no longer the bigger half of the return. Rs 19,651 crore of dividend against a single Rs 18,000 crore buyback at Rs 1,800 a share in December 2025 makes the buyback almost as large as the year's dividend, and it is the buyback that takes the company's own payout measure to 113.9% of free cash flow. Third, the caveat: the denominator is an accounting profit that carried two one-offs in FY26 — the Rs 1,289 crore Labour Codes charge and the tax reversals that lifted basic EPS by Rs 2.81 while the Labour Codes cut it by Rs 2.36 (p. 112, footnote 6). Strip both out and the payout is a shade higher than 67.1%, which is the point of a payout ratio: it measures a decision the board makes each year, and the board here is guided by free cash flow and a five-year 85% commitment, not by the ratio itself. A company with no borrowings, a large cash balance and modest capital expenditure can afford a high payout; a capital-hungry business at the same 67% would be borrowing to pay it. What to watch is not the ratio but its funding: whether free cash flow keeps covering the dividend and the buyback without drawing on the balance sheet.",
+    crossCheck: "The result reconciles twice. First, internally: 48.00 ÷ 71.58 = 67.06% and the cash route gives 19,651 ÷ 29,474 = 66.67% — the two agree to within a rounding step, and both are built only from lines printed on p. 69, p. 318 and p. 319. Second, against independent screens: Screener.in's consolidated profit and loss prints a 'Dividend Payout %' row of 66% for Mar 2026 and 67% for Mar 2025 — the same neighbourhood, but the opposite direction to the 67.1% and 66.7% here, and the reason is the EPS it divides by. Screener prints EPS of Rs 72.59 for FY26 and Rs 64.32 for FY25 (net profit over its own share count) rather than the report's basic EPS of Rs 71.58 and Rs 64.50, so 48.00 ÷ 72.59 = 66.1% and 43.00 ÷ 64.32 = 66.9%; on the report's EPS the tiny year-on-year change flips from a fall to a rise. Screener's summary panel also says the company maintains a 'healthy dividend payout of 68.5%', which is a trailing-twelve-month figure, not FY26. Two more screens to name the convention gap: GuruFocus prints 0.65 for FY26 by dividing by an EPS without non-recurring items of 73.64, and Investing Data prints 64.4% for FY26 on a cash-dividend basis — neither is comparable with 67.1% without knowing the denominator. Simply Wall St prints a 65% earnings payout ratio. Trendlyne's page returned the upcoming Rs 25.00 dividend (record date 10 June 2026) but no payout row when checked for this edition, so it is not relied on. And the company's own 113.9% (p. 69) is not a payout on earnings at all: it is dividends plus the Rs 18,000 crore buyback over free cash flow, and comparing it with 67.1% would be comparing two different questions.",
+    source: "Infosys Integrated Annual Report 2025-26: Board's Report, 'Buyback and dividend' table, printed p. 69 (PDF p. 39), for dividend per share of Rs 48.00 (interim Rs 23.00, final Rs 25.00) for FY26 and Rs 43.00 (Rs 21.00, Rs 22.00) for FY25, dividend outgo of Rs 9,534 crore and Rs 10,117 crore for FY26 (Rs 8,698 crore and Rs 9,116 crore for FY25), the Rs 18,000 crore buyback at Rs 1,800 per share completed on 4 December 2025, and the company's printed payout ratio of 113.9% for FY26 and 51.6% for FY25 with the footnote that it is computed as a percentage of free cash flow and the Capital Allocation Policy note on 85% of free cash flow over five years; Consolidated Statement of Profit and Loss, printed p. 318 (PDF p. 288), for profit for the year of Rs 29,474 crore (FY25 Rs 26,750 crore); Consolidated Statement of Profit and Loss (contd.), printed p. 319 (PDF p. 289), for profit attributable to owners of Rs 29,440 crore (FY25 Rs 26,713 crore), non-controlling interests of Rs 34 crore, basic EPS of Rs 71.58 (FY25 Rs 64.50), diluted EPS of Rs 71.46 (FY25 Rs 64.34) and weighted average shares of 411,28,14,745; key financial ratios table, printed p. 112 (PDF p. 82), for basic EPS and footnote (6) on the Rs 2.81 and Rs 2.36 EPS effects of the tax orders and the Labour Codes; Consolidated Balance Sheet (contd.), printed p. 317 (PDF p. 287), for total equity of Rs 93,297 crore (FY25 Rs 96,203 crore) and 404,69,40,812 shares outstanding; and the Business highlights spread, printed p. 30–31 (PDF p. 17), for free cash flow of Rs 33,097 crore and its footnote definition. Cross-checked against Screener.in's consolidated profit and loss (Dividend Payout % of 66% for Mar 2026 and 67% for Mar 2025, EPS of Rs 72.59 and Rs 64.32), GuruFocus (0.65 on an EPS without non-recurring items of 73.64), Investing Data (64.4% for FY26), Simply Wall St (65% earnings payout) and Trendlyne (upcoming Rs 25.00 dividend only), with the convention gap named above. In the PDF the pages cited are PDF p. 39, 288, 289, 82, 287 and 17, thirty below the printed numbers except the front-matter spread."
   }
 };
