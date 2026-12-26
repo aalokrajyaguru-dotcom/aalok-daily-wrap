@@ -4,8 +4,8 @@ const dailyWrapData = {
     edition: "Market Close — India",
     tagline: "The day on Dalal Street, in one scroll"
   },
-  updatedLabel: "Updated: Friday, 25 December 2026, 5:30 PM IST — Markets closed today - Christmas",
-  asOfLabel: "Closing levels are as of the 24 December 2026 close (3:30 PM IST), the fourth and final session of the week — NSE and BSE are closed on Friday 25 December for Christmas and reopen on Monday 28 December. Every week change on this page is measured from the Friday 18 December 2026 close, the last close of the previous week, so the five spark values are the closes of 18, 21, 22, 23 and 24 December 2026. Stock moves in the movers block are the same one-session, close-to-close move, adjusted for splits and bonuses and excluding dividends",
+  updatedLabel: "Updated: Saturday, 26 December 2026, 5:30 PM IST — Weekly Wrap (markets closed for the weekend)",
+  asOfLabel: "This is the weekly edition. Closing levels are as of the 24 December 2026 close (3:30 PM IST), the fourth and final session of the week; NSE, BSE and MCX were closed on Friday 25 December for Christmas and reopen on Monday 28 December, and the exchanges are shut on Saturday 26 and Sunday 27 December. Every week change on this page is measured from the Friday 18 December 2026 close, the last close of the previous week, so it spans the four sessions of 21, 22, 23 and 24 December 2026, and the five spark values are the closes of 18, 21, 22, 23 and 24 December 2026. Stock moves in the movers block are the same four-session, close-to-close move, adjusted for splits and bonuses and excluding dividends",
   returnsBasis: "1Y returns are absolute; 3Y and 5Y are annualised (CAGR), point-to-point from the closes nearest 6 November 2025, 6 November 2023 and 5 November 2021, measured to the 6 November 2026 close and carried forward unchanged from the last Saturday edition — they are not recomputed for a single session's close. USD/INR returns are the dollar's return against the rupee — a positive number means the rupee weakened.",
 
   indices: [
@@ -17,7 +17,7 @@ const dailyWrapData = {
       weekChangePct: -1.74, // measured from the 18 December close of 25,728.55 — four sessions, Monday to Thursday
       spark: [25728.55, 25562.55, 25465.2, 25526.0, 25280.4], // the five most recent closes: 18, 21, 22, 23 and 24 Dec
       returns: { oneY: -1.88, threeY: 8.84, fiveY: 6.92 }, // 1Y absolute; 3Y and 5Y annualised, measured to the 6 Nov 2026 close
-      note: "25,280.40, down 245.60 points or 0.96% from Wednesday's 25,526.00 — a session that fell in the first minutes and never got back. It opened at 25,490.45, made its high of 25,496.25 early, slid to 25,253.00 and closed 27 points above the low. Breadth inside the index was 8 advances to 42 declines. The gainers were Adani Enterprises +1.19% at Rs 2,286.80, Grasim Industries, Bajaj Auto, Trent and Hindalco; the losers were Tech Mahindra -3.61% at Rs 890.70, Hindustan Unilever -2.9%, Bharat Electronics, Bharti Airtel and ITC -2.4%. India VIX closed at 12.66, down 3.14% from 13.07. Over the week, which ended on Thursday, the index is down 1.74% from Friday's 25,728.55, and the four sessions read -0.65%, -0.38%, +0.24% and -0.96%. (NSE's index file via nseindia.in and researchandinvest for the close, the open, the high and the low; moneycontrol, Business Standard, The Hindu BusinessLine, Zee Business, Capital Market and screenercharts all print 25,280.40 and -0.96%; moneycontrol and ET Markets for the Nifty 50 gainers and losers; finduniya for the 8-42 breadth; downstox, screenercharts, psimarkets and finminutes for the VIX at 12.66 and -3.14% to -3.19%, while Capital Market printed 12.55 at -3.78%, a different snapshot.)"
+      note: "25,280.40, down 448.15 points or 1.74% from the 18 December close of 25,728.55 — the second weekly fall in a row and the steepest in two months. The week opened at 25,730.15 on Monday, printed its high of 25,761.15 in the first minutes and then drifted: 25,562.55 on Monday (-0.65%), 25,465.20 on Tuesday (-0.38%), 25,526.00 on Wednesday (+0.24%, the only gain of the week) and 25,280.40 on Thursday (-0.96%), 33 points above the week's low of 25,247.85 set on Tuesday. The whole week's range was 513.30 points, which is modest for a 1.74% fall, and India VIX fell 5.45% over the week to 12.66 from 13.39 — the options market took risk out while the cash market sold. Breadth inside the index for the week was lopsided: upstox counts 10 of the 50 higher and 40 lower, while marketcalls counts only four in the green, so the two screens disagree on the count and not on the direction. (NSE closing values via oquilia and tbtflow for the level, the 448.15 points, the -1.74%, the week's high, low and four daily closes; moneycontrol, Capital Market, Financial Express, findose, marketcalls and upstox print the same 25,280.40 and -1.74%; upstox's text rounds the week to -1.75% and says the index closed 'on Friday', a slip, since Friday was a holiday; India VIX from marketcalls and oquilia; the breadth counts from upstox and marketcalls.)"
     },
     {
       name: "Nifty Next 50",
@@ -27,7 +27,7 @@ const dailyWrapData = {
       weekChangePct: -1.96, // measured from the 18 December close of 73,045.45 — four sessions
       spark: [73045.45, 72284.4, 71826.1, 72252.95, 71616.1], // the five most recent closes: 18, 21, 22, 23 and 24 Dec
       returns: { oneY: 3.4, threeY: 16.58, fiveY: 10.7 },
-      note: "71,616.10, down 636.85 points or 0.88% from 72,252.95 — eight basis points better than the benchmark, because this index carries far less IT and FMCG weight than the Nifty and those were the two worst sectors of the day. It opened at 72,138.20, made a high of 72,332.65 and a low of 71,558.70, and closed 57 points above the low. Breadth was 12 advances to 38 declines, so the index fell less than the Nifty while its own constituents fell more broadly than the Nifty's 8-42. Over the week it is down 1.96% from Friday's 73,045.45. (NSE data via nseindia.in and researchandinvest for the close, the open, the high and the low; ET's NSE index table for the 12-38 breadth; zeebiz and ET for the -0.88%; yesinvest's 4:00 pm snapshot printed 71,613.50, a slightly stale print.)"
+      note: "71,616.10, down 1,429.35 points or 1.96% from the 18 December close of 73,045.45 — 22 basis points worse than the benchmark over the week, which reverses Thursday, when it fell 0.88% against the Nifty's 0.96%. The five closes were 73,045.45, 72,284.40, 71,826.10, 72,252.95 and 71,616.10, so it fell in three sessions and rose 0.59% on Wednesday with the rest of the market. (oquilia's NSE closing values for the close, the 1,429.35 points and the -1.96%; finduniya and tbtflow print the same 71,616.10 and -1.96%, and finduniya's previous-week close of 73,045.45 reconciles the arithmetic: 73,045.45 less 71,616.10 is 1,429.35.)"
     },
     {
       name: "Nifty Midcap 150",
@@ -37,7 +37,7 @@ const dailyWrapData = {
       weekChangePct: -2.47, // measured from the 18 December close of 22,859.25 — four sessions
       spark: [22859.25, 22563.3, 22422.35, 22502.2, 22295.55], // the five most recent closes: 18, 21, 22, 23 and 24 Dec
       returns: { oneY: 1.59, threeY: 14.2, fiveY: 13.62 },
-      note: "22,295.55, down 206.65 points or 0.92% from 22,502.20 — almost exactly the benchmark's fall, and its worst session of the week. It opened at 22,473.60, made a high of 22,500.25 and a low of 22,279.10, so it spent the day in a 1% band and closed 16 points off the low. Breadth was 36 advances to 113 declines. Over the week it is the weakest of the four NSE cards at -2.47% from Friday's 22,859.25. Note the arithmetic: NSE prints the point change as -206.65 and ET as -206.66, and 22,502.20 less 22,295.55 is 206.65, so the two printed levels are the figures that have to reconcile. (NSE data via nseindia.in, researchandinvest and ET for the close and the range; ET's NSE index table for the 36-113 breadth; Capital Market, Zee Business and screenercharts for -0.92%.)"
+      note: "22,295.55, down 563.70 points or 2.47% from the 18 December close of 22,859.25 — the weakest of the five cards on this page for the week, and a second consecutive weekly fall. The five closes were 22,859.25, 22,563.30, 22,422.35, 22,502.20 and 22,295.55; it fell in three of the four sessions and the one gain, on Wednesday, was 0.36%. The mid-cap index lost more than the Nifty on every measure: the Nifty Midcap 100 fell 2.55% to 60,868.70. (tbtflow's broad-market table and NSE closing values via oquilia for the -2.47%; finduniya and oquilia for the Midcap 100 at -2.55%; flashfinance prints 22,295.55 for the close. equitytimer's -1.89% for '1W' is a five-session window measured from the 17 December close, not from the 18 December close this page uses.)"
     },
     {
       name: "Nifty Smallcap 250",
@@ -47,7 +47,7 @@ const dailyWrapData = {
       weekChangePct: -1.59, // measured from the 18 December close of 18,164.15 — four sessions
       spark: [18164.15, 18001.8, 17815.45, 17970.7, 17874.45], // the five most recent closes: 18, 21, 22, 23 and 24 Dec
       returns: { oneY: 1.9, threeY: 11.97, fiveY: 12.42 },
-      note: "17,874.45, down 96.25 points or 0.54% from 17,970.70 — the best of the four NSE cards for the fourth session running, and the only one to fall less than 0.6% on a day when the benchmark lost 0.96%. It opened at 17,976.45, made a high of 18,012.70 and a low of 17,862.35, closing 12 points above the low. Breadth was 79 advances to 169 declines. Over the week -1.59% from Friday's 18,164.15, which makes it the best of the four over the week as well. (NSE data via nseindia.in, researchandinvest and ET for the close and the range; ET's NSE index table for the 79-169 breadth; Capital Market and Zee Business for -0.54%.)"
+      note: "17,874.45, down 289.70 points or 1.59% from the 18 December close of 18,164.15 — the best of the five cards for the week, and the fourth session running in which it fell less than the benchmark. The five closes were 18,164.15, 18,001.80, 17,815.45, 17,970.70 and 17,874.45; the only gain was Wednesday's 0.87%. The small-caps fell less than the mid-caps for the second week running, which is the opposite of the pattern through most of 2026. (tbtflow and NSE closing values via oquilia for the -1.59%; flashfinance prints 17,874.45; equitytimer's -0.95% is the five-session window from 17 December.)"
     },
     {
       name: "BSE SME Index",
@@ -57,30 +57,22 @@ const dailyWrapData = {
       weekChangePct: -2.34, // measured from the 18 December close of 1,14,875.11 — four sessions
       spark: [114875.11, 114336.59, 113033.57, 112555.57, 112181.55], // the five most recent closes: 18, 21, 22, 23 and 24 Dec
       returns: { oneY: 9.81, threeY: 40.48, fiveY: 70.41 },
-      note: "1,12,181.55, down 374.02 points or 0.33% from 1,12,555.57 — the third consecutive fall, the mildest of the five cards on the day, and the weakest over the week at -2.34% from Friday's 1,14,875.11. It opened at 1,12,656.45, made a high of 1,13,014.26 and a low of 1,11,706.63, closing 475 points off the low. Breadth inside the index was 91 advances to 95 declines — the narrowest of the five, on a day when the Nifty's own breadth was 8 to 42. The series is the BSE SME IPO index, the same one this page has carried all week. (ET's BSE index table and Goodreturns' BSE sector watch for the close and the range; upstox, Business Today and livemint print the same 1,12,181.55 and -0.33%; ET's BSE table for the 91-95 breadth; flashfinance's 1,11,973.45 at 14:50 IST and rupeezy's 1,12,550.21 at 09:52 IST are mid-session snapshots.)"
+      note: "1,12,181.55, down 2,693.56 points or 2.34% from the 18 December close of 1,14,875.11 — the second-worst of the five cards for the week and a fall in all four sessions: 1,14,336.59 on Monday (-0.47%), 1,13,033.57 on Tuesday (-1.14%), 1,12,555.57 on Wednesday (-0.42%) and 1,12,181.55 on Thursday (-0.33%). The index closed 9% below its 52-week high of 1,23,353.65 and 51% above its 52-week low of 73,866.86. The series is the BSE SME IPO index, the same one this page has carried all week. (upstox's BSE SMEIPO session history for all five closes and the day percentages; ET, Dhan, upstox, 5paisa, livemint, Business Today and flashfinance all print 1,12,181.55 for 24 December; the week change is this page's arithmetic from the two closes, and ET, Dhan and upstox print -1.05% for '1 week' because their window is five sessions from the 17 December close of 1,13,366.51, which gives exactly that.)"
     }
   ],
 
-  dailyWrap: {
-    label: "The Day That Was",
-    kicker: "Daily Wrap",
-    headline: "No Santa rally: all twenty sector indices closed red, IT and FMCG lost 2% each, and the banks were the best of a bad day",
-    summary: "The Nifty 50 opened at 25,490.45 against a previous close of 25,526.00, made a high of 25,496.25 in the first minutes and then slid to 25,253.00, closing at 25,280.40, down 245.60 points or 0.96% and 27 points above the low. The Sensex fell 786.13 points or 0.95% to 82,179.20. Thursday was the last session of the week — NSE, BSE and MCX are closed on Friday 25 December for Christmas and reopen on Monday 28 December — and the week cost the Nifty 1.74% and the Sensex about 1.7% from Friday 18 December. The trigger was outside India: rising expectations of a US Federal Reserve rate hike in January, with the US 10-year Treasury yield above 5%, which is a discount-rate problem for the two sectors that dominate foreign portfolios. Every one of the twenty NSE sector indices closed in the red. Nifty IT fell 2.38% to 31,582.50 with not one of its ten stocks up; Nifty FMCG fell 2.09% to 47,574.65 with one of fifteen up; Nifty Realty fell 1.94% and Nifty Auto 1.63%. Tech Mahindra -3.61%, Hindustan Unilever -2.9%, Bharat Electronics, Bharti Airtel and ITC -2.4% led the Nifty 50 down, while Adani Enterprises +1.19%, Grasim Industries, Bajaj Auto, Trent and Hindalco were the only gainers of note. The best sector was Nifty Bank, down just 0.02% at 62,977.10, with Private Bank -0.09%, Metal -0.20% and PSU Bank -0.22% behind it. The selling was broad: 124 of the Nifty 500's 500 stocks rose and 376 fell, and on the NSE 1,518 advanced against 2,100 declines. Crude was not the trigger it had been earlier in the week — Brent was at $88.14, down 0.35% — but the rupee weakened for the seventh straight session, 8 paise to 92.93 to the dollar. India VIX closed at 12.66, down 3.14%, which is the one piece of the day that argues against panic. Down the size ladder the falls were smaller than the benchmark's: Nifty Next 50 -0.88%, Midcap 150 -0.92%, Smallcap 250 -0.54%, BSE SME index -0.33%.",
-    stats: ["Nifty -0.96%", "Sensex -0.95%"],
-    statsLabel: "Day"
+  dailyWrap: null,
+
+  weeklyWrap: {
+    label: "The Week That Was",
+    kicker: "Weekly Wrap",
+    headline: "The Nifty lost 448 points to 25,280.40 and the Sensex 1,475 to 82,179.20 in a four-session week, the steepest fall in two months, as FIIs sold Rs 13,804 crore and a January Fed hike moved into the price — PSU banks fell 3.63% and IT 3.40%, and pharma at -0.69% was the best of a red board",
+    summary: "The week had four sessions and not five — NSE, BSE and MCX were shut on Friday 25 December for Christmas — and every one of them leaned down except Wednesday. The Nifty 50 lost 448.15 points or 1.74% to 25,280.40 and the Sensex 1,475.20 points or 1.76% to 82,179.20, the second weekly fall in a row and the steepest in two months; the Nifty 500 fell 1.90% to 23,664.05 and Nifty Bank 1.46% to 62,977.10. The four sessions read -0.65%, -0.38%, +0.24% and -0.96% on the Nifty, so the whole week's gain was Wednesday's 60.80 points and Thursday gave back four times that. Three things did the damage and none of them was an Indian company result. Foreign institutions sold Rs 13,804.8 crore of equities in the cash market while domestic institutions bought Rs 13,357.78 crore — a near offset, but only near. Brent crude swung above $90 a barrel for the first three sessions before falling about 3.5% on Wednesday. And rising expectations of a US Federal Reserve rate hike in January, with the US 10-year Treasury yield above 5%, raised the discount rate on exactly the sectors foreign money owns most. All twenty NSE sector indices closed the week in the red. Nifty PSU Bank was the worst at -3.63% after reports that a proposal to raise the foreign investment ceiling for state-owned lenders from 20% to 49% may be dropped; Nifty IT fell 3.40%, having fallen 4.38% the week before; Nifty FMCG fell 3.11%, Capital Markets 2.92%, Media 2.48% and Consumer Durables 2.31%. The least bad was Nifty Pharma at -0.69%, level with Oil & Gas, with PSE -0.94% and Private Bank -1.08% behind it. Down the size ladder the falls were smaller: Nifty Next 50 -1.96%, Midcap 150 -2.47%, Smallcap 250 -1.59% and the BSE SME index -2.34%. Breadth was poor — 693 of 2,664 NSE main-board stocks rose and 1,960 fell, inside the Nifty 500 only 100 of 497 rose, and 58 Nifty 500 stocks set a new 52-week closing low against 27 new highs. India VIX fell 5.45% over the week to 12.66, which is the one number that says the options market read this as selling into a holiday rather than as a risk event. Under the index level the week had its own extremes: the biggest Nifty 500 gainer was Belrise Industries at +21.64% and the biggest loser Capri Global Capital at -16.16%, and the losers' table carries two recently demerged entities — Vedanta Oil and Gas and HEG Advanced Materials — whose falls are their own. What comes next is the last trading week of the calendar year, opening Monday 28 December with monthly derivatives expiring on Tuesday 29 December, thin volumes, and January's third-quarter results season and the 1 February Budget behind it.",
+    stats: ["Nifty -1.74%", "Sensex -1.76%"],
+    statsLabel: "Five sessions"
   },
 
-  weeklyWrap: null,
-
   dayByDay: [
-    {
-      date: "2026-12-18",
-      label: "Fri 18 Dec",
-      niftyClose: 25728.55,
-      niftyChangePct: 0.27,
-      sensexChangePct: 0.08,
-      note: "The gain came in the afternoon and it nearly did not survive the next five minutes. The Nifty opened at 25,709.60, fell to 25,543.30 in the first hour — down 0.46% — and then climbed 276 points to a high of 25,819.60 before settling at 25,728.55, up 68.30 points or 0.27%, the first gain in four sessions. The Sensex ran from 83,170.22 to 83,987.30 and closed at 83,654.40, up 67.85 points or 0.08%. PSU banks did the lifting, up 3.13% on reports of a higher FDI ceiling for state-owned lenders, with pharma +1.48%, healthcare +1.43% and IT +1.35% behind them, while realty -1.83%, private banks -0.46% and Bharti Airtel -1.75% held the index back. Breadth on the NSE was slightly negative at 1,813 advances against 1,832 declines, and the broader market beat the benchmark for the third session running: Midcap 150 +0.60%, Smallcap 250 +0.66%, Nifty 500 +0.38% to 24,122.05. Then the closing auction ran: after the normal session ended at 25,796.50, the Nifty fell 284 points to 25,513 within minutes and recovered 216 of them, closing 68 points below where it stood before 3:30 pm; the Sensex swung 780 points in the same window. (NSE's end-of-day file, ET Markets, moneycontrol, Capital Market, FinMinutes and The Hindu for the levels, the breadth and the auction.)"
-    },
     {
       date: "2026-12-21",
       label: "Mon 21 Dec",
@@ -112,294 +104,300 @@ const dailyWrapData = {
       niftyChangePct: -0.96,
       sensexChangePct: -0.95,
       note: "The last session before Christmas, and it went the wrong way from the first minute. The Nifty opened at 25,490.45, made a high of 25,496.25, fell to 25,253.00 and closed at 25,280.40, down 245.60 points or 0.96%; the Sensex lost 786.13 points or 0.95% to 82,179.20. The reason was a rate expectation, not a company: rising bets on a US Federal Reserve rate hike in January, with the US 10-year Treasury yield above 5%, pushed money out of the sectors that are priced off global rates. All twenty NSE sector indices closed red — Nifty IT -2.38% with 0 of 10 stocks up, Nifty FMCG -2.09% with 1 of 15 up, Nifty Realty -1.94%, Nifty Auto -1.63% — and the least bad was Nifty Bank at -0.02%. Tech Mahindra -3.61% to Rs 890.70 was the biggest Nifty loser; Adani Enterprises +1.19% to Rs 2,286.80 the biggest gainer. Breadth was 124 up and 376 down in the Nifty 500, and 1,518 up against 2,100 down on the NSE. Brent was at $88.14, down 0.35%, and the rupee weakened 8 paise to 92.93, a seventh straight loss. India VIX closed at 12.66, down 3.14%. The broader market fell less than the benchmark: Next 50 -0.88%, Midcap 150 -0.92%, Smallcap 250 -0.54%, BSE SME index -0.33%. The week ended here: the Nifty lost 1.74% over the four sessions, and the exchange reopens on Monday 28 December. (NSE's index file via nseindia.in and researchandinvest for the levels and the range; moneycontrol, Business Standard, The Hindu BusinessLine, Zee Business, Capital Market and screenercharts for the closes and the sector moves; ET Markets for the gainers and losers and the 1,518-2,100 breadth; equisense and alphave for the Nifty 500 breadth of 124-376; downstox, screenercharts, psimarkets and finminutes for the VIX at 12.66; moneycontrol for the rupee at 92.93.)"
+    },
+    {
+      date: "2026-12-25",
+      label: "Fri 25 Dec",
+      niftyClose: null,
+      note: "Markets closed \u2014 Christmas. NSE, BSE and MCX were shut on Friday 25 December for Christmas, so the week had four sessions and not five, and the exchange reopens on Monday 28 December. That makes the four closes above \u2014 25,562.55, 25,465.20, 25,526.00 and 25,280.40 \u2014 the whole of the week's price discovery, and it is why this edition reads the week as four sessions and measures every week change from the 18 December close of 25,728.55. (NSE holiday calendar; moneycontrol, CNBC TV18 and The Hindu BusinessLine for the closure and the 28 December reopening.)"
     }
+
   ],
 
   sectors: [
     {
-      name: "Nifty Bank",
-      changePct: -0.02,
-      note: "62,977.10, down 13.40 points or 0.02% from 62,990.50 — the best of twenty sector indices on a day when all twenty closed red. This is the defensive end of the market: a bank's earnings do not depend on the US 10-year yield the way an IT company's valuation does, and Nifty Bank has now been the least-bad sector two sessions running. Breadth inside was close to flat rather than negative, which is why the index barely moved while the Nifty fell 0.96%. Two banks were among the day's better large-cap performers: IndusInd Bank +2.20% at Rs 1,015.20 and Yes Bank +6.61% at Rs 19.69, the second-biggest gainer in the Nifty 500. (NSE sector data via moneycontrol's closing table, screenercharts, downstox, finduniya and psimarkets for the 62,977.10 level and the -0.02%; ET Markets prints the same 62,977.10 and -13.40; alphave for the IndusInd and Yes Bank moves.)"
+      name: "Nifty Pharma",
+      changePct: -0.69,
+      note: "31,476.70, down 0.69% — the best sector of the week, level with Nifty Oil & Gas, in a week in which all twenty sector indices fell. Pharma is the defensive that worked: it held on Monday and Tuesday when crude and the rupee were the problem, and it lost only 0.55% on Thursday when the benchmark fell 0.96%. One screen disagrees on the sign: upstox's weekly wrap calls pharma the week's best sector at +0.8%, while the two NSE closes used here (31,476.70 on 24 December against the 18 December close) give -0.69%, which is what marketcalls, edgetest, oquilia and finduniya print. The level and the percentage are the figures that reconcile; the upstox sign does not. (oquilia's NSE sector table for the level and the -0.69%; marketcalls, edgetest and finduniya print the same -0.69%; upstox's +0.8% is the outlier.)"
+    },
+    {
+      name: "Nifty Oil & Gas",
+      changePct: -0.69,
+      note: "10,952.85, down 0.69% — level with pharma at the top of a board on which every sector fell, which is an odd place for an oil index in a week when Brent traded above $90 for three sessions. The index is dominated by the refiners and the gas transporters, and Wednesday's 3.5% fall in crude helped them while a rupee near 92.9 to the dollar hurt. (oquilia's NSE sector table for the 10,952.85 and the -0.69%; edgetest prints the same -0.69% for the week; marketcalls names pharma as the best of the week at -0.69% and lists oil and gas among the smaller falls.)"
+    },
+    {
+      name: "Nifty PSE",
+      changePct: -0.94,
+      note: "9,478.30, down 0.94% — the third-best sector of the week, and the second week running in which the state-owned complex fell less than the benchmark. Note that PSU banks, which sit inside the same ownership family, are a separate index and lost 3.63%, the worst of the week; the PSE index's smaller fall came from the power and defence names. (oquilia for the 9,478.30 and the -0.94%; marketcalls prints the same -0.94% for 'PSE'.)"
     },
     {
       name: "Nifty Private Bank",
-      changePct: -0.09,
-      note: "31,260.45, down 0.09% — the second-best sector and the same story as Nifty Bank in slightly worse form. Private banks carry no commodity cost and no dollar-revenue translation, so the two things that hurt on Thursday — a higher US rate path and a weaker rupee — matter less here than anywhere else. (screenercharts and psimarkets both print Nifty Private Bank at -0.09%, the second-best sector of the day; finduniya's sector table carries the same reading.)"
-    },
-    {
-      name: "Nifty Metal",
-      changePct: -0.2,
-      note: "11,410.95, down 0.20% — the third-best sector, and a better day than the benchmark for the same reason as the banks: metal prices are set in dollars and global demand, not in the US Fed's January meeting. Hindalco was among the five Nifty 50 gainers, and the metal names in the Nifty 500 that rose included Gujarat Mineral Development Corporation +7.46%, Jain Resource Recycling +4.12% and CIE Automotive +1.64%. (screenercharts and downstox for the 11,410.95 level and the -0.20%; psimarkets for the same -0.20%; alphave for the stock-level moves.)"
-    },
-    {
-      name: "Nifty PSU Bank",
-      changePct: -0.22,
-      note: "9,227.85, down 0.22% — the fourth-best sector, after a week in which it fell 4.30% on Monday and then rose 0.01% and 0.92%. State-owned banks have now held up for three sessions while the benchmark fell, which is the mirror image of the first half of the week. (screenercharts, downstox and psimarkets for the 9,227.85 level and the -0.22%; finduniya's sector table for the same reading.)"
-    },
-    {
-      name: "Nifty Financial Services",
-      changePct: -0.37,
-      note: "28,273.35, down 0.37% — the fifth-best sector, in the middle of the day's ladder: better than the benchmark, worse than the banks and metals. NBFCs and insurers sit in this index and they carry the same rate sensitivity as banks without the same deposit base. (screenercharts and downstox for the 28,273.35 level and the -0.37%; psimarkets prints Fin Nifty at -0.37%.)"
+      changePct: -1.08,
+      note: "31,260.45, down 1.08% — the fourth-best sector of the week and, with Nifty Bank, the place the money went when it left IT and FMCG. It fell 0.09% on Thursday while the benchmark lost 0.96%, and it lost 1.08% over the week against PSU banks' 3.63%, which is the widest gap between the two bank indices in months. (oquilia for the 31,260.45 and the -1.08%; marketcalls prints 'Pvt Bank -1.08%'.)"
     },
     {
       name: "Nifty Energy",
-      changePct: -0.42,
-      note: "36,057.30, down 0.42% — the sixth-best sector, and a modest fall on a day when Brent was at $88.14, down 0.35%. Energy is the index where a lower crude price is a mixed signal: cheaper feedstock for refiners, lower realisations for producers. Reliance and the power names sit here, and the index fell less than half as much as the benchmark. (screenercharts and downstox for the 36,057.30 level and the -0.42%; finduniya's sector table carries the same reading.)"
+      changePct: -1.39,
+      note: "36,057.30, down 1.39% — the fifth-best sector, better than the benchmark by 35 basis points in a week when crude above $90 was supposed to be the problem. It fell 0.42% on Thursday, its mildest session of the week. (oquilia for the 36,057.30 and the -1.39%; marketcalls prints the same -1.39%; edgetest prints -1.39% and a 11-up, 29-down breadth inside the index for the last session.)"
     },
     {
-      name: "Nifty Media",
-      changePct: -0.46,
-      note: "1,588.50, down 0.46% — the seventh-best sector, after falling 2.40% on Tuesday and rising 0.84% on Wednesday. Media's revenue is advertising, which tracks nominal growth rather than the oil price or the US 10-year, so on a macro day it simply drifts with the market. Prime Focus +4.82% was one of the better Nifty 500 gainers. (screenercharts and downstox for the 1,588.50 level and the -0.46%; Capital Market lists media among the indices that outperformed the Nifty; alphave for Prime Focus.)"
-    },
-    {
-      name: "Nifty Pharma",
-      changePct: -0.55,
-      note: "31,476.70, down 0.55% — the eighth-best sector, and a reversal of the week's earlier pattern: pharma rose 0.60% on Wednesday and was the strongest sector of the week before Thursday, and it gave back part of that on a day when defensive sectors were sold anyway. Laurus Labs +1.20% at Rs 2,916.00 was among the Nifty 500 gainers. (screenercharts, downstox and finduniya for the 31,476.70 level and the -0.55%; Capital Market names pharma as one of the three indices that outperformed the Nifty 50; alphave for Laurus Labs.)"
-    },
-    {
-      name: "Nifty Healthcare",
-      changePct: -0.64,
-      note: "19,085.25, down 0.64% — the ninth-best sector, a little worse than pharma because hospitals and diagnostics are consumer-facing volumes rather than export contracts. Vijaya Diagnostic Centre +3.31% and Aster DM +1.77% were among the Nifty 500 gainers even as the index fell. (finduniya for the 19,085.25 level and the -0.64%; alphave for the stock-level moves.)"
-    },
-    {
-      name: "Nifty Infrastructure",
-      changePct: -1.11,
-      note: "9,126.80, down 1.11% — the tenth-best sector and the first to fall more than the benchmark. Infrastructure is where the cost of money meets the order book: capital goods and construction names are valued on the spread between project returns and borrowing costs, and a higher-for-longer US yield path raises the discount rate on both. (screenercharts, downstox and finduniya for the 9,126.80 level and the -1.11%; moneycontrol notes infrastructure among the sectors that fell more than 1%.)"
-    },
-    {
-      name: "Nifty Consumer Durables",
-      changePct: -1.17,
-      note: "37,282.80, down 1.17% — the eleventh-best sector, down with FMCG but less. Consumer durables is a discretionary-spending index, so it is exposed to the same demand worry that hit FMCG, plus the rate sensitivity of the financing that pays for the purchase. (finduniya for the 37,282.80 level and the -1.17%; moneycontrol and HDFC Sky both name consumer durables among the sectors down more than 1%.)"
-    },
-    {
-      name: "Nifty Auto",
-      changePct: -1.63,
-      note: "27,921.15, down 1.63% — the twelfth-best sector, giving back most of Wednesday's 0.97% gain. The auto index is where crude, interest rates and consumption meet, and two of its members were at the extremes of the Nifty 500 on the day: Olectra Greentech -6.26% among the five biggest losers and Belrise Industries +2.72% among the gainers. Bajaj Auto, up among the five Nifty 50 gainers, was the exception inside the sector. (screenercharts, downstox and finduniya for the 27,921.15 level and the -1.63%; Capital Market and Zee Business for the same percentage; alphave and flashfinance for the stock-level moves.)"
+      name: "Nifty Bank",
+      changePct: -1.46,
+      note: "62,977.10, down 932.50 points or 1.46% from 63,909.60 — the sixth-best sector over the week and the best on Thursday, when it fell 0.02% while the benchmark lost 0.96%. The week's damage was done on Monday, when PSU banks slid on the foreign-ownership reports and took the whole banking complex with them. (oquilia and finduniya for the 62,977.10, the 63,909.60 week-ago close and the 932.50 points; marketcalls, edgetest and finduniya print -1.46%.)"
     },
     {
       name: "Nifty Realty",
-      changePct: -1.94,
-      note: "915.75, down 1.94% — the third-worst sector, and a complete reversal of Wednesday, when it was the best at +1.02%. Nothing in the builders' business changed in 24 hours; what changed was the cost of money, and realty is the index where the discount rate is the whole investment case. It opened at 931.80, made a high of 936.40 and a low of 915.25, so it closed almost exactly at its low with 0 of 10 stocks up. Lodha Developers -4.89% at Rs 1,187.00 was among the five biggest Nifty 500 losers. (screenercharts and finduniya for the 915.75 level, the -1.94% and the 0-10 breadth; Capital Market and HDFC Sky for the same sector call; alphave for Lodha.)"
+      changePct: -1.50,
+      note: "915.75, down 1.50% — a round trip: realty was the best sector on Wednesday at +1.02% and the third-worst on Thursday at -1.94%, with 0 of its 10 stocks up that day, and it finished the week barely better than the benchmark. Nothing in the builders' business changed in the four sessions; what changed was the discount rate on the financing that pays for the land. Upstox's weekly wrap prints -3.3% for realty, which does not reconcile with the two NSE closes used here and is not used. (oquilia for the 915.75 and the -1.50%; edgetest prints the same -1.50% for the week; oquilia's sector table for the day-by-day sector ranks.)"
+    },
+    {
+      name: "Nifty Auto",
+      changePct: -1.67,
+      note: "27,921.15, down 1.67% — the eighth-best sector, and a week in which the auto index could not hold Wednesday's 0.97% gain. The sector is where crude, interest rates and consumption meet, and all three were moving: Brent above $90 for three sessions, a US 10-year above 5%, and a rupee near 92.9. (oquilia for the 27,921.15 and the -1.67%; marketcalls, edgetest and finduniya print the same -1.67%.)"
+    },
+    {
+      name: "Nifty Metal",
+      changePct: -1.95,
+      note: "11,410.95, down 1.95% — the ninth-best sector, and the last one to fall less than 2%. For a week in which the dollar was firm and crude swung both ways, a 1.95% fall is unremarkable; the index was the second-best on Thursday at -0.20%, when 5 of its 10 stocks rose. (oquilia for the 11,410.95 and the -1.95%; marketcalls, edgetest and finduniya print the same -1.95%; edgetest for the 5-up, 5-down breadth of the last session.)"
+    },
+    {
+      name: "Nifty Consumer Durables",
+      changePct: -2.31,
+      note: "37,282.80, down 2.31% — the tenth-best sector and the first to fall more than 2%. Consumer durables is a discretionary-spending index, so it carries both halves of the week's problem: the demand worry that hit FMCG and the financing cost that hit realty. (oquilia for the 37,282.80 and the -2.31%; edgetest prints the same -2.31% and a 5-up, 4-down breadth for the last session; moneycontrol names consumer durables among the sectors down more than 2%.)"
+    },
+    {
+      name: "Nifty Media",
+      changePct: -2.48,
+      note: "1,588.50, down 2.48% — the eleventh-best sector. Media has no rate story and no crude story; it is a small, illiquid index in which a handful of prints set the level, and in a week when foreign money left the small end of the market it fell more than the benchmark without a company-specific reason. (oquilia for the 1,588.50 and the -2.48%; moneycontrol prints -2.4% for the week; edgetest prints -2.48%.)"
     },
     {
       name: "Nifty FMCG",
-      changePct: -2.09,
-      note: "47,574.65, down 2.09% — the second-worst sector, with 1 of 15 stocks up, and the day's most expensive damage in a defensive index: Hindustan Unilever fell 2.9% and ITC 2.4%, both among the five biggest Nifty 50 losers. A 2% fall in FMCG is unusual and it was not a crude story — Brent fell — so read it as a valuation and flows story: after a week in which money rotated into defensives, a hawkish US rate expectation makes the crowded, expensive defensive names the easiest thing to sell. (finduniya for the 47,574.65 level, the -2.09% and the 1-15 breadth; screenercharts, downstox and Capital Market print the same -2.09%; HDFC Sky for the HUL and ITC percentages.)"
+      changePct: -3.11,
+      note: "47,574.65, down 1,529.25 points or 3.11% from 49,103.90 — the third-worst sector of the week, and the most expensive damage in a defensive index: Hindustan Unilever fell 2.9% and ITC 2.4% on Thursday alone, both among the five biggest Nifty 50 losers of that session. A 3% weekly fall in FMCG is not a crude story — Brent fell on Wednesday — so read it as a valuation and flows story: after weeks in which money rotated into defensives, a hawkish US rate expectation makes the crowded, expensive defensive names the easiest thing to sell. (oquilia and finduniya for the 47,574.65, the 49,103.90 week-ago close and the 1,529.25 points; marketcalls, edgetest and moneycontrol print -3.11% and -3.0%.)"
     },
     {
       name: "Nifty IT",
-      changePct: -2.38,
-      note: "31,582.50, down 770.60 points or 2.38% — the worst sector of the day, with 0 of 10 stocks up, and the second consecutive session in which IT was the index's weakest link after Wednesday's 1.28% fall. The mechanism is the most direct in the market: Infosys and TCS earn in dollars from American clients, so a US rate path that is expected to be tighter in January both lifts the discount rate on their future earnings and strengthens the dollar; Coforge fell 4.72% and Tech Mahindra 3.61%, with Infosys -2% and HCL Technologies -2.2%. The index is down 19.0% over one year against the Nifty's 3.3% fall. (Capital Market's Quick Wrap for the 31,582.50 level and the -2.38%, the 0-10 breadth from finduniya, and the Coforge and one-year figures; screenercharts, downstox and finduniya print the same level and percentage; HDFC Sky for Tech Mahindra, Infosys and HCL Technologies.)"
+      changePct: -3.40,
+      note: "31,582.50, down 1,110.20 points or 3.40% from 32,692.70 — the second-worst sector of the week and the second consecutive weekly fall, after -4.38% the week before. The mechanism is the most direct in the market: Infosys and TCS earn in dollars from American clients, so a US rate path expected to be tighter in January both lifts the discount rate on their future earnings and strengthens the dollar. Thursday did most of it: the index fell 2.38% with 0 of its 10 stocks up. It is down 18.1% over one year. (oquilia and finduniya for the 31,582.50, the 32,692.70 week-ago close and the 1,110.20 points; marketcalls, edgetest, moneycontrol and finduniya print -3.40%; arthneeti for the one-year -18.12%.)"
+    },
+    {
+      name: "Nifty PSU Bank",
+      changePct: -3.63,
+      note: "9,227.85, down 347.25 points or 3.63% from 9,575.10 — the worst sector of the week by a distance, and it was decided on Monday: state-owned bank shares tumbled up to 6.5% that day on reports that a proposal to raise the foreign investment ceiling for state-owned lenders from 20% to 49% may be dropped. The index recovered only 0.01% on Tuesday and fell on each of the last two sessions. Its P/E of 7.91 is the lowest of the large sector indices, which is what a sector priced for no re-rating looks like. (oquilia and finduniya for the 9,227.85, the 9,575.10 week-ago close and the 347.25 points; marketcalls, edgetest and moneycontrol print -3.63%; marketcalls for the Monday fall and the FDI-ceiling report; arthneeti for the P/E.)"
     }
   ],
 
   movers: {
     universe: "Nifty 500",
-    scope: "day",
+    scope: "week",
     gainers: [
       {
-        name: "Jubilant Ingrevia",
-        changePct: 14.89,
-        cap: "Smallcap",
-        note: "Rs 662.40, up 14.89% from about Rs 576.55 — the biggest gainer in the Nifty 500, in a chemicals company with a market capitalisation of about Rs 8,881 crore. It traded between Rs 620.90 and Rs 691.85 with 3.34 crore shares changing hands and about Rs 2,217 crore of value traded, which is heavy turnover for a stock this size. Chemicals was among the few sectors that held up: Nifty Chemicals fell 0.31% against the Nifty's 0.96%. flashfinance and strota print Rs 660.10 and +14.49%; this page uses the NSE print of Rs 662.40 and +14.89% from alphave and equisense, the one that reconciles with the previous close. No company announcement could be verified for the session."
-      },
-      {
-        name: "Gujarat Mineral Development Corporation",
-        changePct: 7.46,
-        cap: "Smallcap",
-        note: "Rs 461.85, up 7.46% from about Rs 429.80 — a Gujarat state lignite and mineral miner with a market capitalisation of about Rs 14,087 crore, and the second-biggest gainer in the Nifty 500. It traded between Rs 427.40 and Rs 488.00 with 4.32 crore shares and about Rs 2,047 crore of value traded. alphave, equisense and marketowl all print Rs 461.85 and +7.46%; flashfinance's page still carried Rs 452.50 and +5.28%, a mid-session print. Nothing in the miner's own filings was verified for the session, so read this as the metal-and-mining corner of a market that sold almost everything else."
-      },
-      {
-        name: "Yes Bank",
-        changePct: 6.61,
+        name: "Belrise Industries",
+        changePct: 21.64,
         cap: "Midcap",
-        note: "Rs 19.69, up 6.61% from about Rs 18.47 — a bank with a market capitalisation of about Rs 55,656 crore, and the third-biggest gainer in the Nifty 500 on a day when Nifty Bank was the best sector. It traded between Rs 18.39 and Rs 20.24 with 49.04 crore shares and about Rs 962 crore of value traded, which is the heaviest volume of any name on the gainers' list. alphave, flashfinance, equisense, marketowl and strota all print +6.61% (strota's +6.44% is a slightly earlier print); the direction is the story, since this is the most heavily traded private-sector bank in the index and it rose while the benchmark fell a full per cent."
+        note: "Rs 294.64, up 21.64% from about Rs 242.25 — the biggest gainer in the Nifty 500 over the four sessions, in an auto-components maker with a market capitalisation of about Rs 21,000 crore on flashfinance's count (jocularinsights prints Rs 28,496 crore for the same close). Most of the move came on Monday, when it rose 15.46% to Rs 279.67 and was the index's top gainer; the last session added 3.47%. Screens that measure five sessions from the 17 December close print a larger gain — stockexact +22.54%, jocularinsights +22.5% — which is the same move over a longer window. No company announcement could be verified for the week. (oquilia's Nifty 500 weekly table for the close, the +21.64% and the Monday figure; stockexact, jocularinsights and finduniya for the five-session percentages; flashfinance and jocularinsights for the market capitalisation.)"
       },
       {
-        name: "Home First Finance Company India",
-        changePct: 6.36,
-        cap: "Smallcap",
-        note: "Rs 963.00, up 6.36% from about Rs 905.40 — an affordable-housing finance company with a market capitalisation of about Rs 10,844 crore. It traded between Rs 900.00 and Rs 973.00 with 20.73 lakh shares and about Rs 198 crore of value traded. alphave, equisense and marketowl print Rs 963.00 and +6.36%; flashfinance and strota print Rs 965.00 and +6.58%, and both are named here. A housing financier rising 6% on a day when Nifty Realty fell 1.94% is the divergence worth naming: the lender was bought while the builders were sold."
+        name: "SJVN",
+        changePct: 16.17,
+        cap: "Midcap",
+        note: "Rs 62.20, up 16.17% from about Rs 53.54 — the state-owned hydro and renewable power generator, market capitalisation about Rs 24,400 crore (jocularinsights and arthneeti; flashfinance's page carried Rs 19,602 crore, which does not square with the share count at this price). The week's second-biggest gainer was also the week's second-biggest loser on Thursday, when it fell 8.03% to Rs 62.20 — so the gain was earned in the first three sessions and a third of it given back in the last. (oquilia's Nifty 500 weekly table for the +16.17%; stockexact +16.33% and jocularinsights +16.3% over five sessions from 17 December; flashfinance's 24 December loser table for the -8.03% day; jocularinsights and arthneeti for the market capitalisation.)"
       },
       {
-        name: "MMTC",
-        changePct: 6.25,
+        name: "Jubilant Ingrevia",
+        changePct: 14.86,
         cap: "Smallcap",
-        note: "Rs 51.33, up 6.25% from about Rs 48.31 — the state-owned trading house, with a market capitalisation of about Rs 7,800 crore, and the fifth-biggest gainer in the Nifty 500. It traded between Rs 48.72 and Rs 54.92 with 12.26 crore shares and about Rs 648 crore of value traded. alphave and equisense print Rs 51.33 and +6.25%; flashfinance prints Rs 51.05 and +5.67%, and strota +5.67%, both a little earlier. A Rs 51 stock moving 6% on 12 crore shares is a retail-and-momentum name, not an earnings story."
+        note: "Rs 662.40, up 14.86% from about Rs 576.70 — a speciality chemicals company with a market capitalisation of about Rs 10,551 crore, and the third-biggest weekly gainer. Almost all of it came in the last session: the stock rose 14.89% on Thursday, the biggest gain in the Nifty 500 that day, on 3.34 crore shares and about Rs 2,213 crore of value traded, which is heavy turnover for a stock this size. It traded between Rs 620.90 and Rs 691.85. No company announcement could be verified. (oquilia for the +14.86% week; flashfinance, alphave and equisense for the 24 December close of Rs 662.40 and the +14.89% day; scanx and jocularinsights for the market capitalisation.)"
+      },
+      {
+        name: "JBM Auto",
+        changePct: 11.94,
+        cap: "Smallcap",
+        note: "Rs 480.45, up 11.94% from about Rs 429.20 — an auto-components and bus maker with a market capitalisation of about Rs 11,362 crore. It gave back 2.44% on Thursday, so the week's gain was made in the first three sessions. stockexact prints +12.18% and jocularinsights +12.2% for the five-session window from 17 December. (oquilia for the +11.94%; stockexact and jocularinsights for the five-session figures; jocularinsights for the market capitalisation.)"
+      },
+      {
+        name: "Engineers India",
+        changePct: 9.97,
+        cap: "Smallcap",
+        note: "Rs 333.65, up 9.97% from the 18 December close of Rs 303.40 — the state-owned engineering consultancy and EPC contractor, market capitalisation about Rs 18,753 crore, and the fifth-biggest gainer in the Nifty 500. The path was Monday's 7.33% to Rs 325.65, then three quiet sessions, then 2.76% on Thursday to Rs 333.65 — which was also the 52-week high of Rs 342.80's day: the stock printed that high intraday and closed 2.7% below it. (CNBC TV18 and ET's stock page for the 1-week +9.97% and the Rs 333.65 close; upstox's session history for the four daily closes and the 18 December close of Rs 303.40; CNBC TV18 for the market capitalisation; upstox's own '1 week' of +11.64% is the five-session window from 17 December.)"
       }
     ],
     losers: [
       {
-        name: "Bosch",
-        changePct: -11.31,
-        cap: "Largecap",
-        note: "Rs 2,900.00, down 11.31% from about Rs 3,270.80 — the biggest loser in the Nifty 500 by a distance, and the striking part is that a company with a market capitalisation of about Rs 1,31,258 crore fell a ninth in a day. It traded Rs 1,837 crore of value on a day when most of the market was quiet. Bosch had risen 19.56% on Wednesday, to Rs 3,270.00 from Rs 2,735.00, as the biggest gainer in the index — so Thursday's fall is the unwind of that move rather than a fresh piece of news: a two-day round trip that leaves the stock roughly where it started the week. tietiy and flashfinance print the same Rs 2,900.00 and -11.31%; strota prints -10.70%, an earlier print. No company announcement could be verified for the session."
-      },
-      {
-        name: "SJVN",
-        changePct: -8.47,
-        cap: "Smallcap",
-        note: "Rs 61.90, down 8.47% from about Rs 67.60 — the state-owned hydro and renewable power generator, with a market capitalisation of about Rs 19,602 crore, and the second-biggest loser in the Nifty 500. It traded between Rs 61.90 and its previous close on about Rs 191 crore of value. flashfinance and strota print Rs 61.90 and -8.47%; equisense prints Rs 62.20 and -8.03%, and tietiy's mid-session snapshot had Rs 62.88 at -7.02%. A power utility falling 8% while Nifty Energy fell 0.42% is stock-specific, and no company filing was verified to explain it."
-      },
-      {
-        name: "Olectra Greentech",
-        changePct: -6.26,
-        cap: "Smallcap",
-        note: "Rs 965.00, down 6.26% from about Rs 1,029.40 — the electric-bus maker, market capitalisation about Rs 7,668 crore, and the third-biggest loser in the Nifty 500. It is the mirror image of Wednesday, when it rose 14.80% and was the second-biggest gainer in the index; the two-day round trip is the same pattern as Bosch's. flashfinance and strota print Rs 965.00 and -6.26%; equisense prints Rs 969.35 and -5.83%. Nifty Auto fell 1.63% on the day, so the sector explains a quarter of the move and the unwind explains the rest."
-      },
-      {
-        name: "Black Box",
-        changePct: -5.94,
-        cap: "Smallcap",
-        note: "Rs 1,019.20, down 5.94% from about Rs 1,083.50 — an IT infrastructure and networking services company with a market capitalisation of about Rs 13,950 crore, and the fourth-biggest loser in the Nifty 500. The sector context is the whole explanation this time: Nifty IT fell 2.38% with none of its ten stocks up, the worst sector of the day, and the smaller IT names fell further than the large ones — Coforge -4.72% and Black Box -5.94% against Infosys -2%. flashfinance prints Rs 1,019.20 and -5.94%; equisense prints Rs 1,021.90 and -5.69%."
-      },
-      {
         name: "Capri Global Capital",
-        changePct: -5.3,
+        changePct: -16.16,
         cap: "Midcap",
-        note: "Rs 213.80, down 5.30% from about Rs 225.75 — an MSME and affordable-housing lender with a market capitalisation of about Rs 22,951 crore, and the fifth-biggest loser in the Nifty 500. It traded about Rs 938 crore of value, which is heavy for the size. flashfinance and strota print Rs 213.80 and -5.30%; equisense's Nifty 500 list does not carry it in the top five and puts Lodha Developers -4.89% fifth instead, so this is the one slot in the losers' table where two screens disagree on membership rather than on the percentage. On Wednesday the same stock rose 13.42% and was the fourth-biggest gainer in the index."
+        note: "Rs 216.10, down 16.16% from about Rs 257.75 — an MSME and affordable-housing lender with a market capitalisation of about Rs 20,792 crore, and the biggest loser in the Nifty 500 over the week. It fell 7.53% on Monday and 4.28% on Thursday, on 4.32 crore shares and about Rs 934 crore of value traded in the last session, three times its usual volume. Note the window: rediff's weekly BSE list prints -17.19% from a previous close of Rs 258.30, and bullscreen -11.83% over a different window; the 4-session move from the 18 December NSE close is -16.16%. (oquilia's Nifty 500 weekly table for the close and the -16.16%; flashfinance for the 24 December -4.28% and the volume; rediff and bullscreen for the other windows; flashfinance for the market capitalisation.)"
+      },
+      {
+        name: "Vedanta Oil and Gas",
+        changePct: -11.84,
+        cap: "Smallcap",
+        note: "Rs 23.52, down 11.84% from the 18 December close of Rs 26.68 — the oil and gas arm demerged out of Vedanta Ltd, with a market capitalisation of about Rs 9,183 crore, and the second-biggest loser in the Nifty 500. It fell in all four sessions (-7.68% on Monday, -3.74% on Tuesday, +1.77% on Wednesday, -2.53% on Thursday) and closed at Rs 23.52, which is a 52-week low on the day — the stock is 51% below its 52-week high of Rs 47.60. The daily closes are in stockanalysis.com's NSE history and oicharts; the fall is a young demerged share being repriced, not a sector move. (oquilia for the -11.84%; stockanalysis and oicharts for the four daily closes; flashfinance for the market capitalisation and the 52-week range.)"
+      },
+      {
+        name: "DOMS Industries",
+        changePct: -11.16,
+        cap: "Smallcap",
+        note: "Rs 2,237.30, down 11.16% from about Rs 2,518.30 — a writing-instruments and stationery company with a market capitalisation of about Rs 12,106 crore. It fell 4.02% on Thursday on a thin 14 crore rupees of value traded, and 10.63% over rediff's weekly BSE window from a previous close of Rs 2,503.05. (oquilia for the -11.16%; flashfinance and arthneeti for the 24 December close of Rs 2,237.30 and the -4.02% day; rediff's weekly losers list for the -10.63% window; flashfinance for the market capitalisation.)"
+      },
+      {
+        name: "HEG Advanced Materials",
+        changePct: -10.73,
+        cap: "Smallcap",
+        note: "Rs 323.25, down 10.73% from the 18 December close of Rs 362.10 — the graphite-electrode business that HEG Ltd demerged, market capitalisation about Rs 10,661 crore, and the fourth-biggest loser in the Nifty 500. It fell in all four sessions: -4.50% on Monday, -3.07% on Tuesday, -1.52% on Wednesday and -2.08% on Thursday, and it is 57% below its 52-week high of Rs 753.90. trackliveprice's '1 week' of -6.84% is the five-session window from the 17 December close of Rs 347.00. (oquilia for the -10.73%; stockanalysis and trackliveprice for the four daily closes and the 18 December close; flashfinance for the market capitalisation, the demerger history and the 52-week range.)"
+      },
+      {
+        name: "Cartrade Tech",
+        changePct: -10.08,
+        cap: "Smallcap",
+        note: "Rs 2,338.30, down 10.08% from about Rs 2,600.40 — an online auto marketplace with a market capitalisation of about Rs 11,368 crore. It fell 4.66% on Thursday, which put it eighth on the day's loser list, and rediff's weekly BSE list prints -10.10% from a previous close of Rs 2,599.50, which is the same move to a rounding step. (oquilia for the -10.08%; flashfinance, arthneeti and equitytimer for the 24 December close of Rs 2,338.30 and the -4.66% day; rediff's weekly list for the -10.10%; dhan for the market capitalisation.)"
       }
     ],
-    source: "Top five by one-session close-to-close change within the full Nifty 500 universe — Nifty 50, Nifty Next 50, Nifty Midcap 150 and Nifty Smallcap 250 together — taken at the 24 December 2026 NSE close from alphave.in's NSE top-gainers table and equisense.ai's Nifty 500 gainers and losers (prices from NSE), cross-checked against flashfinance.news's Nifty 500 top-gainers and top-losers pages, strota.in's Nifty 500 list, marketowl.in's market sentiment table, 5paisa's Nifty 500 heatmap and tietiy.in's closing note. Market-cap bands are by market capitalisation as each source prints it: Largecap above Rs 1,00,000 crore, Midcap Rs 20,000 crore to Rs 1,00,000 crore, Smallcap below Rs 20,000 crore — not the index a stock belongs to. Where two sources print different closes for the same stock — Jubilant Ingrevia Rs 662.40 against Rs 660.10, Home First Finance Rs 963.00 against Rs 965.00, MMTC Rs 51.33 against Rs 51.05, SJVN Rs 61.90 against Rs 62.20, Olectra Greentech Rs 965.00 against Rs 969.35, Black Box Rs 1,019.20 against Rs 1,021.90, GMDC Rs 461.85 against Rs 452.50 — both figures are named in the note and the NSE-based print that reconciles with the previous close is the one published."
+    source: "Top five by four-session close-to-close change within the full Nifty 500 universe — Nifty 50, Nifty Next 50, Nifty Midcap 150 and Nifty Smallcap 250 together, which is the Nifty 500 as NSE lists it — measured from the 18 December 2026 close to the 24 December 2026 NSE close, adjusted for splits and bonuses and excluding dividends. The ranking is oquilia's weekly Nifty 500 table, which is built from NSE's bhavcopy and NSE's own Nifty 500 constituent list; every one of the ten closes was then re-checked against the exchange-level price histories on stockanalysis.com, trackliveprice, upstox and oicharts, and the percentages against flashfinance, arthneeti, equitytimer and CNBC TV18 for the last session and against stockexact, jocularinsights, bullscreen and rediff for the week. Three of the ten — Belrise, SJVN, Jubilant Ingrevia — appear in three independent weekly screens; the other seven appear in oquilia plus at least one price history. Where a screen prints a different percentage it is a window difference, not a disagreement on the price: stockexact, jocularinsights, upstox and trackliveprice measure five sessions from the 17 December close, while this page measures from the 18 December close, the last close of the previous week. Market-cap bands are by market capitalisation as each source prints it: Largecap above Rs 1,00,000 crore, Midcap Rs 20,000 crore to Rs 1,00,000 crore, Smallcap below Rs 20,000 crore — not the index a stock belongs to. Sun TV Network, which sits outside the Nifty 50, Next 50, Midcap 150 and Smallcap 250 sub-indices but inside the Nifty 500, was checked and does not make either list: it fell 5.66% over the four sessions from Rs 586.60 to Rs 553.40."
   },
 
   watch: [
     {
-      title: "There are no trading days left in 2026 — the next session is Monday 28 December, and the level to carry into it is 25,250",
-      detail: "NSE, BSE and MCX are closed on Friday 25 December for Christmas, and Saturday 26 and Sunday 27 follow, so the market reopens on Monday 28 December. That is three days of no price discovery at the end of a week in which the Nifty fell 1.74% to 25,280.40 and closed below the 25,400 support that had held all month. The technical read from Thursday's close is the one worth carrying: the index closed with a bearish candle, the 25,250-25,200 zone is the immediate support, and a sustained break below 25,200 opens 25,000, which is where the 50-day exponential moving average sits; the 25,500-25,600 band, near the 20-day EMA, is the resistance, and the RSI at 45.75 has just gone below neutral. The week's other number is breadth: 124 Nifty 500 stocks up against 376 down on Thursday, after 293 up against 206 on Wednesday, so the market did not sell off in a straight line, it just ran out of buyers on the last day."
+      title: "The last trading week of 2026 opens on Monday 28 December with the Nifty at 25,280.40 — 25,200 and 24,950 are the supports, 25,500 and 25,750 the resistance",
+      detail: "Monthly derivatives expire on Tuesday 29 December and the week runs into the new year with reduced institutional participation, so expect thin volumes and wider moves per lot. On the weekly chart the index has again failed at the horizontal trendline that joins its previous lifetime highs, and the 25,750 to 26,000 zone is the supply area to clear before an uptrend can resume; a sustained slip below 25,000 opens the door to incremental weakness. The weekly RSI is 57.95 and neutral, the weekly MACD is still bullish, and a large black candle with small shadows has formed after several weeks of indecision — which argues for the correction extending. The one caution inside the week's data: India VIX fell 5.45% to 12.66 even as the index fell, so the market is not paying up for protection into the new year."
     },
     {
-      title: "The trigger is a January Fed meeting, and it will be decided while Indian markets are shut for the weekend",
-      detail: "Thursday's fall was not about Indian earnings. It was about rising expectations of a US Federal Reserve rate hike in January, with the US 10-year Treasury yield above 5%, which lifted the discount rate on the two sectors with the most foreign money in them — IT, down 2.38%, and FMCG, down 2.09% — and pushed the rupee to 92.93 to the dollar, a seventh straight loss. None of that resolves before Monday. The rupee is the transmission line to watch: a weaker rupee helps IT margins arithmetically and hurts importers, and seven consecutive sessions of weakness is a trend rather than a wobble. The counterweight is crude: Brent closed at $88.14, down 0.35%, and if it stays under $90 the inflation and bond-yield worry that the week opened with does not get worse."
+      title: "A January Fed meeting is now the trigger the market is pricing, and the US 10-year above 5% is the number to watch",
+      detail: "Thursday's 0.96% fall was not about Indian earnings. It was about rising expectations of a US Federal Reserve rate hike in January, with the US 10-year Treasury yield above 5%, which lifted the discount rate on the two sectors with the most foreign money in them — IT, down 2.38% on the day and 3.40% on the week, and FMCG, down 2.09% and 3.11%. The same move strengthens the dollar, which is why the rupee ended the week weaker at about 92.9. Nothing in the Indian data this week argued for a re-rating in either direction; the January FOMC and the December US inflation print that precedes it will decide whether the market has to price a second hike or unwind the first."
     },
     {
-      title: "IT has fallen on two consecutive sessions into the holiday, and January's earnings season is where that gets tested",
-      detail: "Nifty IT fell 1.28% on Wednesday and 2.38% on Thursday, with 0 of 10 stocks up on the second day, and it is down 19.0% over a year against the Nifty's 3.3% fall. Two sessions of that size is a rotation becoming a trend. The third-quarter results season for FY27 begins in the first full week of January, and the two numbers that matter for this sector are the constant-currency revenue growth and the margin, because both are read against a rupee that has now weakened for seven sessions in a row. Watch whether Monday's session produces a third consecutive IT fall: a sector that falls three days in a row into an earnings season is being positioned against, not merely sold."
+      title: "Foreign institutions sold Rs 13,804.8 crore of equities this week and domestic institutions bought Rs 13,357.78 crore — the gap decides whether a second down week becomes a third",
+      detail: "FIIs turned net sellers for the week after being net buyers the week before, and the DIIs nearly offset them — Rs 13,357.78 crore of buying against Rs 13,804.8 crore of selling, a gap of about Rs 447 crore. That near-offset is why the index fell 1.74% rather than more, and it is also why the small-caps and mid-caps did not crack: the money that stayed was domestic and it went down the size ladder. Watch the daily provisional prints into the year end, when foreign desks are thin and any outflow lands on a smaller book; the same arithmetic that cushioned this week is the one that will amplify a bigger selling week in January."
+    },
+    {
+      title: "IT has fallen 4.38% and then 3.40% in two straight weeks — January's results season is where the rate trade meets the business",
+      detail: "Nifty IT fell 2.38% on Thursday with none of its 10 stocks up, and 3.40% over the week, after 4.38% the week before. Two sessions of that size is a rotation becoming a trend, and the index is down 18.1% over a year against the Nifty's 3.3% fall. Part of this is the rate trade described above; part is the question of whether AI budgets are being funded out of traditional services spend, which no discount rate fixes. The third-quarter results from early January, and the FY27 guidance that comes with them, are where the two explanations get separated. Until then the sector's own numbers — and not the bond market's — are the thing to watch."
     }
   ],
 
   reads: [
     {
-      title: "Markets Next Week: Budget expectations, global cues and FII flows among key triggers for D-Street",
-      source: "Business Today",
-      url: "https://www.businesstoday.in/markets/stocks/story/markets-next-week-budget-expectations-global-cues-and-fii-flows-among-key-triggers-for-d-street-575646-2026-12-24"
-    },
-    {
-      title: "Week ahead: IIP data, IPO activity and derivatives expiry in focus",
-      source: "Capital Market",
-      url: "https://www.capitalmarket.com/markets/news/week-ahead-news/week-ahead-iip-data-ipo-activity-and-derivatives-expiry-in-focus/1755683"
-    },
-    {
-      title: "Stock market holiday today: NSE, BSE to remain shut for Christmas",
+      title: "Sensex, Nifty log steepest weekly losses in two months amid FII selling, rising US bond yields",
       source: "moneycontrol",
-      url: "https://www.moneycontrol.com/news/business/stocks/stock-market-holiday-today-nse-bse-to-remain-shut-for-christmas-14110979.html"
+      url: "https://www.moneycontrol.com/news/photos/business/markets/sensex-nifty-log-steepest-weekly-losses-in-two-months-amid-fii-selling-rising-us-bond-yields-14111545.html"
     },
     {
-      title: "Christmas holiday: Stock, currency, commodity markets closed today; trading to resume on Dec 28",
-      source: "CNBC TV18",
-      url: "https://www.cnbctv18.com/market/christmas-holiday-stock-currency-commodity-markets-closed-trading-now-dec-28-20060603.htm"
+      title: "The Week That Was: Market ends lower amid global uncertainty",
+      source: "Capital Market",
+      url: "https://www.capitalmarket.com/markets/news/the-week-that-was-news/market-ends-lower-amid-global-uncertainty/1755688"
     },
     {
-      title: "Indian Stock Market Prediction For Next Week: Nifty and Bank Nifty (28 December - 1 January 2027)",
-      source: "Choice",
-      url: "https://choiceindia.com/news/indian-stock-market-prediction-for-next-week"
+      title: "Weekly Roundup 26 December 2026: FIIs pull Rs 13,804 crore, every sector index closes red",
+      source: "marketcalls",
+      url: "https://www.marketcalls.in/futures-and-options/weekly-market-roundup-26-december-2026.html"
+    },
+    {
+      title: "Indices log worst weekly loss in two months",
+      source: "The Financial Express",
+      url: "https://www.financialexpress.com/market/indices-log-worst-weekly-loss-in-two-months-4418844/"
+    },
+    {
+      title: "Weekly wrap: SENSEX and NIFTY50 fell 1.7%; Pharma & Healthcare stocks buck the larger trend",
+      source: "upstox",
+      url: "https://upstox.com/news/market-news/stocks/weekly-wrap-sensex-and-nifty-50-fell-1-7-pharma-and-healthcare-stocks-buck-the-larger-trend/article-205624/"
     }
   ],
 
   ratio: {
-    name: "Dividend Payout Ratio",
-    category: "Shareholder Returns",
+    name: "Days Payable Outstanding (DPO)",
+    category: "Working Capital",
     company: "Infosys Ltd",
-    companyNote: "The same company as every previous edition of this page, and a useful case for a payout ratio because Infosys pays out on a definition of its own. The dividend payout ratio asks how much of profit leaves the company as dividend. For Infosys in FY26 the answer depends on what you put in the denominator: against basic EPS of Rs 71.58 it is 67.1%; against the cash that actually left as dividend, Rs 19,651 crore, it is 66.7% of the Rs 29,474 crore of net profit; and against the number the company itself prints, dividends plus the Rs 18,000 crore buyback measured against free cash flow, it is 113.9%. This edition works the first of those out from the FY26 statements, shows why the other two differ, and checks the answer against Screener.in.",
-    period: "Every figure is from Infosys' Integrated Annual Report 2025-26 (FY26), the audited consolidated financial statements prepared under Indian Accounting Standards (Ind AS), in rupees crore, for the year ended 31 March 2026, with the prior-year column from the same statement. The report's printed page numbers run 30 ahead of the PDF page number — printed p. 318 is PDF p. 288 — so in the PDF every page cited below is 30 lower than the printed page, except the front-matter spreads, where two printed pages share one PDF page (printed p. 30–31 is PDF p. 17). Same company as every previous edition, a new ratio: this is the fourteenth in the series on Infosys, and the first that measures what the company gives back rather than what it earns. The dividend is set out in the Board's Report, 'Buyback and dividend', printed p. 69 (PDF p. 39); the earnings per share in the Consolidated Statement of Profit and Loss (contd.), printed p. 319 (PDF p. 289), and again in the key financial ratios table, printed p. 112 (PDF p. 82).",
+    companyNote: "The same company as every previous edition of this page, and a useful case for a payables ratio because Infosys barely has any. Days payable outstanding asks how long a company takes to pay its suppliers: the higher the number, the longer it holds on to other people's money and the less working capital it has to fund itself. For a software exporter the answer is small, and that is the point — trade payables of Rs 4,744 crore are 3.0% of a Rs 1,55,967 crore balance sheet, against trade receivables of Rs 35,234 crore. The whole working-capital story of Infosys sits on the receivables side: the company's own disclosure puts days sales outstanding at 67 days, while the payable days worked out below come to 12. This edition computes the 12 from the FY26 statements, shows why the same question answered on a different denominator gives 42, and checks the answer against the two screens that compute it from the 20-F.",
+    period: "Every figure is from Infosys' Integrated Annual Report 2025-26 (FY26), the audited consolidated financial statements prepared under Indian Accounting Standards (Ind AS), in rupees crore, for the year ended 31 March 2026, with the prior-year column from the same statement. The report's printed page numbers run 30 ahead of the PDF page number — printed p. 318 is PDF p. 288 — so in the PDF every page cited below is 30 lower than the printed page, except the front-matter spreads, where two printed pages share one PDF page (printed p. 30–31 is PDF p. 17). Same company as every previous edition, a new ratio: this is the fifteenth in the series on Infosys, and the first that looks at the liability side of working capital rather than at profit, return or payout.",
     report: {
       label: "Download the Infosys Integrated Annual Report 2025-26 (PDF) and follow along",
       url: "https://www.infosys.com/investors/reports-filings/annual-report/annual/documents/infosys-ar-26.pdf"
     },
-    formula: "Dividend payout ratio = dividend per share ÷ earnings per share, expressed as a percentage. FY26: Rs 48.00 ÷ Rs 71.58 = 0.6706, so 67.1%. The ratio says what share of the profit the board chose to hand back in cash this year rather than keep in the business: 67.1% means about two rupees of every three earned per share went out as dividend and 32.9% stayed in the company. The same ratio in cash: total dividend of Rs 19,651 crore ÷ net profit of Rs 29,474 crore = 66.7%.",
-    formulaNote: "Four conventions move this number, and all four are visible in the same report. (1) Which earnings. The P&L prints basic EPS of Rs 71.58 and diluted EPS of Rs 71.46 for FY26 (p. 319); dividing Rs 48.00 by the diluted figure gives 67.2% instead of 67.1%. This page uses basic EPS, the number the company prints in its key financial ratios table on p. 112. (2) Which dividend. The Rs 48.00 is the dividend for fiscal 2026 as the Board's Report counts it: an interim dividend of Rs 23.00 declared on 16 October 2025 and paid on 7 November 2025, plus a final dividend of Rs 25.00 recommended by the Board on 23 April 2026 and paid on 25 June 2026 after shareholder approval (p. 69). A shareholder who owned the share on 31 March 2026 had received Rs 23.00 in cash and had a Rs 25.00 receivable; the report still counts the full Rs 48.00 against FY26. (3) Which profit. Net profit for FY26 is Rs 29,474 crore, of which Rs 29,440 crore is attributable to the owners of the Company and Rs 34 crore to non-controlling interests (p. 319). (4) What the company itself publishes. The payout ratio printed on p. 69 is 113.9%, and it is not a payout ratio in the usual sense: it divides dividends plus the Rs 18,000 crore buyback by free cash flow, not by profit, under a Capital Allocation Policy that targets about 85% of free cash flow cumulatively over five years. Three denominators, three answers: 67.1% of earnings, 66.7% of net profit in cash, 113.9% of free cash flow including the buyback.",
+    formula: "Days payable outstanding = trade payables ÷ cost of goods sold (or purchases) × 365. FY26: Rs 4,744 crore ÷ Rs 1,41,688 crore × 365 = 12.2 days. Infosys does not print a cost-of-goods-sold line — a services company's expenses are employee cost, sub-contractors, software packages and travel — so this page uses total expenses from the Consolidated Statement of Profit and Loss as the denominator, which is the standard fallback when there is no purchases figure. The ratio says how many days of expense the company is carrying unpaid at the year end: 12.2 days means its suppliers are settled about a fortnight after the bill is booked.",
+    formulaNote: "Four conventions move this number, and all four are visible in the same report. (1) The denominator. Total expenses of Rs 1,41,688 crore include Rs 95,094 crore of employee cost, which is not a supplier bill at all. Strip the payroll out and keep only the lines a supplier could invoice — technical sub-contractors Rs 15,421 crore, software packages Rs 15,722 crore, travel Rs 2,097 crore, communication Rs 603 crore, consultancy Rs 2,090 crore and other expenses Rs 5,343 crore, Rs 41,276 crore together — and the same payables give 42.0 days instead of 12.2 (p. 318). Both are defensible; the 12.2 is comparable with a manufacturer's DPO only if that manufacturer also uses total expenses. (2) Year-end or average payables. Dividing by the average of the opening and closing balances, (4,744 + 4,164) ÷ 2 = Rs 4,454 crore, gives 11.5 days. The screens that publish DPO for Infosys use the average. (3) Consolidated or standalone. The Company-only statements carry Rs 3,539 crore of trade payables (p. 279) against Rs 1,15,407 crore of standalone total expenses (p. 240) — 11.2 days. This page uses the consolidated statements throughout, as every previous edition has. (4) What counts as a payable. Trade payables of Rs 4,744 crore exclude the Rs 9,683 crore of accrued expenses that sit inside other financial liabilities (p. 358), which are supplier and service costs billed but not yet paid; adding them gives 37.2 days. Trade payables also include nothing owed to MSMEs beyond Rs 12 crore (p. 358).",
     inputsLabel: "The numbers we need, straight from the report",
     inputs: [
       {
-        label: "Dividend per share, FY26 — the numerator",
-        value: "Rs 48.00 (interim Rs 23.00 + final Rs 25.00)",
-        page: "p. 69 (PDF p. 39) — Board's Report, 'Buyback and dividend' table, total dividend line"
+        label: "Trade payables, consolidated, FY26 — the numerator",
+        value: "Rs 4,744 crore",
+        page: "p. 317 (PDF p. 287) — Consolidated Balance Sheet (contd.), current liabilities, trade payables line, note 2.14"
       },
       {
-        label: "Dividend per share, FY25 — the prior-year numerator",
-        value: "Rs 43.00 (interim Rs 21.00 + final Rs 22.00)",
-        page: "p. 69 (PDF p. 39) — Board's Report, 'Buyback and dividend' table, total dividend line, prior-year column"
+        label: "Trade payables, consolidated, FY25 — the prior-year numerator",
+        value: "Rs 4,164 crore",
+        page: "p. 317 (PDF p. 287) — Consolidated Balance Sheet (contd.), prior-year column"
       },
       {
-        label: "Basic earnings per share, FY26 — the denominator",
-        value: "Rs 71.58",
-        page: "p. 319 (PDF p. 289) — Consolidated Statement of Profit and Loss (contd.), earnings per equity share; the same figure on p. 112 (PDF p. 82), key financial ratios table"
+        label: "What the FY26 payables are made of",
+        value: "MSME Rs 12 crore + other creditors Rs 4,732 crore = Rs 4,744 crore",
+        page: "p. 358 (PDF p. 328) — Note 2.14 Trade payables"
       },
       {
-        label: "Basic earnings per share, FY25 — the prior-year denominator",
-        value: "Rs 64.50",
-        page: "p. 319 (PDF p. 289) — Consolidated Statement of Profit and Loss (contd.), earnings per equity share; the same figure on p. 112 (PDF p. 82)"
+        label: "What the FY25 payables were made of",
+        value: "MSME Rs 8 crore + other creditors Rs 4,156 crore = Rs 4,164 crore",
+        page: "p. 358 (PDF p. 328) — Note 2.14 Trade payables, prior-year column"
       },
       {
-        label: "Diluted earnings per share, FY26 — for the convention check",
-        value: "Rs 71.46 (FY25: Rs 64.34)",
-        page: "p. 319 (PDF p. 289) — Consolidated Statement of Profit and Loss (contd.), diluted earnings per equity share"
+        label: "Ageing of the FY26 payables",
+        value: "Rs 4,634 crore not yet due, Rs 110 crore outstanding less than a year, nothing older",
+        page: "p. 358 (PDF p. 328) — Note 2.14, trade payables ageing schedule"
       },
       {
-        label: "Profit for the year, FY26 — for the cash-basis payout",
-        value: "Rs 29,474 crore (FY25: Rs 26,750 crore)",
-        page: "p. 318 (PDF p. 288) — Consolidated Statement of Profit and Loss, profit for the year line"
+        label: "Total expenses, FY26 — the denominator",
+        value: "Rs 1,41,688 crore (FY25: Rs 1,28,982 crore)",
+        page: "p. 318 (PDF p. 288) — Consolidated Statement of Profit and Loss, total expenses line"
       },
       {
-        label: "Profit attributable to owners of the Company, FY26",
-        value: "Rs 29,440 crore (FY25: Rs 26,713 crore)",
-        page: "p. 319 (PDF p. 289) — Consolidated Statement of Profit and Loss (contd.), profit attributable to owners of the Company"
+        label: "Employee benefit expenses, FY26 — the part of the denominator that is not a supplier bill",
+        value: "Rs 95,094 crore (FY25: Rs 85,950 crore)",
+        page: "p. 318 (PDF p. 288) — Consolidated Statement of Profit and Loss, first expense line"
       },
       {
-        label: "Total dividend outgo, FY26 — cash basis",
-        value: "Rs 19,651 crore (interim Rs 9,534 crore + final Rs 10,117 crore)",
-        page: "p. 69 (PDF p. 39) — Board's Report, 'Buyback and dividend' table, dividend payout columns"
+        label: "Purchase-type expenses, FY26 — the narrow denominator",
+        value: "Rs 41,276 crore (sub-contractors 15,421 + software 15,722 + travel 2,097 + communication 603 + consultancy 2,090 + other 5,343)",
+        page: "p. 318 (PDF p. 288) — Consolidated Statement of Profit and Loss, the six non-payroll expense lines"
       },
       {
-        label: "Total dividend outgo, FY25 — cash basis",
-        value: "Rs 17,814 crore (interim Rs 8,698 crore + final Rs 9,116 crore)",
-        page: "p. 69 (PDF p. 39) — Board's Report, 'Buyback and dividend' table, dividend payout columns, prior-year column"
+        label: "Purchase-type expenses, FY25 — the prior-year narrow denominator",
+        value: "Rs 37,804 crore (12,937 + 15,911 + 1,894 + 620 + 1,655 + 4,787)",
+        page: "p. 318 (PDF p. 288) — Consolidated Statement of Profit and Loss, prior-year column"
       },
       {
-        label: "Buyback completed during FY26",
-        value: "Rs 18,000 crore at Rs 1,800 per share (10,00,00,000 shares, extinguished 4 December 2025)",
-        page: "p. 69 (PDF p. 39) — Board's Report, 'Buyback and dividend' table, buyback line (excludes Rs 58 crore of transaction cost)"
+        label: "Trade receivables, FY26 — the other side of working capital",
+        value: "Rs 35,234 crore (FY25: Rs 31,158 crore)",
+        page: "p. 316 (PDF p. 286) — Consolidated Balance Sheet, current assets, trade receivables, note 2.8"
       },
       {
-        label: "Payout ratio the company prints for FY26 — on free cash flow, including the buyback",
-        value: "113.9%",
-        page: "p. 69 (PDF p. 39) — Board's Report, 'Buyback and dividend' table, with the footnote that the payout ratio is computed as a percentage of free cash flow prepared under IFRS"
+        label: "Days sales outstanding, FY26 — the company's own disclosure",
+        value: "67 days (FY25: 69 days), in USD terms",
+        page: "p. 112 (PDF p. 82) — key financial ratios table, consolidated column; repeated in the MD&A at p. 107 (PDF p. 77)"
       },
       {
-        label: "Payout ratio the company prints for FY25",
-        value: "51.6%",
-        page: "p. 69 (PDF p. 39) — Board's Report, 'Buyback and dividend' table, prior-year column"
+        label: "Accrued expenses, current, FY26 — the payable that is not in trade payables",
+        value: "Rs 9,683 crore (FY25: Rs 8,467 crore)",
+        page: "p. 358 (PDF p. 328) — Note 2.13 Other financial liabilities, current, accrued expenses line"
       },
       {
-        label: "Free cash flow, FY26 — the denominator of the company's own payout",
-        value: "Rs 33,097 crore",
-        page: "printed p. 30–31 (PDF p. 17) — Business highlights spread, free cashflow block, with footnote (2) defining free cash flow as net cash from operating activities less capital expenditure"
+        label: "Trade payables, standalone, FY26 — the Company-only numerator",
+        value: "Rs 3,539 crore (FY25: Rs 2,728 crore)",
+        page: "p. 279 (PDF p. 249) — Note 2.14 Trade payables, standalone (Company) financial statements"
       },
       {
-        label: "Weighted average equity shares used for basic EPS, FY26",
-        value: "411,28,14,745 shares (FY25: 414,16,11,738)",
-        page: "p. 319 (PDF p. 289) — Consolidated Statement of Profit and Loss (contd.), weighted average equity shares"
+        label: "Total expenses, standalone, FY26 — the Company-only denominator",
+        value: "Rs 1,15,407 crore (FY25: Rs 1,05,933 crore)",
+        page: "p. 240 (PDF p. 210) — Standalone Statement of Profit and Loss, total expenses line"
       },
       {
-        label: "Equity shares outstanding at 31 March 2026",
-        value: "404,69,40,812 shares, net of 86,50,911 treasury shares",
-        page: "p. 317 (PDF p. 287) — Consolidated Balance Sheet (contd.), equity share capital line and its share-count note"
+        label: "Movement in trade payables in the cash flow statement, FY26",
+        value: "Rs (26) crore (FY25: Rs 176 crore)",
+        page: "p. 325 (PDF p. 295) — Consolidated Statement of Cash Flows, changes in assets and liabilities, trade payables line"
       }
     ],
-    working: "Step 1 — Build the numerator. The Board's Report sets the dividend for fiscal 2026 at Rs 23.00 interim plus Rs 25.00 final = Rs 48.00 per share, against Rs 21.00 plus Rs 22.00 = Rs 43.00 for fiscal 2025 (p. 69). Step 2 — Take the denominator. The Consolidated Statement of Profit and Loss prints basic EPS of Rs 71.58 for FY26 and Rs 64.50 for FY25 (p. 319), and the key financial ratios table repeats both (p. 112). Step 3 — Divide. 48.00 ÷ 71.58 = 0.670578, so 67.06%, rounded to 67.1%. Prior year: 43.00 ÷ 64.50 = 0.666667, so 66.67%, rounded to 66.7%. The year-on-year change is +0.39 percentage points, from 66.7% to 67.1%. Step 4 — Check the per-share figure against the rupees. 48.00 × 411.28 crore weighted-average shares = Rs 19,741 crore, against the Rs 19,651 crore of dividend the Board's Report actually shows (p. 69); the gap is because the interim was paid on the larger pre-buyback share count and the final on the smaller post-buyback one, 10,00,00,000 shares having been extinguished on 4 December 2025 (p. 69). Rs 19,651 crore ÷ 411.28 crore shares = Rs 47.78 per share. Step 5 — Do the ratio in cash. Total dividend of Rs 19,651 crore ÷ net profit of Rs 29,474 crore (p. 318) = 66.67%. Prior year: Rs 17,814 crore ÷ Rs 26,750 crore = 66.59%. Both round to 66.7%, within a tenth of the per-share answer in Step 3, which is the cross-check that the two routes agree. On profit attributable to owners instead (Rs 29,440 crore, p. 319): 19,651 ÷ 29,440 = 66.75%. Step 6 — Do the diluted version. 48.00 ÷ 71.46 = 67.17%, and 43.00 ÷ 64.34 = 66.83%; the convention changes the answer by about 0.1 percentage point and does not change the direction. Step 7 — Reproduce the company's own number. Dividends of Rs 19,651 crore plus the Rs 18,000 crore buyback = Rs 37,651 crore, divided by free cash flow of Rs 33,097 crore (printed p. 30–31) = 113.76%, which is the 113.9% the Board's Report prints (p. 69) to its own rounding. Note what that number is and is not: it is cash returned — including a one-off buyback — measured against free cash flow, not profit, and the footnote on p. 69 says so. On dividends alone, Rs 19,651 crore is 59.4% of FY26 free cash flow. Step 8 — Work out what stayed in the business. 100% − 67.1% = 32.9% of earnings retained; in rupees, Rs 29,474 crore − Rs 19,651 crore = Rs 9,823 crore of FY26 profit was not paid out as dividend. Step 9 — Add the buyback back for the full shareholder-return picture: (19,651 + 18,000) ÷ 29,474 = 127.7% of FY26 net profit returned in the year, which is why the FY26 balance sheet shows equity down to Rs 93,297 crore from Rs 96,203 crore (p. 317) even though profit rose 10.2%. Step 10 — Check the policy the payout sits inside: the company targets about 85% of free cash flow cumulatively over five years through dividends and/or buyback (p. 69, footnote 2), and reports 82.1% of the cumulative free cash flow of FY25 and FY26 returned so far.",
-    result: "67.1% for FY26 against 66.7% for FY25 — Infosys paid out Rs 48.00 per share out of basic earnings of Rs 71.58 in FY26, up from Rs 43.00 out of Rs 64.50 a year earlier. Dividend per share rose 11.6% and basic EPS rose 11.0%, so the payout crept up just 0.4 percentage points. In cash: Rs 19,651 crore of dividend against Rs 29,474 crore of net profit, also 66.7%. Add the Rs 18,000 crore buyback completed in December 2025 and the company returned Rs 37,651 crore, or 127.7% of FY26 net profit. On the company's own definition — dividends plus buyback over free cash flow — the payout is 113.9%, against 51.6% in FY25.",
-    meaning: "A payout ratio is a statement about capital allocation, not about profitability, and Infosys is the cleanest large-cap example of one that has decided to give most of the cash away. Three things are worth reading into the 67.1%. First, stability: the ratio has sat in a narrow band for years — 67% in FY25, 67.1% in FY26 on the per-share measure — because the board has been raising the dividend roughly in line with earnings rather than letting the payout drift. Dividend per share grew 11.6% against EPS growth of 11.0%, which is the whole of the 0.4-point move. Second, the mix: the dividend is no longer the bigger half of the return. Rs 19,651 crore of dividend against a single Rs 18,000 crore buyback at Rs 1,800 a share in December 2025 makes the buyback almost as large as the year's dividend, and it is the buyback that takes the company's own payout measure to 113.9% of free cash flow. Third, the caveat: the denominator is an accounting profit that carried two one-offs in FY26 — the Rs 1,289 crore Labour Codes charge and the tax reversals that lifted basic EPS by Rs 2.81 while the Labour Codes cut it by Rs 2.36 (p. 112, footnote 6). Strip both out and the payout is a shade higher than 67.1%, which is the point of a payout ratio: it measures a decision the board makes each year, and the board here is guided by free cash flow and a five-year 85% commitment, not by the ratio itself. A company with no borrowings, a large cash balance and modest capital expenditure can afford a high payout; a capital-hungry business at the same 67% would be borrowing to pay it. What to watch is not the ratio but its funding: whether free cash flow keeps covering the dividend and the buyback without drawing on the balance sheet.",
-    crossCheck: "The result reconciles twice. First, internally: 48.00 ÷ 71.58 = 67.06% and the cash route gives 19,651 ÷ 29,474 = 66.67% — the two agree to within a rounding step, and both are built only from lines printed on p. 69, p. 318 and p. 319. Second, against independent screens: Screener.in's consolidated profit and loss prints a 'Dividend Payout %' row of 66% for Mar 2026 and 67% for Mar 2025 — the same neighbourhood, but the opposite direction to the 67.1% and 66.7% here, and the reason is the EPS it divides by. Screener prints EPS of Rs 72.59 for FY26 and Rs 64.32 for FY25 (net profit over its own share count) rather than the report's basic EPS of Rs 71.58 and Rs 64.50, so 48.00 ÷ 72.59 = 66.1% and 43.00 ÷ 64.32 = 66.9%; on the report's EPS the tiny year-on-year change flips from a fall to a rise. Screener's summary panel also says the company maintains a 'healthy dividend payout of 68.5%', which is a trailing-twelve-month figure, not FY26. Two more screens to name the convention gap: GuruFocus prints 0.65 for FY26 by dividing by an EPS without non-recurring items of 73.64, and Investing Data prints 64.4% for FY26 on a cash-dividend basis — neither is comparable with 67.1% without knowing the denominator. Simply Wall St prints a 65% earnings payout ratio. Trendlyne's page returned the upcoming Rs 25.00 dividend (record date 10 June 2026) but no payout row when checked for this edition, so it is not relied on. And the company's own 113.9% (p. 69) is not a payout on earnings at all: it is dividends plus the Rs 18,000 crore buyback over free cash flow, and comparing it with 67.1% would be comparing two different questions.",
-    source: "Infosys Integrated Annual Report 2025-26: Board's Report, 'Buyback and dividend' table, printed p. 69 (PDF p. 39), for dividend per share of Rs 48.00 (interim Rs 23.00, final Rs 25.00) for FY26 and Rs 43.00 (Rs 21.00, Rs 22.00) for FY25, dividend outgo of Rs 9,534 crore and Rs 10,117 crore for FY26 (Rs 8,698 crore and Rs 9,116 crore for FY25), the Rs 18,000 crore buyback at Rs 1,800 per share completed on 4 December 2025, and the company's printed payout ratio of 113.9% for FY26 and 51.6% for FY25 with the footnote that it is computed as a percentage of free cash flow and the Capital Allocation Policy note on 85% of free cash flow over five years; Consolidated Statement of Profit and Loss, printed p. 318 (PDF p. 288), for profit for the year of Rs 29,474 crore (FY25 Rs 26,750 crore); Consolidated Statement of Profit and Loss (contd.), printed p. 319 (PDF p. 289), for profit attributable to owners of Rs 29,440 crore (FY25 Rs 26,713 crore), non-controlling interests of Rs 34 crore, basic EPS of Rs 71.58 (FY25 Rs 64.50), diluted EPS of Rs 71.46 (FY25 Rs 64.34) and weighted average shares of 411,28,14,745; key financial ratios table, printed p. 112 (PDF p. 82), for basic EPS and footnote (6) on the Rs 2.81 and Rs 2.36 EPS effects of the tax orders and the Labour Codes; Consolidated Balance Sheet (contd.), printed p. 317 (PDF p. 287), for total equity of Rs 93,297 crore (FY25 Rs 96,203 crore) and 404,69,40,812 shares outstanding; and the Business highlights spread, printed p. 30–31 (PDF p. 17), for free cash flow of Rs 33,097 crore and its footnote definition. Cross-checked against Screener.in's consolidated profit and loss (Dividend Payout % of 66% for Mar 2026 and 67% for Mar 2025, EPS of Rs 72.59 and Rs 64.32), GuruFocus (0.65 on an EPS without non-recurring items of 73.64), Investing Data (64.4% for FY26), Simply Wall St (65% earnings payout) and Trendlyne (upcoming Rs 25.00 dividend only), with the convention gap named above. In the PDF the pages cited are PDF p. 39, 288, 289, 82, 287 and 17, thirty below the printed numbers except the front-matter spread."
+    working: "Step 1 — Build the numerator. The Consolidated Balance Sheet shows trade payables of Rs 4,744 crore at 31 March 2026 against Rs 4,164 crore a year earlier (p. 317), and note 2.14 splits the FY26 figure into Rs 12 crore owed to micro and small enterprises and Rs 4,732 crore to everyone else (p. 358). Step 2 — Check the ageing. The same note shows Rs 4,634 crore of the Rs 4,744 crore not yet due and Rs 110 crore outstanding for less than a year, with nothing in the 1-2, 2-3 or 3-plus year buckets (p. 358). That is the qualitative version of a 12-day number: nothing on this list is stale. Step 3 — Build the denominator. Total expenses for FY26 are Rs 1,41,688 crore (p. 318), and the nine lines above it add up: 95,094 + 15,421 + 2,097 + 15,722 + 603 + 2,090 + 4,902 + 416 + 5,343 = 1,41,688. Step 4 — Divide. 4,744 ÷ 1,41,688 = 0.033482; × 365 = 12.22, so 12.2 days. Step 5 — Prior year. 4,164 ÷ 1,28,982 = 0.032284; × 365 = 11.78, so 11.8 days. The change is +0.44 days, from 11.8 to 12.2. Step 6 — Run the convention checks. (a) Average payables: (4,744 + 4,164) ÷ 2 = 4,454; 4,454 ÷ 1,41,688 × 365 = 11.47 days. (b) Narrow, purchase-type denominator: 4,744 ÷ 41,276 × 365 = 41.95 days, against 4,164 ÷ 37,804 × 365 = 40.20 days for FY25. (c) Standalone: 3,539 ÷ 1,15,407 × 365 = 11.19 days, against 2,728 ÷ 1,05,933 × 365 = 9.40 days. (d) Including accrued expenses: (4,744 + 9,683) ÷ 1,41,688 × 365 = 37.17 days. Step 7 — Put it beside the receivables. Days sales outstanding is 67 days (p. 112) and there is no inventory, so the cash conversion cycle is roughly 67 + 0 − 12 = 55 days: Infosys collects in about two months and pays in about a fortnight, and that gap is the Rs 35,234 crore of receivables on the balance sheet.",
+    result: "12.2 days for FY26 against 11.8 days for FY25 — at 31 March 2026 Infosys was carrying 12.2 days of expense unpaid to its suppliers, 0.44 days more than a year earlier, on trade payables of Rs 4,744 crore and total expenses of Rs 1,41,688 crore. On the narrower purchase-type denominator the answer is 42.0 days (40.2 in FY25); on average payables 11.5 days; on the standalone statements 11.2 days. Every version says the same thing: payables are a rounding item on this balance sheet — 3.0% of total assets and 7.6% of total liabilities — while trade receivables of Rs 35,234 crore are 7.4 times the payables. The ageing schedule agrees: Rs 4,634 crore of the Rs 4,744 crore was not yet due at the year end and Rs 110 crore was less than a year old.",
+    meaning: "Days payable outstanding is the mirror image of days sales outstanding, and for an IT services company the two are not equally important. Infosys pays in about 12 days and collects in about 67, so the business is funded by its own balance sheet rather than by its suppliers — the opposite of a retailer, which collects in days and pays in months. Three things follow. First, a low DPO is not a problem to fix: sub-contractors, software vendors, landlords and travel agents are small relative to a company with Rs 1,78,650 crore of revenue, so there is no working-capital lever on this side, and the Rs 21,483 crore of other financial liabilities is mostly accrued payroll and accrued expenses, not trade credit. Second, the direction is the signal to watch: a DPO that jumped from 12 to 40 without a change in the business mix would mean stretched suppliers or a cash squeeze, and the ageing schedule — 4,634 not due, 110 under a year, nothing older — is the place to check it, because a supplier being paid late shows up there as a growing 1-2 year bucket. Third, the number explains why Infosys's free cash flow tracks its profit so closely: with no inventory, a 67-day receivable cycle and a 12-day payable cycle, the only big swing factors between profit and cash are taxes and the receivables book. If you are comparing companies, compare DPO with the same denominator and the same date convention, and remember that a services company's DPO is structurally lower than a manufacturer's because most of its cost base is salaries, which never appear as a payable.",
+    crossCheck: "The result reconciles four ways. First, internally: 4,744 ÷ 1,41,688 × 365 = 12.22 days and the ageing schedule's 4,634 + 110 = 4,744 exactly; the nine expense lines sum to the printed 1,41,688 exactly. Second, the standalone cross-foot: the Company-only statements give 3,539 ÷ 1,15,407 × 365 = 11.19 days, a different number on a different basis, and Trendlyne's standalone balance sheet prints trade payables of Rs 3,539 crore for Mar 2026 and Rs 2,728 crore for Mar 2025 — exactly the note 2.14 figures — so the numerator is confirmed by an independent source. Third, the screens that actually publish a DPO: Macroaxis, working from Infosys' 20-F for the year ended March 2026 filed on 15 June 2026, reports days payables outstanding of 12.89 for FY26 against 12.66 for FY25, and GuruFocus reports 12.79 on an annual basis (13.58 on a quarterly one). Both are half a day to a day above the 12.2 here because both divide average payables by a cost-of-goods-sold figure; the direction and the magnitude agree, and Macroaxis's +1.8% year-on-year sits beside the +0.44 days computed here. Fourth, Screener.in: its consolidated profit and loss prints total expenses of Rs 1,36,370 crore, which plus depreciation of Rs 4,902 crore and finance cost of Rs 416 crore is exactly the Rs 1,41,688 crore used here, so the denominator ties; but Screener leaves its 'Days Payable' row blank for Infosys because it carries trade payables inside 'Other Liabilities', so it cannot confirm the numerator, and its 'Debtor Days' of 72 is on a different convention from the company's own 67-day DSO. Screener's 'Working Capital Days' of 33 for Mar 2026 (from 39) is the same working-capital story seen from the other end.",
+    source: "Infosys Integrated Annual Report 2025-26: Consolidated Balance Sheet, printed p. 317 (PDF p. 287), for trade payables of Rs 4,744 crore (FY25: Rs 4,164 crore), total current liabilities of Rs 52,322 crore and total equity and liabilities of Rs 1,55,967 crore; Consolidated Balance Sheet, printed p. 316 (PDF p. 286), for trade receivables of Rs 35,234 crore (FY25: Rs 31,158 crore) and total assets of Rs 1,55,967 crore; Consolidated Statement of Profit and Loss, printed p. 318 (PDF p. 288), for total expenses of Rs 1,41,688 crore (FY25: Rs 1,28,982 crore), employee benefit expenses of Rs 95,094 crore (FY25: Rs 85,950 crore), cost of technical sub-contractors of Rs 15,421 crore, cost of software packages and others of Rs 15,722 crore, travel Rs 2,097 crore, communication Rs 603 crore, consultancy and professional charges Rs 2,090 crore, other expenses Rs 5,343 crore, depreciation and amortisation Rs 4,902 crore and finance cost Rs 416 crore; Note 2.14 Trade payables, printed p. 358 (PDF p. 328), for the split between MSME dues of Rs 12 crore and other creditors of Rs 4,732 crore and for the ageing schedule of Rs 4,634 crore not due and Rs 110 crore under one year; Note 2.13 Other financial liabilities, printed p. 358 (PDF p. 328), for current accrued expenses of Rs 9,683 crore (FY25: Rs 8,467 crore); Consolidated Statement of Cash Flows, printed p. 325 (PDF p. 295), for the Rs (26) crore movement in trade payables (FY25: Rs 176 crore); key financial ratios table, printed p. 112 (PDF p. 82), and Management's Discussion and Analysis, printed p. 107 (PDF p. 77), for days sales outstanding of 67 days in USD terms (FY25: 69 days); standalone Note 2.14 Trade payables, printed p. 279 (PDF p. 249), for trade payables of Rs 3,539 crore (FY25: Rs 2,728 crore); Standalone Statement of Profit and Loss, printed p. 240 (PDF p. 210), for standalone total expenses of Rs 1,15,407 crore (FY25: Rs 1,05,933 crore). External checks: Macroaxis's days payables outstanding history (12.89 for FY2026, 12.66 for FY2025, sourced to the 20-F filed 15 June 2026), GuruFocus's days payable page (12.79 annual, 13.58 quarterly, as of Mar 2026), Trendlyne's standalone balance sheet (trade payables Rs 3,539 crore for Mar 2026 and Rs 2,728 crore for Mar 2025) and Screener.in's consolidated profit and loss, cash flow and ratios tables (total expenses Rs 1,36,370 crore, depreciation Rs 4,902 crore, finance cost Rs 416 crore, working capital days 33, days payable left blank)."
   }
 };
